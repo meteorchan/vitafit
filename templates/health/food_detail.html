@@ -1,0 +1,180 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load health_filters %}
+{% block content %}
+
+<section class="detail-section section-padding">
+  <div class="container">
+    <div class="detail-layout">
+
+      <!-- Left: image -->
+      <div class="detail-image-col">
+        <div class="detail-image-wrap">
+          {% if food.cover_image %}
+            <img src="{{ food.cover_image.url }}" alt="{{ food.name }}" class="detail-main-img">
+          {% else %}
+            <div class="detail-image-placeholder">🥗</div>
+          {% endif %}
+        </div>
+        <!-- Macro Chart -->
+        <div class="macro-card">
+          <h5>Nutrition ({{ food.serving_size }})</h5>
+          <div class="macro-item">
+            <div class="macro-label"><span>Calories</span><strong>{{ food.calories }} kcal</strong></div>
+            <div class="macro-bar"><div class="macro-fill cal-fill" style="width:{{ food.calories|calorie_bar_width }}%"></div></div>
+          </div>
+          <div class="macro-item">
+            <div class="macro-label"><span>Protein</span><strong>{{ food.protein_g }}g</strong></div>
+            <div class="macro-bar"><div class="macro-fill protein-fill" style="width:{% widthratio food.protein_g 80 100 %}%"></div></div>
+          </div>
+          <div class="macro-item">
+            <div class="macro-label"><span>Carbs</span><strong>{{ food.carbs_g }}g</strong></div>
+            <div class="macro-bar"><div class="macro-fill carb-fill" style="width:{% widthratio food.carbs_g 150 100 %}%"></div></div>
+          </div>
+          <div class="macro-item">
+            <div class="macro-label"><span>Fat</span><strong>{{ food.fat_g }}g</strong></div>
+            <div class="macro-bar"><div class="macro-fill fat-fill" style="width:{% widthratio food.fat_g 60 100 %}%"></div></div>
+          </div>
+          <div class="macro-item">
+            <div class="macro-label"><span>Fiber</span><strong>{{ food.fiber_g }}g</strong></div>
+            <div class="macro-bar"><div class="macro-fill fiber-fill" style="width:{% widthratio food.fiber_g 30 100 %}%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: detail -->
+      <div class="detail-content-col">
+        <nav class="breadcrumb-inline">
+          <a href="{% url 'index' %}">Home</a> <i class="fa-solid fa-chevron-right"></i>
+          <a href="{% url 'food_catalog' %}">Food</a> <i class="fa-solid fa-chevron-right"></i>
+          <span>{{ food.name }}</span>
+        </nav>
+
+        <span class="detail-category">{{ food.category.name }}</span>
+        <h1>{{ food.name }}</h1>
+
+        {% if food.total_rating > 0 %}
+          <div class="rating-row">
+            {% for i in "12345" %}
+              <i class="fa-{% if food.total_rating >= forloop.counter %}solid{% else %}regular{% endif %} fa-star"></i>
+            {% endfor %}
+            <span>{{ food.total_rating|floatformat:1 }}</span>
+            <small>({{ food.ratings.count }} reviews)</small>
+          </div>
+        {% endif %}
+
+        <p class="detail-desc">{{ food.description }}</p>
+
+        <div class="detail-meta-grid">
+          <div><label>Meal Time</label><span>{{ food.meal_time|title }}</span></div>
+          <div><label>Serving</label><span>{{ food.serving_size }}</span></div>
+          <div><label>Times Logged</label><span>{{ food.total_logged }}</span></div>
+        </div>
+
+        {% if food.diet_tags %}
+          <div class="tags-row">
+            {% for tag in food.diet_tag_list %}
+              <span class="tag tag-green">{{ tag|title }}</span>
+            {% endfor %}
+          </div>
+        {% endif %}
+
+        {% if food.ingredients %}
+          <div class="ingredients-box">
+            <h5>Ingredients</h5>
+            <p>{{ food.ingredients }}</p>
+          </div>
+        {% endif %}
+
+        <!-- Log Food -->
+        {% if user.is_authenticated %}
+          <form method="post" action="{% url 'log_food' food.slug %}" class="log-form">
+            {% csrf_token %}
+            <label>Servings</label>
+            <div class="log-row">
+              <input type="number" name="servings" value="1" min="0.5" max="10" step="0.5" class="form-input">
+              <button type="submit" class="btn-primary">
+                <i class="fa-solid fa-plus"></i> Log This Food
+              </button>
+            </div>
+          </form>
+        {% else %}
+          <a href="{% url 'signin' %}?next={{ request.path }}" class="btn-primary">
+            Sign in to log this food
+          </a>
+        {% endif %}
+      </div>
+
+    </div>
+
+    <!-- Reviews -->
+    <div class="reviews-section">
+      <h3>Reviews</h3>
+      {% if user.is_authenticated %}
+        <form method="post" action="{% url 'rate_food' food.slug %}" class="review-form">
+          {% csrf_token %}
+          <div class="star-input" id="starInput">
+            {% for i in "12345" %}
+              <input type="radio" name="rating" id="star{{ forloop.counter }}" value="{{ forloop.counter }}" {% if user_rating and user_rating.rating == forloop.counter %}checked{% endif %}>
+              <label for="star{{ forloop.counter }}"><i class="fa-solid fa-star"></i></label>
+            {% endfor %}
+          </div>
+          <textarea name="review" class="form-textarea" placeholder="Write a review (optional)..." rows="3">{% if user_rating %}{{ user_rating.review }}{% endif %}</textarea>
+          <button type="submit" class="btn-primary btn-sm">{% if user_rating %}Update{% else %}Submit{% endif %} Review</button>
+        </form>
+      {% endif %}
+
+      {% if reviews %}
+        <div class="reviews-list">
+          {% for review in reviews %}
+            <div class="review-item">
+              <div class="review-header">
+                <img src="{{ review.user.get_profile_picture }}" alt="{{ review.user.get_first_name }}" class="review-avatar">
+                <div>
+                  <strong>{{ review.user.get_first_name }}</strong>
+                  <div class="review-stars">
+                    {% for i in "12345" %}<i class="fa-{% if review.rating >= forloop.counter %}solid{% else %}regular{% endif %} fa-star"></i>{% endfor %}
+                  </div>
+                </div>
+                <small class="review-date">{{ review.created_at|date:"M d, Y" }}</small>
+              </div>
+              {% if review.review %}<p class="review-text">{{ review.review }}</p>{% endif %}
+            </div>
+          {% endfor %}
+        </div>
+      {% else %}
+        <p class="no-reviews">No reviews yet. Be the first!</p>
+      {% endif %}
+    </div>
+
+    <!-- Similar Foods -->
+    {% if similar_foods %}
+      <div class="similar-section">
+        <h3>Similar Foods You Might Like</h3>
+        <div class="items-grid">
+          {% for similar in similar_foods %}
+            <a href="{% url 'food_detail' similar.slug %}" class="item-card food-card">
+              <div class="card-image">
+                {% if similar.cover_image %}
+                  <img src="{{ similar.cover_image.url }}" alt="{{ similar.name }}">
+                {% else %}
+                  <div class="card-image-placeholder food-placeholder">🥗</div>
+                {% endif %}
+              </div>
+              <div class="card-body">
+                <span class="card-category">{{ similar.category.name }}</span>
+                <h4>{{ similar.name }}</h4>
+                <div class="macro-row">
+                  <span><i class="fa-solid fa-fire-flame-curved"></i> {{ similar.calories }} kcal</span>
+                  <span><i class="fa-solid fa-drumstick-bite"></i> {{ similar.protein_g }}g</span>
+                </div>
+              </div>
+            </a>
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
+
+  </div>
+</section>
+{% endblock %}

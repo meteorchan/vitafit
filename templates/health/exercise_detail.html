@@ -1,0 +1,166 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load health_filters %}
+{% block content %}
+
+<section class="detail-section section-padding">
+  <div class="container">
+    <div class="detail-layout">
+
+      <!-- Left: image + stats -->
+      <div class="detail-image-col">
+        <div class="detail-image-wrap">
+          {% if exercise.cover_image %}
+            <img src="{{ exercise.cover_image.url }}" alt="{{ exercise.name }}" class="detail-main-img">
+          {% else %}
+            <div class="detail-image-placeholder">🏋️</div>
+          {% endif %}
+        </div>
+        <div class="macro-card">
+          <h5>Quick Stats</h5>
+          <div class="stats-list">
+            <div class="stat-row"><span>Duration</span><strong>{{ exercise.duration_minutes }} min</strong></div>
+            <div class="stat-row"><span>Calories Burned</span><strong>{{ exercise.calories_burned }} kcal</strong></div>
+            <div class="stat-row"><span>Level</span><strong class="badge-{{ exercise.level }}">{{ exercise.level|title }}</strong></div>
+            <div class="stat-row"><span>Equipment</span><strong>{{ exercise.equipment_needed }}</strong></div>
+            {% if exercise.muscles_targeted %}
+              <div class="stat-row"><span>Muscles</span><strong>{{ exercise.muscles_targeted }}</strong></div>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: detail -->
+      <div class="detail-content-col">
+        <nav class="breadcrumb-inline">
+          <a href="{% url 'index' %}">Home</a> <i class="fa-solid fa-chevron-right"></i>
+          <a href="{% url 'exercise_catalog' %}">Exercise</a> <i class="fa-solid fa-chevron-right"></i>
+          <span>{{ exercise.name }}</span>
+        </nav>
+
+        <span class="detail-category">{{ exercise.category.name }}</span>
+        <h1>{{ exercise.name }}</h1>
+
+        {% if exercise.total_rating > 0 %}
+          <div class="rating-row">
+            {% for i in "12345" %}
+              <i class="fa-{% if exercise.total_rating >= forloop.counter %}solid{% else %}regular{% endif %} fa-star"></i>
+            {% endfor %}
+            <span>{{ exercise.total_rating|floatformat:1 }}</span>
+            <small>({{ exercise.ratings.count }} reviews)</small>
+          </div>
+        {% endif %}
+
+        <p class="detail-desc">{{ exercise.description }}</p>
+
+        <div class="detail-meta-grid">
+          <div><label>Total Logged</label><span>{{ exercise.total_logged }}</span></div>
+          <div><label>Total Minutes</label><span>{{ exercise.total_duration }}</span></div>
+        </div>
+
+        {% if exercise.goal_tags %}
+          <div class="tags-row">
+            {% for tag in exercise.goal_tag_list %}
+              <span class="tag tag-blue">{{ tag|replace_:'_',' '|title }}</span>
+            {% endfor %}
+          </div>
+        {% endif %}
+
+        {% if exercise.instructions %}
+          <div class="instructions-box">
+            <h5>Instructions</h5>
+            <pre class="instructions-text">{{ exercise.instructions }}</pre>
+          </div>
+        {% endif %}
+
+        <!-- Log Exercise -->
+        {% if user.is_authenticated %}
+          <form method="post" action="{% url 'log_exercise' exercise.slug %}" class="log-form">
+            {% csrf_token %}
+            <label>Duration (minutes)</label>
+            <div class="log-row">
+              <input type="number" name="duration_minutes" value="{{ exercise.duration_minutes }}" min="1" max="300" class="form-input">
+              <button type="submit" class="btn-primary">
+                <i class="fa-solid fa-plus"></i> Log This Workout
+              </button>
+            </div>
+          </form>
+        {% else %}
+          <a href="{% url 'signin' %}?next={{ request.path }}" class="btn-primary">
+            Sign in to log this workout
+          </a>
+        {% endif %}
+      </div>
+
+    </div>
+
+    <!-- Reviews -->
+    <div class="reviews-section">
+      <h3>Reviews</h3>
+      {% if user.is_authenticated %}
+        <form method="post" action="{% url 'rate_exercise' exercise.slug %}" class="review-form">
+          {% csrf_token %}
+          <div class="star-input">
+            {% for i in "12345" %}
+              <input type="radio" name="rating" id="star{{ forloop.counter }}" value="{{ forloop.counter }}" {% if user_rating and user_rating.rating == forloop.counter %}checked{% endif %}>
+              <label for="star{{ forloop.counter }}"><i class="fa-solid fa-star"></i></label>
+            {% endfor %}
+          </div>
+          <textarea name="review" class="form-textarea" placeholder="Write a review (optional)..." rows="3">{% if user_rating %}{{ user_rating.review }}{% endif %}</textarea>
+          <button type="submit" class="btn-primary btn-sm">{% if user_rating %}Update{% else %}Submit{% endif %} Review</button>
+        </form>
+      {% endif %}
+
+      {% if reviews %}
+        <div class="reviews-list">
+          {% for review in reviews %}
+            <div class="review-item">
+              <div class="review-header">
+                <img src="{{ review.user.get_profile_picture }}" alt="{{ review.user.get_first_name }}" class="review-avatar">
+                <div>
+                  <strong>{{ review.user.get_first_name }}</strong>
+                  <div class="review-stars">
+                    {% for i in "12345" %}<i class="fa-{% if review.rating >= forloop.counter %}solid{% else %}regular{% endif %} fa-star"></i>{% endfor %}
+                  </div>
+                </div>
+                <small class="review-date">{{ review.created_at|date:"M d, Y" }}</small>
+              </div>
+              {% if review.review %}<p class="review-text">{{ review.review }}</p>{% endif %}
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- Similar Exercises -->
+    {% if similar_exercises %}
+      <div class="similar-section">
+        <h3>Similar Workouts</h3>
+        <div class="items-grid">
+          {% for ex in similar_exercises %}
+            <a href="{% url 'exercise_detail' ex.slug %}" class="item-card exercise-card">
+              <div class="card-image">
+                {% if ex.cover_image %}
+                  <img src="{{ ex.cover_image.url }}" alt="{{ ex.name }}">
+                {% else %}
+                  <div class="card-image-placeholder ex-placeholder">🏋️</div>
+                {% endif %}
+                <span class="card-badge level-{{ ex.level }}">{{ ex.level|title }}</span>
+              </div>
+              <div class="card-body">
+                <span class="card-category">{{ ex.category.name }}</span>
+                <h4>{{ ex.name }}</h4>
+                <div class="macro-row">
+                  <span><i class="fa-regular fa-clock"></i> {{ ex.duration_minutes }} min</span>
+                  <span><i class="fa-solid fa-fire"></i> {{ ex.calories_burned }} kcal</span>
+                </div>
+              </div>
+            </a>
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
+
+  </div>
+</section>
+{% endblock %}

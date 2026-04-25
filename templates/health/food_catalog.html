@@ -1,0 +1,116 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load health_filters %}
+{% block content %}
+
+<div class="breadcrumb-bar">
+  <div class="container">
+    <h1>Healthy Food</h1>
+    <ol class="breadcrumb">
+      <li><a href="{% url 'index' %}">Home</a></li>
+      <li><i class="fa-solid fa-chevron-right"></i></li>
+      <li>Food Catalog</li>
+    </ol>
+  </div>
+</div>
+
+<section class="catalog-section section-padding">
+  <div class="container">
+    <div class="catalog-layout">
+
+      <!-- Sidebar -->
+      <aside class="catalog-sidebar">
+        <div class="sidebar-widget">
+          <h5>Search</h5>
+          <form method="get">
+            <div class="search-box">
+              <input type="text" name="search" value="{{ search }}" placeholder="Search foods..." class="form-input">
+              <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            {% if selected_category %}<input type="hidden" name="category" value="{{ selected_category }}">{% endif %}
+            {% if selected_meal_time %}<input type="hidden" name="meal_time" value="{{ selected_meal_time }}">{% endif %}
+          </form>
+        </div>
+
+        <div class="sidebar-widget">
+          <h5>Categories</h5>
+          <ul class="filter-list">
+            <li><a href="?search={{ search }}" class="{% if not selected_category %}active{% endif %}">All Categories</a></li>
+            {% for cat in categories %}
+              <li><a href="?category={{ cat.id }}&search={{ search }}" class="{% if selected_category|to_int == cat.id %}active{% endif %}">{{ cat.name }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h5>Meal Time</h5>
+          <ul class="filter-list">
+            <li><a href="?search={{ search }}{% if selected_category %}&category={{ selected_category }}{% endif %}" class="{% if not selected_meal_time %}active{% endif %}">All</a></li>
+            {% for val, label in "breakfast:Breakfast,lunch:Lunch,dinner:Dinner,snack:Snack,any:Any Time"|split_tags %}
+              <li><a href="?meal_time={{ val }}&search={{ search }}{% if selected_category %}&category={{ selected_category }}{% endif %}">{{ label }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Main Grid -->
+      <div class="catalog-main">
+        <div class="catalog-toolbar">
+          <p>Showing {{ page_obj.start_index }}–{{ page_obj.end_index }} of {{ page_obj.paginator.count }} results</p>
+        </div>
+
+        {% if page_obj %}
+          <div class="items-grid">
+            {% for food in page_obj %}
+              <a href="{% url 'food_detail' food.slug %}" class="item-card food-card">
+                <div class="card-image">
+                  {% if food.cover_image %}
+                    <img src="{{ food.cover_image.url }}" alt="{{ food.name }}">
+                  {% else %}
+                    <div class="card-image-placeholder food-placeholder">🥗</div>
+                  {% endif %}
+                  <span class="card-badge">{{ food.meal_time|title }}</span>
+                </div>
+                <div class="card-body">
+                  <span class="card-category">{{ food.category.name }}</span>
+                  <h4>{{ food.name }}</h4>
+                  <p class="card-desc">{{ food.description|truncatewords:12 }}</p>
+                  <div class="macro-row">
+                    <span><i class="fa-solid fa-fire-flame-curved"></i> {{ food.calories }} kcal</span>
+                    <span><i class="fa-solid fa-drumstick-bite"></i> {{ food.protein_g }}g</span>
+                  </div>
+                  {% if food.total_rating > 0 %}
+                    <div class="card-rating"><i class="fa-solid fa-star"></i> {{ food.total_rating|floatformat:1 }}</div>
+                  {% endif %}
+                </div>
+              </a>
+            {% endfor %}
+          </div>
+
+          <!-- Pagination -->
+          {% if page_obj.has_other_pages %}
+            <div class="pagination">
+              {% if page_obj.has_previous %}
+                <a href="?page={{ page_obj.previous_page_number }}&search={{ search }}{% if selected_category %}&category={{ selected_category }}{% endif %}" class="page-btn"><i class="fa-solid fa-chevron-left"></i></a>
+              {% endif %}
+              {% for num in page_obj.paginator.page_range %}
+                <a href="?page={{ num }}&search={{ search }}{% if selected_category %}&category={{ selected_category }}{% endif %}" class="page-btn {% if page_obj.number == num %}active{% endif %}">{{ num }}</a>
+              {% endfor %}
+              {% if page_obj.has_next %}
+                <a href="?page={{ page_obj.next_page_number }}&search={{ search }}{% if selected_category %}&category={{ selected_category }}{% endif %}" class="page-btn"><i class="fa-solid fa-chevron-right"></i></a>
+              {% endif %}
+            </div>
+          {% endif %}
+        {% else %}
+          <div class="empty-state">
+            <i class="fa-solid fa-salad"></i>
+            <h3>No foods found</h3>
+            <p>Try adjusting your search or filters.</p>
+          </div>
+        {% endif %}
+      </div>
+
+    </div>
+  </div>
+</section>
+{% endblock %}

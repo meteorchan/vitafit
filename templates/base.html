@@ -1,0 +1,182 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="VitaFit — Rekomendasi Kesehatan & Kebugaran Cerdas" />
+  <title>VitaFit</title>
+  <link rel="shortcut icon" href="{% static 'assets/img/favicon.svg' %}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="{% static 'assets/css/main.css' %}" />
+  {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader">
+  <div class="preloader-inner">
+    <div class="pulse-ring"></div>
+    <span>VITAFIT</span>
+  </div>
+</div>
+
+<!-- Back to top -->
+<button id="back-top"><i class="fa-solid fa-chevron-up"></i></button>
+
+<!-- ── Offcanvas / Mobile Nav ────────────────────────────────────── -->
+<div class="offcanvas-overlay" id="offcanvasOverlay"></div>
+<div class="offcanvas-menu" id="offcanvasMenu">
+  <div class="offcanvas-header">
+    <a href="{% url 'index' %}" class="offcanvas-logo">Vita<span>Fit</span></a>
+    <button class="offcanvas-close" id="offcanvasClose"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <nav class="offcanvas-nav">
+    <a href="{% url 'index' %}">Home</a>
+    <a href="{% url 'food_catalog' %}">Makanan Sehat</a>
+    <a href="{% url 'exercise_catalog' %}">Olahraga</a>
+    {% if user.is_authenticated %}
+      <a href="{% url 'my_activity' %}">Aktivitas Saya</a>
+      <a href="{% url 'profile' %}">Profil</a>
+      {% if user.is_staff %}
+        <a href="{% url 'metrics_dashboard' %}">Dashboard Metrik</a>
+        <a href="/admin/" target="_blank">Admin Panel <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i></a>
+      {% endif %}
+      <!-- signout: form POST untuk keamanan CSRF -->
+      <form method="post" action="{% url 'signout' %}" style="display:inline;">
+        {% csrf_token %}
+        <button type="submit" class="offcanvas-signout-btn">Keluar</button>
+      </form>
+    {% else %}
+      <a href="{% url 'signin' %}">Masuk</a>
+      <a href="{% url 'signup' %}">Daftar</a>
+    {% endif %}
+  </nav>
+</div>
+
+<!-- ── Navbar ────────────────────────────────────────────────────── -->
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <div class="header-inner">
+      <a href="{% url 'index' %}" class="site-logo">Vita<span>Fit</span></a>
+      <nav class="main-nav">
+        <a href="{% url 'index' %}" class="nav-link {% if request.resolver_match.url_name == 'index' %}active{% endif %}">Home</a>
+        <a href="{% url 'food_catalog' %}" class="nav-link {% if 'food' in request.resolver_match.url_name %}active{% endif %}">Makanan Sehat</a>
+        <a href="{% url 'exercise_catalog' %}" class="nav-link {% if 'exercise' in request.resolver_match.url_name %}active{% endif %}">Olahraga</a>
+        {% if user.is_authenticated %}
+          <a href="{% url 'my_activity' %}" class="nav-link {% if request.resolver_match.url_name == 'my_activity' %}active{% endif %}">Aktivitas Saya</a>
+        {% endif %}
+      </nav>
+      <div class="header-actions">
+        {% if user.is_authenticated %}
+          <div class="user-menu">
+            <div class="user-avatar-wrap" id="userMenuBtn">
+              <img src="{{ user.get_profile_picture }}" alt="avatar" class="user-avatar">
+              {% if user.is_staff %}
+                <span class="staff-badge" title="Staff / Admin">S</span>
+              {% endif %}
+            </div>
+            <div class="user-dropdown" id="userDropdown">
+              <div class="user-info">
+                <strong>{{ user.get_first_name }}</strong>
+                <span>{{ user.email }}</span>
+                {% if user.is_staff %}
+                  <span class="user-role-badge">
+                    <i class="fa-solid fa-shield-halved"></i> Staff / Admin
+                  </span>
+                {% endif %}
+              </div>
+              <hr>
+              <a href="{% url 'profile' %}"><i class="fa-regular fa-user"></i> Profil Saya</a>
+              <a href="{% url 'my_activity' %}"><i class="fa-regular fa-chart-bar"></i> Aktivitas Saya</a>
+              {% if user.is_staff %}
+                <hr>
+                <div class="dropdown-section-label">Admin</div>
+                <a href="{% url 'metrics_dashboard' %}"><i class="fa-regular fa-chart-line"></i> Dashboard Metrik</a>
+                <a href="/admin/" target="_blank"><i class="fa-solid fa-screwdriver-wrench"></i> Admin Panel <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i></a>
+              {% endif %}
+              <hr>
+              <!-- signout: form POST untuk keamanan CSRF -->
+              <form method="post" action="{% url 'signout' %}" class="signout-form">
+                {% csrf_token %}
+                <button type="submit" class="signout-link">
+                  <i class="fa-regular fa-arrow-right-from-bracket"></i> Keluar
+                </button>
+              </form>
+            </div>
+          </div>
+        {% else %}
+          <a href="{% url 'signin' %}" class="btn-outline">Masuk</a>
+          <a href="{% url 'signup' %}" class="btn-primary">Mulai Sekarang</a>
+        {% endif %}
+        <button class="hamburger" id="hamburgerBtn"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ── Flash messages ──────────────────────────────────────────── -->
+{% if messages %}
+<div class="flash-messages">
+  {% for message in messages %}
+    <div class="flash flash-{{ message.tags }}">
+      {{ message }}
+      <button class="flash-close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+  {% endfor %}
+</div>
+{% endif %}
+
+<!-- ── Page Content ────────────────────────────────────────────── -->
+{% block content %}{% endblock %}
+
+<!-- ── Footer ──────────────────────────────────────────────────── -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="{% url 'index' %}" class="site-logo">Vita<span>Fit</span></a>
+        <p>Teman kesehatan dan kebugaran personal Anda. Didukung oleh rekomendasi AI berbasis Content-Based Filtering.</p>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Jelajahi</h4>
+        <a href="{% url 'food_catalog' %}">Makanan Sehat</a>
+        <a href="{% url 'exercise_catalog' %}">Perpustakaan Olahraga</a>
+        {% if user.is_authenticated %}<a href="{% url 'my_activity' %}">Aktivitas Saya</a>{% endif %}
+      </div>
+      <div class="footer-links">
+        <h4>Akun</h4>
+        {% if user.is_authenticated %}
+          <a href="{% url 'profile' %}">Profil</a>
+          {% if user.is_staff %}
+            <a href="{% url 'metrics_dashboard' %}">Dashboard Metrik</a>
+            <a href="/admin/">Admin Panel</a>
+          {% endif %}
+          <form method="post" action="{% url 'signout' %}" style="display:inline;">
+            {% csrf_token %}
+            <button type="submit" class="footer-signout-btn">Keluar</button>
+          </form>
+        {% else %}
+          <a href="{% url 'signin' %}">Masuk</a>
+          <a href="{% url 'signup' %}">Buat Akun</a>
+        {% endif %}
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 VitaFit. Dibuat dengan Django + scikit-learn.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="{% static 'assets/js/main.js' %}"></script>
+{% block extra_js %}{% endblock %}
+</body>
+</html>

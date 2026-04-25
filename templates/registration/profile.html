@@ -1,0 +1,103 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load widget_tweaks %}
+{% block content %}
+
+<div class="breadcrumb-bar">
+  <div class="container">
+    <h1>My Profile</h1>
+    <ol class="breadcrumb">
+      <li><a href="{% url 'index' %}">Home</a></li>
+      <li><i class="fa-solid fa-chevron-right"></i></li>
+      <li>Profile</li>
+    </ol>
+  </div>
+</div>
+
+<section class="section-padding">
+  <div class="container">
+    <div class="profile-layout">
+
+      <!-- Avatar panel -->
+      <div class="profile-sidebar">
+        <div class="profile-avatar-wrap">
+          <img src="{{ user.get_profile_picture }}" alt="{{ user.get_full_name }}" class="profile-avatar-lg">
+          <h3>{{ user.get_full_name }}</h3>
+          <span class="profile-goal-badge">{{ user.get_goal_display }}</span>
+        </div>
+        {% if user.bmi %}
+          <div class="bmi-card">
+            <span>BMI</span>
+            <strong>{{ user.bmi }}</strong>
+          </div>
+        {% endif %}
+        <a href="{% url 'my_activity' %}" class="btn-outline btn-full">View My Activity</a>
+      </div>
+
+      <!-- Form -->
+      <div class="profile-main">
+        <div class="panel">
+          <h3 class="panel-title">Edit Profile</h3>
+          <form method="post" enctype="multipart/form-data" class="auth-form">
+            {% csrf_token %}
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name</label>
+                {{ form.first_name }}
+              </div>
+              <div class="form-group">
+                <label>Last Name</label>
+                {{ form.last_name }}
+              </div>
+            </div>
+
+            <hr class="form-divider">
+            <p class="form-section-label">Health Profile</p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Primary Goal</label>
+                {{ form.goal }}
+              </div>
+              <div class="form-group">
+                <label>Dietary Preference</label>
+                {{ form.dietary_preference }}
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Fitness Level</label>
+              {{ form.fitness_level }}
+            </div>
+
+            <hr class="form-divider">
+            <p class="form-section-label">Body Metrics (optional)</p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Age</label>
+                {{ form.age }}
+              </div>
+              <div class="form-group">
+                <label>Weight (kg)</label>
+                {{ form.weight_kg }}
+              </div>
+              <div class="form-group">
+                <label>Height (cm)</label>
+                {{ form.height_cm }}
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Profile Picture</label>
+              {{ form.profile_picture }}
+            </div>
+
+            <button type="submit" class="btn-primary">Save Changes</button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+{% endblock %}

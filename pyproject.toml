@@ -1,0 +1,40 @@
+[project]
+name = "vitafit"
+version = "1.0.0"
+description = "VitaFit — Smart Health & Fitness Recommender"
+requires-python = ">=3.13"
+readme = "README.md"
+dependencies = [
+    "celery>=5.5.2",
+    "django>=5.2.1",
+    "django-admin-interface>=0.30.0",
+    "django-browser-reload>=1.18.0",
+    "django-celery-beat>=2.8.1",
+    "django-colorfield>=0.14.0",
+    "django-widget-tweaks>=1.5.0",
+    "environs>=14.1.1",
+    "granian>=2.3.1",
+    "hiredis>=3.1.1",
+    "joblib>=1.5.0",
+    "numpy>=2.2.6",
+    "psycopg>=3.2.9",
+    "psycopg-binary>=3.2.13",
+    "redis>=6.1.0",
+    "scikit-learn>=1.6.1",
+    "Pillow>=11.0.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.djlint]
+ignore="H006,H019,H021,T002"
+
+[dependency-groups]
+dev = [
+    "djlint>=1.36.4",
+    "faker>=37.3.0",
+    "ipython>=9.2.0",
+    "pandas>=2.2.3",
+    "ruff>=0.11.10",
+]

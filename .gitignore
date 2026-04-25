@@ -1,0 +1,10 @@
+.env
+*.pyc
+__pycache__/
+.venv/
+staticfiles/
+media/
+recommender/pickles/*.pkl
+*.log
+.DS_Store
+db.sqlite3

@@ -1,0 +1,112 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load health_filters %}
+{% block content %}
+
+<div class="breadcrumb-bar">
+  <div class="container">
+    <h1>Exercise Library</h1>
+    <ol class="breadcrumb">
+      <li><a href="{% url 'index' %}">Home</a></li>
+      <li><i class="fa-solid fa-chevron-right"></i></li>
+      <li>Exercise</li>
+    </ol>
+  </div>
+</div>
+
+<section class="catalog-section section-padding">
+  <div class="container">
+    <div class="catalog-layout">
+
+      <!-- Sidebar -->
+      <aside class="catalog-sidebar">
+        <div class="sidebar-widget">
+          <h5>Search</h5>
+          <form method="get">
+            <div class="search-box">
+              <input type="text" name="search" value="{{ search }}" placeholder="Search exercises..." class="form-input">
+              <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            {% if selected_category %}<input type="hidden" name="category" value="{{ selected_category }}">{% endif %}
+            {% if selected_level %}<input type="hidden" name="level" value="{{ selected_level }}">{% endif %}
+          </form>
+        </div>
+
+        <div class="sidebar-widget">
+          <h5>Categories</h5>
+          <ul class="filter-list">
+            <li><a href="?search={{ search }}" class="{% if not selected_category %}active{% endif %}">All</a></li>
+            {% for cat in categories %}
+              <li><a href="?category={{ cat.id }}&search={{ search }}" class="{% if selected_category|to_int == cat.id %}active{% endif %}">{{ cat.name }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h5>Level</h5>
+          <ul class="filter-list">
+            <li><a href="?search={{ search }}{% if selected_category %}&category={{ selected_category }}{% endif %}" class="{% if not selected_level %}active{% endif %}">All Levels</a></li>
+            <li><a href="?level=beginner&search={{ search }}{% if selected_category %}&category={{ selected_category }}{% endif %}" class="{% if selected_level == 'beginner' %}active{% endif %}">Beginner</a></li>
+            <li><a href="?level=intermediate&search={{ search }}{% if selected_category %}&category={{ selected_category }}{% endif %}" class="{% if selected_level == 'intermediate' %}active{% endif %}">Intermediate</a></li>
+            <li><a href="?level=advanced&search={{ search }}{% if selected_category %}&category={{ selected_category }}{% endif %}" class="{% if selected_level == 'advanced' %}active{% endif %}">Advanced</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Main Grid -->
+      <div class="catalog-main">
+        <div class="catalog-toolbar">
+          <p>Showing {{ page_obj.start_index }}–{{ page_obj.end_index }} of {{ page_obj.paginator.count }} results</p>
+        </div>
+
+        {% if page_obj %}
+          <div class="items-grid">
+            {% for exercise in page_obj %}
+              <a href="{% url 'exercise_detail' exercise.slug %}" class="item-card exercise-card">
+                <div class="card-image">
+                  {% if exercise.cover_image %}
+                    <img src="{{ exercise.cover_image.url }}" alt="{{ exercise.name }}">
+                  {% else %}
+                    <div class="card-image-placeholder ex-placeholder">🏋️</div>
+                  {% endif %}
+                  <span class="card-badge level-{{ exercise.level }}">{{ exercise.level|title }}</span>
+                </div>
+                <div class="card-body">
+                  <span class="card-category">{{ exercise.category.name }}</span>
+                  <h4>{{ exercise.name }}</h4>
+                  <p class="card-desc">{{ exercise.description|truncatewords:10 }}</p>
+                  <div class="macro-row">
+                    <span><i class="fa-regular fa-clock"></i> {{ exercise.duration_minutes }} min</span>
+                    <span><i class="fa-solid fa-fire"></i> {{ exercise.calories_burned }} kcal</span>
+                  </div>
+                </div>
+              </a>
+            {% endfor %}
+          </div>
+
+          {% if page_obj.has_other_pages %}
+            <div class="pagination">
+              {% if page_obj.has_previous %}
+                <a href="?page={{ page_obj.previous_page_number }}&search={{ search }}" class="page-btn"><i class="fa-solid fa-chevron-left"></i></a>
+              {% endif %}
+              {% for num in page_obj.paginator.page_range %}
+                <a href="?page={{ num }}&search={{ search }}" class="page-btn {% if page_obj.number == num %}active{% endif %}">{{ num }}</a>
+              {% endfor %}
+              {% if page_obj.has_next %}
+                <a href="?page={{ page_obj.next_page_number }}&search={{ search }}" class="page-btn"><i class="fa-solid fa-chevron-right"></i></a>
+              {% endif %}
+            </div>
+          {% endif %}
+        {% else %}
+          <div class="empty-state">
+            <i class="fa-solid fa-dumbbell"></i>
+            <h3>No exercises found</h3>
+            <p>Try adjusting your search or filters.</p>
+          </div>
+        {% endif %}
+      </div>
+
+    </div>
+  </div>
+</section>
+{% endblock %}

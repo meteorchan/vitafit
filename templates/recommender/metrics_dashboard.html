@@ -1,0 +1,109 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="breadcrumb-bar">
+  <div class="container">
+    <h1>Recommender Metrics</h1>
+    <ol class="breadcrumb">
+      <li><a href="{% url 'index' %}">Home</a></li>
+      <li><i class="fa-solid fa-chevron-right"></i></li>
+      <li>Metrics Dashboard</li>
+    </ol>
+  </div>
+</div>
+
+<section class="section-padding">
+  <div class="container">
+    <div id="metrics-loading" class="metrics-loading">
+      <div class="spinner"></div>
+      <p>Evaluating recommendations…</p>
+    </div>
+
+    <div id="metrics-content" style="display:none">
+
+      <div class="metrics-grid" id="food-metrics-grid">
+        <div class="metric-card">
+          <span class="metric-label">Food Precision@10</span>
+          <strong class="metric-value" id="food-precision">—</strong>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Food Recall@10</span>
+          <strong class="metric-value" id="food-recall">—</strong>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Food F1 Score</span>
+          <strong class="metric-value" id="food-f1">—</strong>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Diversity</span>
+          <strong class="metric-value" id="food-diversity">—</strong>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Novelty</span>
+          <strong class="metric-value" id="food-novelty">—</strong>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Users Evaluated</span>
+          <strong class="metric-value" id="food-users">—</strong>
+        </div>
+      </div>
+
+      <h3 style="margin: 2rem 0 1rem">Exercise Recommender</h3>
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <span class="metric-label">Exercise Precision@10</span>
+          <strong class="metric-value" id="ex-precision">—</strong>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Exercise Recall@10</span>
+          <strong class="metric-value" id="ex-recall">—</strong>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Exercise F1 Score</span>
+          <strong class="metric-value" id="ex-f1">—</strong>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Users Evaluated</span>
+          <strong class="metric-value" id="ex-users">—</strong>
+        </div>
+      </div>
+    </div>
+
+    <div id="metrics-error" class="metrics-error" style="display:none">
+      <p>Could not load metrics. Make sure there is enough user activity data.</p>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+fetch("{% url 'metrics_data' %}")
+  .then(r => r.json())
+  .then(data => {
+    document.getElementById("metrics-loading").style.display = "none";
+    document.getElementById("metrics-content").style.display = "block";
+
+    const fm = data.food_metrics || {};
+    const em = data.exercise_metrics || {};
+    const fmt = v => v != null ? (v * 100).toFixed(1) + "%" : "N/A";
+    const fmtN = v => v != null ? v : "N/A";
+
+    document.getElementById("food-precision").textContent = fmt(fm.avg_precision_at_10);
+    document.getElementById("food-recall").textContent = fmt(fm.avg_recall_at_10);
+    document.getElementById("food-f1").textContent = fmt(fm.avg_f1_score);
+    document.getElementById("food-diversity").textContent = fmt(fm.avg_diversity);
+    document.getElementById("food-novelty").textContent = fmt(fm.avg_novelty);
+    document.getElementById("food-users").textContent = fmtN(fm.users_evaluated);
+
+    document.getElementById("ex-precision").textContent = fmt(em.avg_precision_at_10);
+    document.getElementById("ex-recall").textContent = fmt(em.avg_recall_at_10);
+    document.getElementById("ex-f1").textContent = fmt(em.avg_f1_score);
+    document.getElementById("ex-users").textContent = fmtN(em.users_evaluated);
+  })
+  .catch(() => {
+    document.getElementById("metrics-loading").style.display = "none";
+    document.getElementById("metrics-error").style.display = "block";
+  });
+</script>
+{% endblock %}

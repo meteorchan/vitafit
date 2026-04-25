@@ -1,0 +1,130 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<div class="breadcrumb-bar">
+  <div class="container">
+    <h1>My Activity</h1>
+    <ol class="breadcrumb">
+      <li><a href="{% url 'index' %}">Home</a></li>
+      <li><i class="fa-solid fa-chevron-right"></i></li>
+      <li>My Activity</li>
+    </ol>
+  </div>
+</div>
+
+<section class="section-padding">
+  <div class="container">
+
+    <!-- Stats overview -->
+    <div class="stats-overview">
+      <div class="overview-card">
+        <div class="overview-icon calories"><i class="fa-solid fa-fire-flame-curved"></i></div>
+        <div>
+          <span class="overview-label">Calories Consumed</span>
+          <strong class="overview-value">{{ total_calories_consumed }}</strong>
+          <small>kcal logged</small>
+        </div>
+      </div>
+      <div class="overview-card">
+        <div class="overview-icon burn"><i class="fa-solid fa-dumbbell"></i></div>
+        <div>
+          <span class="overview-label">Calories Burned</span>
+          <strong class="overview-value">{{ total_calories_burned }}</strong>
+          <small>kcal burned</small>
+        </div>
+      </div>
+      <div class="overview-card">
+        <div class="overview-icon time"><i class="fa-regular fa-clock"></i></div>
+        <div>
+          <span class="overview-label">Exercise Time</span>
+          <strong class="overview-value">{{ total_exercise_minutes }}</strong>
+          <small>minutes</small>
+        </div>
+      </div>
+      <div class="overview-card">
+        <div class="overview-icon net">
+          {% if total_calories_consumed > total_calories_burned %}
+            <i class="fa-solid fa-arrow-trend-up"></i>
+          {% else %}
+            <i class="fa-solid fa-arrow-trend-down"></i>
+          {% endif %}
+        </div>
+        <div>
+          <span class="overview-label">Net Calories</span>
+          <strong class="overview-value">{{ total_calories_consumed|add:"-"|add:total_calories_burned }}</strong>
+          <small>kcal net</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="activity-layout">
+
+      <!-- Food Log -->
+      <div class="activity-col">
+        <div class="activity-panel">
+          <div class="panel-header">
+            <h3><i class="fa-solid fa-salad"></i> Food Log</h3>
+            <a href="{% url 'food_catalog' %}" class="btn-outline btn-sm">Log More</a>
+          </div>
+          {% if food_logs %}
+            <div class="log-list">
+              {% for log in food_logs %}
+                <div class="log-item">
+                  <div class="log-icon food-icon">🥗</div>
+                  <div class="log-info">
+                    <strong>{{ log.food.name }}</strong>
+                    <small>{{ log.food.category.name }} · {{ log.servings }} serving{% if log.servings != 1 %}s{% endif %}</small>
+                  </div>
+                  <div class="log-meta">
+                    <span class="log-cal">{{ log.total_calories }} kcal</span>
+                    <small>{{ log.logged_at|date:"M d" }}</small>
+                  </div>
+                </div>
+              {% endfor %}
+            </div>
+          {% else %}
+            <div class="panel-empty">
+              <p>No foods logged yet.</p>
+              <a href="{% url 'food_catalog' %}" class="btn-primary btn-sm">Browse Foods</a>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+
+      <!-- Exercise Log -->
+      <div class="activity-col">
+        <div class="activity-panel">
+          <div class="panel-header">
+            <h3><i class="fa-solid fa-dumbbell"></i> Exercise Log</h3>
+            <a href="{% url 'exercise_catalog' %}" class="btn-outline btn-sm">Log More</a>
+          </div>
+          {% if exercise_logs %}
+            <div class="log-list">
+              {% for log in exercise_logs %}
+                <div class="log-item">
+                  <div class="log-icon ex-icon">🏃</div>
+                  <div class="log-info">
+                    <strong>{{ log.exercise.name }}</strong>
+                    <small>{{ log.exercise.category.name }} · {{ log.duration_minutes }} min</small>
+                  </div>
+                  <div class="log-meta">
+                    <span class="log-cal burn">-{{ log.calories_burned }} kcal</span>
+                    <small>{{ log.logged_at|date:"M d" }}</small>
+                  </div>
+                </div>
+              {% endfor %}
+            </div>
+          {% else %}
+            <div class="panel-empty">
+              <p>No workouts logged yet.</p>
+              <a href="{% url 'exercise_catalog' %}" class="btn-primary btn-sm">Browse Exercises</a>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+{% endblock %}

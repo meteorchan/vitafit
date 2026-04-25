@@ -1,0 +1,228 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load health_filters %}
+{% block content %}
+
+<!-- Hero -->
+<section class="hero-section">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <span class="hero-badge">AI-Powered Health Recommendations</span>
+        <h1>Eat Smarter.<br>Move Better.<br><span class="accent">Live Healthier.</span></h1>
+        <p>Discover personalized healthy food and exercise recommendations powered by content-based AI, tailored to your unique goals and lifestyle.</p>
+        <div class="hero-cta">
+          <a href="{% url 'food_catalog' %}" class="btn-primary btn-lg">Explore Food <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="{% url 'exercise_catalog' %}" class="btn-outline btn-lg">Browse Workouts</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>{{ featured_foods.count }}+</strong><span>Healthy Recipes</span></div>
+          <div class="stat"><strong>{{ featured_exercises.count }}+</strong><span>Workouts</span></div>
+          <div class="stat"><strong>100%</strong><span>Personalized</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card-stack">
+          <div class="hero-card card-food">
+            <span class="card-icon">🥗</span>
+            <div><strong>Buddha Bowl</strong><small>380 kcal · 18g protein</small></div>
+          </div>
+          <div class="hero-card card-exercise">
+            <span class="card-icon">🏃</span>
+            <div><strong>Interval Run</strong><small>25 min · 320 kcal burned</small></div>
+          </div>
+          <div class="hero-card card-goal">
+            <span class="card-icon">🎯</span>
+            <div><strong>Goal: Weight Loss</strong><small>On track this week</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="features-section">
+  <div class="container">
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fa-solid fa-brain"></i></div>
+        <h3>Smart Recommendations</h3>
+        <p>Content-based TF-IDF algorithm learns from your activity and preferences to surface the most relevant suggestions.</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fa-solid fa-salad"></i></div>
+        <h3>Nutrition Tracking</h3>
+        <p>Log meals with full macro breakdowns — calories, protein, carbs, fats, and fiber — all in one place.</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fa-solid fa-dumbbell"></i></div>
+        <h3>Workout Library</h3>
+        <p>Browse exercises by category, intensity level, and fitness goal. Track your sessions and see your progress.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Personalized Recommendations (logged in) -->
+{% if user.is_authenticated and personalized_food_recs %}
+<section class="section-padding">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="section-label">Recommended for You</span>
+        <h2>Your Food Picks</h2>
+      </div>
+      <a href="{% url 'food_catalog' %}" class="btn-outline btn-sm">View All</a>
+    </div>
+    <div class="items-grid">
+      {% for food in personalized_food_recs|slice:":6" %}
+        <a href="{% url 'food_detail' food.slug %}" class="item-card food-card">
+          <div class="card-image">
+            {% if food.cover_image %}
+              <img src="{{ food.cover_image.url }}" alt="{{ food.name }}">
+            {% else %}
+              <div class="card-image-placeholder food-placeholder">🥗</div>
+            {% endif %}
+            <span class="card-badge">{{ food.meal_time|title }}</span>
+          </div>
+          <div class="card-body">
+            <span class="card-category">{{ food.category.name }}</span>
+            <h4>{{ food.name|truncatewords:5 }}</h4>
+            <div class="macro-row">
+              <span><i class="fa-solid fa-fire-flame-curved"></i> {{ food.calories }} kcal</span>
+              <span><i class="fa-solid fa-drumstick-bite"></i> {{ food.protein_g }}g protein</span>
+            </div>
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if user.is_authenticated and personalized_exercise_recs %}
+<section class="section-padding pt-0">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="section-label">Recommended for You</span>
+        <h2>Your Workout Picks</h2>
+      </div>
+      <a href="{% url 'exercise_catalog' %}" class="btn-outline btn-sm">View All</a>
+    </div>
+    <div class="items-grid">
+      {% for exercise in personalized_exercise_recs|slice:":6" %}
+        <a href="{% url 'exercise_detail' exercise.slug %}" class="item-card exercise-card">
+          <div class="card-image">
+            {% if exercise.cover_image %}
+              <img src="{{ exercise.cover_image.url }}" alt="{{ exercise.name }}">
+            {% else %}
+              <div class="card-image-placeholder ex-placeholder">🏋️</div>
+            {% endif %}
+            <span class="card-badge level-{{ exercise.level }}">{{ exercise.level|title }}</span>
+          </div>
+          <div class="card-body">
+            <span class="card-category">{{ exercise.category.name }}</span>
+            <h4>{{ exercise.name|truncatewords:5 }}</h4>
+            <div class="macro-row">
+              <span><i class="fa-regular fa-clock"></i> {{ exercise.duration_minutes }} min</span>
+              <span><i class="fa-solid fa-fire"></i> {{ exercise.calories_burned }} kcal</span>
+            </div>
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- Featured Foods -->
+<section class="section-padding {% if user.is_authenticated and personalized_food_recs %}pt-0{% endif %}">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="section-label">Popular</span>
+        <h2>Trending Healthy Meals</h2>
+      </div>
+      <a href="{% url 'food_catalog' %}" class="btn-outline btn-sm">See All</a>
+    </div>
+    <div class="items-grid">
+      {% for food in featured_foods|slice:":8" %}
+        <a href="{% url 'food_detail' food.slug %}" class="item-card food-card">
+          <div class="card-image">
+            {% if food.cover_image %}
+              <img src="{{ food.cover_image.url }}" alt="{{ food.name }}">
+            {% else %}
+              <div class="card-image-placeholder food-placeholder">🥗</div>
+            {% endif %}
+            <span class="card-badge">{{ food.meal_time|title }}</span>
+          </div>
+          <div class="card-body">
+            <span class="card-category">{{ food.category.name }}</span>
+            <h4>{{ food.name|truncatewords:5 }}</h4>
+            <div class="macro-row">
+              <span><i class="fa-solid fa-fire-flame-curved"></i> {{ food.calories }} kcal</span>
+              <span><i class="fa-solid fa-drumstick-bite"></i> {{ food.protein_g }}g protein</span>
+            </div>
+            {% if food.total_rating > 0 %}
+              <div class="card-rating">
+                <i class="fa-solid fa-star"></i> {{ food.total_rating|floatformat:1 }}
+              </div>
+            {% endif %}
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Featured Exercises -->
+<section class="section-padding pt-0">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="section-label">Popular</span>
+        <h2>Top Workouts</h2>
+      </div>
+      <a href="{% url 'exercise_catalog' %}" class="btn-outline btn-sm">See All</a>
+    </div>
+    <div class="items-grid">
+      {% for exercise in featured_exercises|slice:":8" %}
+        <a href="{% url 'exercise_detail' exercise.slug %}" class="item-card exercise-card">
+          <div class="card-image">
+            {% if exercise.cover_image %}
+              <img src="{{ exercise.cover_image.url }}" alt="{{ exercise.name }}">
+            {% else %}
+              <div class="card-image-placeholder ex-placeholder">🏋️</div>
+            {% endif %}
+            <span class="card-badge level-{{ exercise.level }}">{{ exercise.level|title }}</span>
+          </div>
+          <div class="card-body">
+            <span class="card-category">{{ exercise.category.name }}</span>
+            <h4>{{ exercise.name|truncatewords:5 }}</h4>
+            <div class="macro-row">
+              <span><i class="fa-regular fa-clock"></i> {{ exercise.duration_minutes }} min</span>
+              <span><i class="fa-solid fa-fire"></i> {{ exercise.calories_burned }} kcal</span>
+            </div>
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+{% if not user.is_authenticated %}
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-inner">
+      <h2>Start Your Health Journey Today</h2>
+      <p>Create a free account to unlock personalized food and exercise recommendations.</p>
+      <a href="{% url 'signup' %}" class="btn-primary btn-lg">Get Started — It's Free</a>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% endblock %}

@@ -1,0 +1,58 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    ports:
+      - "${DB_PORT}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - vitafit_network
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    networks:
+      - vitafit_network
+
+  vitafit:
+    build: .
+    ports:
+      - "${APP_PORT:-8000}:8000"
+    networks:
+      - vitafit_network
+    depends_on:
+      - db
+      - redis
+    volumes:
+      - ./staticfiles:/app/staticfiles:z
+      - ./media:/app/media:z
+
+  celery:
+    build: .
+    command: celery -A vitafit worker --loglevel=info
+    networks:
+      - vitafit_network
+    depends_on:
+      - db
+      - vitafit
+
+  celery-beat:
+    build: .
+    command: celery -A vitafit beat --loglevel=info
+    networks:
+      - vitafit_network
+    depends_on:
+      - db
+      - vitafit
+
+networks:
+  vitafit_network:
+    driver: bridge
+
+volumes:
+  postgres_data:
