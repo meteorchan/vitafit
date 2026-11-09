@@ -10,6 +10,7 @@ from django.shortcuts import render, redirect
 from django.views.decorators.http import require_POST
 
 from .forms import LoginForm, RegistrationForm, ProfileForm
+from .security import safe_next_url, is_locked_out, register_failure, reset_failures, LOCKOUT_SECONDS
 
 logger = logging.getLogger(__name__)
 
@@ -25,21 +26,25 @@ def signin(request):
             password = form.cleaned_data["password"]
             remember_me = form.cleaned_data["remember_me"]
 
+            # keamanan: batasi percobaan login yang gagal (brute force)
+            if is_locked_out(email, request):
+                messages.error(
+                    request,
+                    f"Terlalu banyak percobaan login yang gagal. Silakan coba lagi dalam {LOCKOUT_SECONDS // 60} menit.",
+                )
+                return render(request, "registration/login.html", {"form": form}, status=429)
+
             user = authenticate(request, username=email, password=password)
             if user is not None:
-                if not user.is_active:
-                    messages.error(request, "Your account has been disabled.")
-                    return render(request, "registration/login.html", {"form": form})
+                reset_failures(email, request)
                 login(request, user)
                 if remember_me:
                     request.session.set_expiry(timedelta(days=7))
                 else:
                     request.session.set_expiry(0)
-                next_url = request.GET.get("next", "/")
-                # keamanan: pastikan next URL tidak redirect ke domain lain
-                if next_url and not next_url.startswith("/"):
-                    next_url = "/"
-                return redirect(next_url)
+                # keamanan: next hanya boleh mengarah ke halaman di aplikasi ini
+                return redirect(safe_next_url(request))
+            register_failure(email, request)
 
         messages.error(request, "Email atau password yang Anda masukkan tidak valid.")
     else:
@@ -66,10 +71,10 @@ def signup(request):
                     return render(request, "registration/signup.html", {"form": form})
                 user.set_password(password)
                 user.save()
-                login(request, user)
+                login(request, user, backend="accounts.backends.EmailBackend")
                 request.session.set_expiry(timedelta(days=1))
                 messages.success(request, f"Selamat datang, {user.get_first_name}! Akun Anda berhasil dibuat.")
-                return redirect(request.GET.get("next", "/"))
+                return redirect(safe_next_url(request))
             except Exception as e:
                 logger.error(f"Error saving user: {e}")
                 messages.error(request, "Terjadi kesalahan saat membuat akun. Silakan coba lagi.")

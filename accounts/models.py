@@ -46,8 +46,18 @@ class User(AbstractUser):
 
     def save(self, *args, **kwargs):
         if not self.username:
-            self.username = self.email.split("@")[0]
+            self.username = self._generate_unique_username()
         super().save(*args, **kwargs)
+
+    def _generate_unique_username(self):
+        """Username dibuat dari bagian depan email; jika sudah dipakai, diberi akhiran angka
+        (rina, rina1, rina2, ...) agar dua email berbeda dengan awalan sama tetap bisa mendaftar."""
+        base = (self.email.split("@")[0] or "user")[:140]
+        candidate, n = base, 1
+        while type(self).objects.filter(username=candidate).exclude(pk=self.pk).exists():
+            candidate = f"{base}{n}"
+            n += 1
+        return candidate
 
     @property
     def get_first_name(self):

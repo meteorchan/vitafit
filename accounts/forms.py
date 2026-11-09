@@ -90,7 +90,7 @@ class RegistrationForm(forms.ModelForm):
 
     def clean_email(self):
         email = self.cleaned_data.get("email")
-        if User.objects.filter(email=email).exists():
+        if User.objects.filter(email__iexact=email).exists():
             raise ValidationError("Email ini sudah terdaftar. Silakan gunakan email lain atau masuk.")
         return email.lower()
 
@@ -135,3 +135,24 @@ class ProfileForm(forms.ModelForm):
             "weight_kg": forms.NumberInput(attrs={"class": "form-control", "step": "0.1", "min": 20, "max": 300}),
             "height_cm": forms.NumberInput(attrs={"class": "form-control", "step": "0.1", "min": 100, "max": 250}),
         }
+
+    def _check_range(self, field, low, high, label):
+        value = self.cleaned_data.get(field)
+        if value is not None and not (low <= value <= high):
+            raise ValidationError(f"{label} harus di antara {low} dan {high}.")
+        return value
+
+    def clean_age(self):
+        return self._check_range("age", 10, 100, "Usia")
+
+    def clean_weight_kg(self):
+        return self._check_range("weight_kg", 20, 300, "Berat badan")
+
+    def clean_height_cm(self):
+        return self._check_range("height_cm", 100, 250, "Tinggi badan")
+
+    def clean_profile_picture(self):
+        pic = self.cleaned_data.get("profile_picture")
+        if pic and hasattr(pic, "size") and pic.size > 2 * 1024 * 1024:
+            raise ValidationError("Ukuran foto profil maksimal 2 MB.")
+        return pic

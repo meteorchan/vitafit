@@ -14,7 +14,7 @@ class FoodRecommendationMetrics:
         self.results = {}
 
     def calculate_precision_at_k(self, user, k=10):
-        logs = FoodLog.objects.filter(user=user).select_related("food").order_by("created_at")
+        logs = FoodLog.objects.filter(user=user).select_related("food").order_by("created_at", "id")
         if logs.count() < 2:
             return None
 
@@ -33,7 +33,7 @@ class FoodRecommendationMetrics:
         return hits / k if k > 0 else 0
 
     def calculate_recall_at_k(self, user, k=10):
-        logs = FoodLog.objects.filter(user=user).select_related("food").order_by("created_at")
+        logs = FoodLog.objects.filter(user=user).select_related("food").order_by("created_at", "id")
         if logs.count() < 2:
             return None
 
@@ -117,7 +117,7 @@ class ExerciseRecommendationMetrics:
         self.results = {}
 
     def calculate_precision_at_k(self, user, k=10):
-        logs = ExerciseLog.objects.filter(user=user).select_related("exercise").order_by("created_at")
+        logs = ExerciseLog.objects.filter(user=user).select_related("exercise").order_by("created_at", "id")
         if logs.count() < 2:
             return None
 
@@ -136,7 +136,7 @@ class ExerciseRecommendationMetrics:
         return hits / k if k > 0 else 0
 
     def calculate_recall_at_k(self, user, k=10):
-        logs = ExerciseLog.objects.filter(user=user).select_related("exercise").order_by("created_at")
+        logs = ExerciseLog.objects.filter(user=user).select_related("exercise").order_by("created_at", "id")
         if logs.count() < 2:
             return None
 

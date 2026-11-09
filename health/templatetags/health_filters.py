@@ -44,3 +44,9 @@ def calorie_bar_width(calories, max_cal=800):
         return min(100, int((int(calories) / max_cal) * 100))
     except (ValueError, TypeError):
         return 0
+
+
+@register.filter
+def humanize_tag(value):
+    """Ubah tag seperti 'weight_loss' menjadi 'Weight Loss'."""
+    return str(value).replace("_", " ").title()

@@ -46,8 +46,8 @@
           <h5>Meal Time</h5>
           <ul class="filter-list">
             <li><a href="?search={{ search }}{% if selected_category %}&category={{ selected_category }}{% endif %}" class="{% if not selected_meal_time %}active{% endif %}">All</a></li>
-            {% for val, label in "breakfast:Breakfast,lunch:Lunch,dinner:Dinner,snack:Snack,any:Any Time"|split_tags %}
-              <li><a href="?meal_time={{ val }}&search={{ search }}{% if selected_category %}&category={{ selected_category }}{% endif %}">{{ label }}</a></li>
+            {% for val, label in meal_times %}
+              <li><a href="?meal_time={{ val }}&search={{ search }}{% if selected_category %}&category={{ selected_category }}{% endif %}" class="{% if selected_meal_time == val %}active{% endif %}">{{ label }}</a></li>
             {% endfor %}
           </ul>
         </div>

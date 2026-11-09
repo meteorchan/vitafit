@@ -61,7 +61,7 @@
         {% if exercise.goal_tags %}
           <div class="tags-row">
             {% for tag in exercise.goal_tag_list %}
-              <span class="tag tag-blue">{{ tag|replace_:'_',' '|title }}</span>
+              <span class="tag tag-blue">{{ tag|humanize_tag }}</span>
             {% endfor %}
           </div>
         {% endif %}

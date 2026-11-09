@@ -42,8 +42,24 @@ def index(request):
     })
 
 
+def _parse_number(raw, cast, low, high):
+    """Ubah input form menjadi angka dan pastikan berada di rentang [low, high].
+    Mengembalikan None jika input kosong, bukan angka, NaN/inf, atau di luar rentang."""
+    try:
+        value = cast(raw)
+    except (TypeError, ValueError):
+        return None
+    if value != value or value in (float("inf"), float("-inf")):  # NaN / tak hingga
+        return None
+    return value if low <= value <= high else None
+
+
+def _valid_id(raw):
+    return raw if raw and str(raw).isdigit() else None
+
+
 def food_catalog(request):
-    category_id = request.GET.get("category")
+    category_id = _valid_id(request.GET.get("category"))
     search = request.GET.get("search", "")
     meal_time = request.GET.get("meal_time", "")
     page_number = request.GET.get("page", 1)
@@ -67,6 +83,7 @@ def food_catalog(request):
         "search": search,
         "selected_category": category_id,
         "selected_meal_time": meal_time,
+        "meal_times": Food.MEAL_TIME_CHOICES,
     })
 
 
@@ -102,7 +119,7 @@ def food_detail(request, slug):
 
 
 def exercise_catalog(request):
-    category_id = request.GET.get("category")
+    category_id = _valid_id(request.GET.get("category"))
     search = request.GET.get("search", "")
     level = request.GET.get("level", "")
     page_number = request.GET.get("page", 1)
@@ -164,7 +181,10 @@ def exercise_detail(request, slug):
 @require_POST
 def log_food(request, slug):
     food = get_object_or_404(Food, slug=slug)
-    servings = float(request.POST.get("servings", 1.0))
+    servings = _parse_number(request.POST.get("servings", 1.0), float, 0.25, 20)
+    if servings is None:
+        messages.error(request, "Jumlah serving harus berupa angka antara 0,25 dan 20.")
+        return redirect("food_detail", slug=slug)
     FoodLog.objects.create(user=request.user, food=food, servings=servings)
     food.total_logged += 1
     food.save(update_fields=["total_logged"])
@@ -176,7 +196,10 @@ def log_food(request, slug):
 @require_POST
 def log_exercise(request, slug):
     exercise = get_object_or_404(Exercise, slug=slug)
-    duration = int(request.POST.get("duration_minutes", exercise.duration_minutes))
+    duration = _parse_number(request.POST.get("duration_minutes", exercise.duration_minutes), int, 1, 600)
+    if duration is None:
+        messages.error(request, "Durasi harus berupa angka bulat antara 1 dan 600 menit.")
+        return redirect("exercise_detail", slug=slug)
     calories = int(exercise.calories_burned * (duration / max(exercise.duration_minutes, 1)))
     ExerciseLog.objects.create(
         user=request.user,
@@ -195,10 +218,12 @@ def log_exercise(request, slug):
 @require_POST
 def rate_food(request, slug):
     food = get_object_or_404(Food, slug=slug)
-    rating_val = int(request.POST.get("rating", 0))
-    review_text = request.POST.get("review", "")
+    rating_val = _parse_number(request.POST.get("rating"), int, 1, 5)
+    review_text = request.POST.get("review", "")[:2000]
 
-    if 1 <= rating_val <= 5:
+    if rating_val is None:
+        messages.error(request, "Pilih rating antara 1 sampai 5 bintang.")
+    else:
         FoodRating.objects.update_or_create(
             user=request.user,
             food=food,
@@ -213,10 +238,12 @@ def rate_food(request, slug):
 @require_POST
 def rate_exercise(request, slug):
     exercise = get_object_or_404(Exercise, slug=slug)
-    rating_val = int(request.POST.get("rating", 0))
-    review_text = request.POST.get("review", "")
+    rating_val = _parse_number(request.POST.get("rating"), int, 1, 5)
+    review_text = request.POST.get("review", "")[:2000]
 
-    if 1 <= rating_val <= 5:
+    if rating_val is None:
+        messages.error(request, "Pilih rating antara 1 sampai 5 bintang.")
+    else:
         ExerciseRating.objects.update_or_create(
             user=request.user,
             exercise=exercise,

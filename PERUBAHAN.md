@@ -1,0 +1,43 @@
+# Catatan Perbaikan (Oktober 2026)
+
+Perbaikan yang dilakukan saat pengujian untuk laporan Tugas Akhir:
+
+1. **Login dengan email selalu gagal** – ditambahkan `accounts/backends.py` (EmailBackend) dan
+   `AUTHENTICATION_BACKENDS` di `vitafit/settings.py`. Login otomatis setelah registrasi kini memakai
+   `backend="accounts.backends.EmailBackend"`. Cek email duplikat dibuat tidak peka huruf besar/kecil.
+2. **Halaman katalog makanan error 500** – loop meal time di `food_catalog.html` kini memakai
+   `meal_times` (dikirim dari `health/views.py` = `Food.MEAL_TIME_CHOICES`).
+3. **Halaman detail olahraga error** – filter `replace_` yang tidak ada diganti `humanize_tag`
+   (ditambahkan di `health/templatetags/health_filters.py`).
+4. **Urutan data latih/uji metrik tidak stabil** – `order_by("created_at", "id")` di `recommender/metrics.py`.
+5. **Migrations** – folder `migrations/` untuk accounts, health, recommender ditambahkan
+   (sebelumnya tidak ada, padahal `entrypoint.sh` menjalankan `migrate`).
+6. **Pengujian otomatis** – 31 test awal di `accounts/tests.py`, `health/tests.py`, `recommender/tests.py`.
+
+Menjalankan test tanpa PostgreSQL/Redis (SQLite + Celery eager):
+
+    DJANGO_SETTINGS_MODULE=vitafit.settings_local python manage.py test
+    coverage run --source=accounts,health,recommender,vitafit manage.py test && coverage report
+
+Skrip evaluasi pada folder `tools/` (membuat 20 pengguna simulasi dan mengukur waktu proses)
+dijalankan setelah `seed_data` dan `train_recommender`.
+
+## Perbaikan keamanan (November 2026)
+
+7. **Open redirect** – `?next=//evil.com` pada login dan `?next=` apa pun pada registrasi sebelumnya bisa
+   mengarahkan ke situs lain. Sekarang memakai `safe_next_url()` di `accounts/security.py`
+   (`url_has_allowed_host_and_scheme` dari Django).
+8. **Batas percobaan login** – 5 kali gagal (per email + IP) → login dikunci 15 menit (HTTP 429).
+   Bisa diatur lewat `LOGIN_MAX_ATTEMPTS` dan `LOGIN_LOCKOUT_SECONDS` di `.env`.
+9. **Username bentrok** – rina@lain.com kini bisa daftar walau rina@vitafit.id sudah ada (username jadi `rina1`).
+10. **Validasi input** – serving 0,25–20, durasi 1–600 menit, rating 1–5; input bukan angka/NaN tidak lagi
+    membuat error 500; `?category=abc` aman; profil memvalidasi usia/berat/tinggi dan foto maks. 2 MB.
+11. **Pengaturan produksi** – `DEBUG` bawaan sekarang `False`; aplikasi menolak jalan dengan `SECRET_KEY`
+    bawaan saat `DEBUG=False`; cookie aman, HTTPS redirect, dan HSTS aktif otomatis saat produksi;
+    `django_browser_reload` hanya aktif saat `DEBUG=True`.
+    Untuk pengembangan lokal pastikan `.env` berisi `DEBUG=True` (sudah begitu di `.env.example`).
+12. **Test** – total 48 test (17 baru untuk keamanan & validasi), coverage 79%.
+
+Sebelum deploy: buat SECRET_KEY acak, misalnya
+`python -c "import secrets; print(secrets.token_urlsafe(50))"`, isi `ALLOWED_HOSTS` dengan domainmu,
+lalu jalankan `python manage.py check --deploy`.
