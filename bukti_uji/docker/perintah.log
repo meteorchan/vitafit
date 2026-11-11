@@ -1,0 +1,287 @@
+Uji Docker Compose VitaFit - 11/11/2026 23:56:10,53 
+Client:
+ Version:           29.9.3
+ API version:       1.56
+ Go version:        go1.26.10
+ Git commit:        5457199
+ Built:             Tue Nov  3 21:46:10 2026
+ OS/Arch:           windows/amd64
+ Context:           desktop-linux
+
+Server: Docker Desktop 4.99.0 (245822)
+ Engine:
+  Version:          29.9.3
+  API version:      1.56 (minimum version 1.40)
+  Go version:       go1.26.10
+  Git commit:       70efc0e
+  Built:            Tue Nov  3 21:41:42 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+ runc:
+  Version:          1.5.2
+  GitCommit:        v1.5.2-0-g29dd3dc2
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+Docker Compose version v5.7.0
+$ docker compose up -d --build --wait 
+ Image vitafit-vitafit Building 
+ Image vitafit-celery Building 
+ Image vitafit-celery-beat Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.54kB done
+#1 DONE 0.0s
+
+#2 [vitafit internal] load build definition from Dockerfile
+#2 transferring dockerfile:
+#2 transferring dockerfile: 1.53kB 0.2s done
+#2 DONE 0.3s
+
+#3 [vitafit internal] load metadata for docker.io/library/python:3.13-slim
+#3 ...
+
+#4 [auth] library/python:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#5 [vitafit internal] load metadata for ghcr.io/astral-sh/uv:latest
+#5 DONE 2.8s
+
+#3 [vitafit internal] load metadata for docker.io/library/python:3.13-slim
+#3 DONE 2.8s
+
+#6 [vitafit internal] load .dockerignore
+#6 transferring context: 107B 0.0s done
+#6 DONE 0.1s
+
+#7 [celery-beat internal] load build context
+#7 DONE 0.0s
+
+#8 [vitafit builder 1/7] FROM docker.io/library/python:3.13-slim@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90
+#8 resolve docker.io/library/python:3.13-slim@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90
+#8 resolve docker.io/library/python:3.13-slim@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90 0.2s done
+#8 DONE 0.2s
+
+#9 [celery-beat] FROM ghcr.io/astral-sh/uv:latest@sha256:96f40d3904aad8d0bd010539001d36c8e2188b981e1334471a90c4a1d93bb490
+#9 resolve ghcr.io/astral-sh/uv:latest@sha256:96f40d3904aad8d0bd010539001d36c8e2188b981e1334471a90c4a1d93bb490 0.2s done
+#9 DONE 0.2s
+
+#7 [celery internal] load build context
+#7 transferring context: 394.68kB 0.6s done
+#7 DONE 0.7s
+
+#10 [vitafit builder 2/7] COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
+#10 CACHED
+
+#11 [vitafit builder 3/7] WORKDIR /app
+#11 CACHED
+
+#12 [celery-beat builder 4/7] RUN groupadd -g "1000" appuser     && useradd --create-home --no-log-init -u "1000" -g "1000" appuser     && mkdir -p /app/staticfiles     && chown appuser:appuser -R /app/staticfiles /app
+#12 CACHED
+
+#13 [celery-beat builder 5/7] RUN --mount=type=cache,target=/root/.cache/uv     --mount=type=bind,source=uv.lock,target=uv.lock     --mount=type=bind,source=pyproject.toml,target=pyproject.toml     uv sync --locked --no-install-project --no-editable --no-dev
+#13 10.95 Using CPython 3.13.18 interpreter at: /usr/local/bin/python3
+#13 10.96 Creating virtual environment at: .venv
+#13 11.27 Resolved 78 packages in 136ms
+#13 13.00 Downloading pillow (6.8MiB)
+#13 13.04 Downloading django (7.9MiB)
+#13 13.15 Downloading scikit-learn (8.7MiB)
+#13 13.20 Downloading numpy (15.9MiB)
+#13 13.22 Downloading scipy (33.7MiB)
+#13 13.24 Downloading granian (4.8MiB)
+#13 13.26 Downloading psycopg-binary (5.0MiB)
+#13 40.35  Downloaded granian
+#13 41.07  Downloaded psycopg-binary
+#13 45.26  Downloaded pillow
+#13 48.47  Downloaded scikit-learn
+#13 54.63  Downloaded django
+#13 54.82  Downloaded numpy
+#13 63.40  Downloaded scipy
+#13 63.42 Prepared 51 packages in 52.09s
+#13 98.96 Installed 51 packages in 35.52s
+#13 139.0 Bytecode compiled 4364 files in 40.06s
+#13 139.0  + amqp==5.4.2
+#13 139.1  + asgiref==3.13.0
+#13 139.1  + billiard==4.3.2
+#13 139.1  + celery==5.6.3
+#13 139.1  + certifi==2026.10.23
+#13 139.1  + charset-normalizer==3.5.2
+#13 139.1  + click==8.5.1
+#13 139.1  + click-didyoumean==0.3.1
+#13 139.1  + click-plugins==1.1.1.2
+#13 139.1  + click-repl==0.4.1
+#13 139.1  + cloudpickle==3.1.2
+#13 139.1  + cron-descriptor==1.4.5
+#13 139.1  + django==5.2.19
+#13 139.1  + django-admin-interface==0.32.0
+#13 139.1  + django-browser-reload==1.21.0
+#13 139.1  + django-celery-beat==2.9.0
+#13 139.1  + django-colorfield==0.14.0
+#13 139.1  + django-timezone-field==7.2.2
+#13 139.1  + django-widget-tweaks==1.5.1
+#13 139.1  + environs==15.2.0
+#13 139.1  + granian==2.8.7
+#13 139.1  + hiredis==3.5.0
+#13 139.1  + idna==3.20
+#13 139.1  + joblib==1.6.0
+#13 139.1  + kombu==5.7.0
+#13 139.1  + marshmallow==4.4.0
+#13 139.1  + narwhals==2.28.0
+#13 139.1  + numpy==2.5.4
+#13 139.1  + packaging==26.3
+#13 139.1  + pillow==13.0.0
+#13 139.1  + prompt-toolkit==3.0.53
+#13 139.1  + psycopg==3.3.8
+#13 139.1  + psycopg-binary==3.3.8
+#13 139.1  + python-crontab==3.4.0
+#13 139.1  + python-dateutil==2.9.0.post0
+#13 139.1  + python-dotenv==1.2.4
+#13 139.1  + python-slugify==8.0.4
+#13 139.1  + redis==8.1.0
+#13 139.1  + requests==2.34.2
+#13 139.1  + scikit-learn==1.9.1
+#13 139.1  + scipy==1.18.1
+#13 139.1  + six==1.17.0
+#13 139.1  + sqlparse==0.6.1
+#13 139.1  + text-unidecode==1.3
+#13 139.1  + threadpoolctl==3.8.0
+#13 139.1  + typing-extensions==4.16.0
+#13 139.1  + tzdata==2026.6
+#13 139.1  + tzlocal==5.4.5
+#13 139.1  + urllib3==2.8.0
+#13 139.1  + vine==5.1.0
+#13 139.1  + wcwidth==0.9.4
+#13 DONE 140.8s
+
+#14 [celery-beat builder 6/7] COPY . /app/
+#14 DONE 3.4s
+
+#15 [celery-beat builder 7/7] RUN --mount=type=cache,target=/root/.cache/uv     uv sync --locked --no-editable --no-dev
+#15 2.700 Resolved 78 packages in 30ms
+#15 5.325 Bytecode compiled 4364 files in 2.55s
+#15 DONE 5.5s
+
+#16 [celery-beat stage-1 2/7] RUN useradd -m -r appuser &&     mkdir /app &&     chown -R appuser /app
+#16 CACHED
+
+#17 [celery-beat stage-1 3/7] WORKDIR /app
+#17 CACHED
+
+#18 [celery-beat stage-1 4/7] RUN apt-get update && apt-get install -y     ca-certificates openssl tzdata     python3-dev build-essential     libpq-dev postgresql-client     && update-ca-certificates     && rm -rf /var/lib/apt/lists/*
+#18 CACHED
+
+#16 [vitafit stage-1 2/7] RUN useradd -m -r appuser &&     mkdir /app &&     chown -R appuser /app
+#16 CACHED
+
+#17 [vitafit stage-1 3/7] WORKDIR /app
+#17 CACHED
+
+#19 [celery stage-1 5/7] COPY --from=builder --chown=appuser:appuser /app /app
+#19 DONE 35.9s
+
+#20 [celery-beat stage-1 6/7] RUN mkdir -p /app/media /app/staticfiles /app/recommender/pickles && chown -R appuser /app/media /app/staticfiles /app/recommender/pickles
+#20 DONE 3.5s
+
+#21 [vitafit stage-1 7/7] RUN sed -i 's/\r$//' /app/entrypoint.sh && chmod +x /app/entrypoint.sh
+#21 DONE 0.9s
+
+#22 [celery-beat] exporting to image
+#22 exporting layers
+#22 ...
+
+#23 [vitafit] exporting to image
+#23 ...
+
+#24 [celery] exporting to image
+#24 ...
+
+#22 [celery-beat] exporting to image
+#22 exporting layers 111.1s done
+#22 exporting manifest sha256:abfb47d5f14e831a86403508c6cb424e16431b1c8082e63a89cab1b0fbc15642 0.1s done
+#22 exporting config sha256:2326a141e678c2651e32ad261e0d119190fa10a9e42fbc06ccbf6da0787598d3
+#22 exporting config sha256:2326a141e678c2651e32ad261e0d119190fa10a9e42fbc06ccbf6da0787598d3 0.3s done
+#22 exporting attestation manifest sha256:8089ea04d316c6c6f91942c38adec5a5edc76c08b20917be847fe185f21dd45f
+#22 exporting attestation manifest sha256:8089ea04d316c6c6f91942c38adec5a5edc76c08b20917be847fe185f21dd45f 0.3s done
+#22 exporting manifest list sha256:898b199746f9f67b4147b8ad38cccdeff3976c669a756c228647251364602bb0
+#22 exporting manifest list sha256:898b199746f9f67b4147b8ad38cccdeff3976c669a756c228647251364602bb0 0.2s done
+#22 naming to docker.io/library/vitafit-celery-beat:latest
+#22 naming to docker.io/library/vitafit-celery-beat:latest 0.1s done
+#22 unpacking to docker.io/library/vitafit-celery-beat:latest
+#22 ...
+
+#23 [vitafit] exporting to image
+#23 exporting layers 111.1s done
+#23 exporting manifest sha256:c3b8dee542bf152bf1fbd93e8e31042f663cd4618f4a1632d6b195d6c8e1a64b 0.1s done
+#23 exporting config sha256:085aeff0b4cbfa4821f80124aa5b2026829711e4cb08a472b9031e85604f8199 0.3s done
+#23 exporting attestation manifest sha256:9cf466aa6cf9d09166159999964c9a0a921523d59b85f33c75d7d016a12f0475 0.2s done
+#23 exporting manifest list sha256:b6e952f38741602c3636d5711d9b41b9048b20013df95e81030e09d29f117f26 0.1s done
+#23 naming to docker.io/library/vitafit-vitafit:latest 0.1s done
+#23 unpacking to docker.io/library/vitafit-vitafit:latest
+#23 ...
+
+#24 [celery] exporting to image
+#24 exporting layers 111.1s done
+#24 exporting manifest sha256:5a51245475f5d2c3bc59943e52c527d0bd8ddd6a101b2829c86a47398e073125 0.2s done
+#24 exporting config sha256:277b1c3e0928aa5267559dc4e3da35ecf74f12028aee450e7785523b4a3107ea 0.3s done
+#24 exporting attestation manifest sha256:8a8bef993958b34fad3b3833ba0c2dca7e13e06bb31306b44bf2a6d32a76130f 0.3s done
+#24 exporting manifest list sha256:c912204519f1ba109034ec20c0006498c310970a2b4adac655e32a4e685e76a2 0.1s done
+#24 naming to docker.io/library/vitafit-celery:latest 0.0s done
+#24 unpacking to docker.io/library/vitafit-celery:latest
+#24 unpacking to docker.io/library/vitafit-celery:latest 98.9s done
+#24 ...
+
+#22 [celery-beat] exporting to image
+#22 unpacking to docker.io/library/vitafit-celery-beat:latest 99.3s done
+#22 DONE 212.1s
+
+#23 [vitafit] exporting to image
+#23 unpacking to docker.io/library/vitafit-vitafit:latest 99.4s done
+#23 DONE 212.3s
+
+#24 [celery] exporting to image
+#24 DONE 212.4s
+
+#25 [vitafit] resolving provenance for metadata file
+#25 ...
+
+#26 [celery-beat] resolving provenance for metadata file
+#26 DONE 1.7s
+
+#25 [vitafit] resolving provenance for metadata file
+#25 DONE 1.7s
+
+#27 [celery] resolving provenance for metadata file
+#27 DONE 0.9s
+ Image vitafit-vitafit Built 
+ Image vitafit-celery Built 
+ Image vitafit-celery-beat Built 
+ Container vitafit-db-1 Running 
+ Container vitafit-redis-1 Running 
+ Container vitafit-vitafit-1 Recreate 
+ Container vitafit-vitafit-1 Recreated 
+ Container vitafit-celery-1 Recreate 
+ Container vitafit-celery-beat-1 Recreate 
+ Container vitafit-celery-1 Recreated 
+ Container vitafit-celery-beat-1 Recreated 
+ Container vitafit-db-1 Waiting 
+ Container vitafit-redis-1 Waiting 
+ Container vitafit-db-1 Healthy 
+ Container vitafit-redis-1 Healthy 
+ Container vitafit-vitafit-1 Starting 
+ Container vitafit-vitafit-1 Started 
+ Container vitafit-celery-beat-1 Starting 
+ Container vitafit-celery-1 Starting 
+ Container vitafit-celery-beat-1 Started 
+ Container vitafit-celery-1 Started 
+ Container vitafit-redis-1 Waiting 
+ Container vitafit-vitafit-1 Waiting 
+ Container vitafit-celery-1 Waiting 
+ Container vitafit-celery-beat-1 Waiting 
+ Container vitafit-db-1 Waiting 
+ Container vitafit-celery-1 Healthy 
+ Container vitafit-redis-1 Healthy 
+ Container vitafit-vitafit-1 Healthy 
+ Container vitafit-db-1 Healthy 
+ Container vitafit-celery-beat-1 Healthy 

@@ -20,7 +20,7 @@ health/tasks.py                                              26     11      0   
 health/templatetags/__init__.py                               0      0      0      0   100%
 health/templatetags/health_filters.py                        34      2      2      0    94%
 health/urls.py                                                3      0      0      0   100%
-health/views.py                                             174     16     28      6    89%
+health/views.py                                             180     16     28      6    89%
 recommender/__init__.py                                       0      0      0      0   100%
 recommender/admin.py                                         10      0      0      0   100%
 recommender/apps.py                                           4      0      0      0   100%
@@ -45,4 +45,4 @@ vitafit/helpers.py                                            4      4      0   
 vitafit/settings.py                                          61      9      6      3    82%
 vitafit/urls.py                                               7      1      2      1    78%
 -------------------------------------------------------------------------------------------
-TOTAL                                                      1389     87    250     40    92%
+TOTAL                                                      1395     87    250     40    92%

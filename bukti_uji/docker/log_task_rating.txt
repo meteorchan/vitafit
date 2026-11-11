@@ -1,0 +1,4 @@
+celery-1  |   . health.tasks.update_food_rating
+celery-1  | [2026-11-12 00:05:04,857: INFO/MainProcess] celery@622bb4e1ac4e ready.
+celery-1  | [2026-11-12 00:06:50,826: INFO/MainProcess] Task health.tasks.update_food_rating[58b9215c-69f4-4cee-aefd-294ca0a6256f] received
+celery-1  | [2026-11-12 00:06:51,254: INFO/ForkPoolWorker-7] Task health.tasks.update_food_rating[58b9215c-69f4-4cee-aefd-294ca0a6256f] succeeded in 0.3998203129999638s: None

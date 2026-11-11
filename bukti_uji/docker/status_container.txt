@@ -1,0 +1,6 @@
+NAME                    IMAGE                 COMMAND                  SERVICE       CREATED          STATUS                    PORTS
+vitafit-celery-1        vitafit-celery        "celery -A vitafit w…"   celery        22 seconds ago   Up 4 seconds              8000/tcp
+vitafit-celery-beat-1   vitafit-celery-beat   "celery -A vitafit b…"   celery-beat   22 seconds ago   Up 5 seconds              8000/tcp
+vitafit-db-1            postgres:17           "docker-entrypoint.s…"   db            15 minutes ago   Up 15 minutes (healthy)   0.0.0.0:5433->5432/tcp, [::]:5433->5432/tcp
+vitafit-redis-1         redis:7-alpine        "docker-entrypoint.s…"   redis         15 minutes ago   Up 15 minutes (healthy)   0.0.0.0:6380->6379/tcp, [::]:6380->6379/tcp
+vitafit-vitafit-1       vitafit-vitafit       "/app/entrypoint.sh"     vitafit       31 seconds ago   Up 7 seconds              0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp

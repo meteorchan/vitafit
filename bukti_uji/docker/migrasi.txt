@@ -1,0 +1,100 @@
+$ manage.py check 
+System check identified no issues (0 silenced).
+ 
+$ manage.py showmigrations 
+accounts
+ [X] 0001_initial
+admin
+ [X] 0001_initial
+ [X] 0002_logentry_remove_auto_add
+ [X] 0003_logentry_add_action_flag_choices
+admin_interface
+ [X] 0001_initial
+ [X] 0002_add_related_modal
+ [X] 0003_add_logo_color
+ [X] 0004_rename_title_color
+ [X] 0005_add_recent_actions_visible
+ [X] 0006_bytes_to_str
+ [X] 0007_add_favicon
+ [X] 0008_change_related_modal_background_opacity_type
+ [X] 0009_add_enviroment
+ [X] 0010_add_localization
+ [X] 0011_add_environment_options
+ [X] 0012_update_verbose_names
+ [X] 0013_add_related_modal_close_button
+ [X] 0014_name_unique
+ [X] 0015_add_language_chooser_active
+ [X] 0016_add_language_chooser_display
+ [X] 0017_change_list_filter_dropdown
+ [X] 0018_theme_list_filter_sticky
+ [X] 0019_add_form_sticky
+ [X] 0020_module_selected_colors
+ [X] 0021_file_extension_validator
+ [X] 0022_add_logo_max_width_and_height
+ [X] 0023_theme_foldable_apps
+ [X] 0024_remove_theme_css
+ [X] 0025_theme_language_chooser_control
+ [X] 0026_theme_list_filter_highlight
+ [X] 0027_theme_list_filter_removal_links
+ [X] 0028_theme_show_fieldsets_as_tabs_and_more
+ [X] 0029_theme_css_generic_link_active_color
+ [X] 0030_theme_collapsible_stacked_inlines_and_more
+ [X] 0031_theme_form_actions_sticky
+ [X] 0032_alter_theme_defaults
+auth
+ [X] 0001_initial
+ [X] 0002_alter_permission_name_max_length
+ [X] 0003_alter_user_email_max_length
+ [X] 0004_alter_user_username_opts
+ [X] 0005_alter_user_last_login_null
+ [X] 0006_require_contenttypes_0002
+ [X] 0007_alter_validators_add_error_messages
+ [X] 0008_alter_user_username_max_length
+ [X] 0009_alter_user_last_name_max_length
+ [X] 0010_alter_group_name_max_length
+ [X] 0011_update_proxy_permissions
+ [X] 0012_alter_user_first_name_max_length
+contenttypes
+ [X] 0001_initial
+ [X] 0002_remove_content_type_name
+django_celery_beat
+ [X] 0001_initial
+ [X] 0002_auto_20161118_0346
+ [X] 0003_auto_20161209_0049
+ [X] 0004_auto_20170221_0000
+ [X] 0005_add_solarschedule_events_choices
+ [X] 0006_auto_20180322_0932
+ [X] 0007_auto_20180521_0826
+ [X] 0008_auto_20180914_1922
+ [X] 0006_auto_20180210_1226
+ [X] 0006_periodictask_priority
+ [X] 0009_periodictask_headers
+ [X] 0010_auto_20190429_0326
+ [X] 0011_auto_20190508_0153
+ [X] 0012_periodictask_expire_seconds
+ [X] 0013_auto_20200609_0727
+ [X] 0014_remove_clockedschedule_enabled
+ [X] 0015_edit_solarschedule_events_choices
+ [X] 0016_alter_crontabschedule_timezone
+ [X] 0017_alter_crontabschedule_month_of_year
+ [X] 0018_improve_crontab_helptext
+ [X] 0019_alter_periodictasks_options
+health
+ [X] 0001_initial
+recommender
+ [X] 0001_initial
+sessions
+ [X] 0001_initial
+sites
+ [X] 0001_initial
+ [X] 0002_alter_domain_unique
+Seeding food categories...
+Seeding exercise categories...
+Seeding foods...
+Seeding exercises...
+Done! Database seeded successfully.
+Next step: python manage.py train_recommender
+Bobot makanan : {'description': 2, 'category': 3, 'ingredients': 2, 'diet_tags': 1, 'goal_tags': 1, 'meal_time': 1}
+Bobot olahraga: {'description': 2, 'category': 3, 'muscles_targeted': 2, 'goal_tags': 1, 'level': 1, 'instructions': 1}
+Model dilatih: 12 makanan, 10 olahraga.
+Akun demo siap.

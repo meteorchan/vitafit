@@ -1,4 +1,13 @@
+Found 80 test(s).
 Creating test database for alias 'default' ('test_vitafit')...
+Operations to perform:
+  Synchronize unmigrated apps: colorfield, django_browser_reload, messages, staticfiles, widget_tweaks
+  Apply all migrations: accounts, admin, admin_interface, auth, contenttypes, django_celery_beat, health, recommender, sessions, sites
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+System check identified no issues (0 silenced).
 test_keep_me_signed_in_7_hari (accounts.tests.RegistrasiLoginTest.test_keep_me_signed_in_7_hari) ... ok
 test_login_berhasil_mereset_hitungan_gagal (accounts.tests.RegistrasiLoginTest.test_login_berhasil_mereset_hitungan_gagal) ... ok
 test_login_dikunci_setelah_5_kali_gagal (accounts.tests.RegistrasiLoginTest.test_login_dikunci_setelah_5_kali_gagal) ... ok
@@ -19,8 +28,52 @@ test_registrasi_konfirmasi_password_tidak_sama (accounts.tests.RegistrasiLoginTe
 test_registrasi_next_ke_domain_lain_diblokir (accounts.tests.RegistrasiLoginTest.test_registrasi_next_ke_domain_lain_diblokir) ... ok
 test_registrasi_password_terlalu_pendek (accounts.tests.RegistrasiLoginTest.test_registrasi_password_terlalu_pendek) ... ok
 test_update_profil_dan_bmi (accounts.tests.RegistrasiLoginTest.test_update_profil_dan_bmi) ... ok
+Seeding food categories...
+  Created food category: Breakfast
+  Created food category: Lunch
+  Created food category: Dinner
+  Created food category: Snacks
+  Created food category: Smoothies & Drinks
+  Created food category: Salads & Bowls
+Seeding exercise categories...
+  Created exercise category: Cardio
+  Created exercise category: Strength
+  Created exercise category: Flexibility
+  Created exercise category: HIIT
+  Created exercise category: Low-Impact
+  Created exercise category: Core
+Seeding foods...
+  Created food: Avocado Toast
+  Created food: Grilled Salmon with Broccoli
+  Created food: Buddha Bowl
+  Created food: Greek Yogurt Parfait
+  Created food: Veggie Stir-Fry with Tofu
+  Created food: Egg White Omelette
+  Created food: Berry Green Smoothie
+  Created food: Turkey Lettuce Wraps
+  Created food: Overnight Oats
+  Created food: Tuna Nicoise Salad
+  Created food: Lentil Soup
+  Created food: Chia Pudding
+Seeding exercises...
+  Created exercise: Morning Yoga Flow
+  Created exercise: Interval Running
+  Created exercise: Full-Body Strength Training
+  Created exercise: Cycling Sprint Session
+  Created exercise: HIIT Bodyweight Blast
+  Created exercise: Swimming Laps
+  Created exercise: Core Power Circuit
+  Created exercise: Shadow Boxing
+  Created exercise: Pilates Mat Class
+  Created exercise: Pull-Up & Push-Up Superset
+Done! Database seeded successfully.
+Next step: python manage.py train_recommender
+Bobot makanan : {'description': 2, 'category': 3, 'ingredients': 2, 'diet_tags': 1, 'goal_tags': 1, 'meal_time': 1}
+Bobot olahraga: {'description': 2, 'category': 3, 'muscles_targeted': 2, 'goal_tags': 1, 'level': 1, 'instructions': 1}
+Model dilatih: 12 makanan, 10 olahraga.
 test_beranda_tampil (health.tests.HealthFeatureTest.test_beranda_tampil) ... ok
 test_cari_makanan_salmon (health.tests.HealthFeatureTest.test_cari_makanan_salmon) ... ok
+test_dependensi_transport_redis_terpasang (health.tests.HealthFeatureTest.test_dependensi_transport_redis_terpasang) ... ok
 test_detail_makanan_dan_item_serupa (health.tests.HealthFeatureTest.test_detail_makanan_dan_item_serupa) ... ok
 test_detail_olahraga_tampil (health.tests.HealthFeatureTest.test_detail_olahraga_tampil) ... ok
 test_filter_olahraga_beginner (health.tests.HealthFeatureTest.test_filter_olahraga_beginner) ... ok
@@ -38,8 +91,63 @@ test_my_activity_statistik (health.tests.HealthFeatureTest.test_my_activity_stat
 test_rating_bukan_angka_tidak_error (health.tests.HealthFeatureTest.test_rating_bukan_angka_tidak_error) ... ok
 test_rating_di_luar_rentang_diabaikan (health.tests.HealthFeatureTest.test_rating_di_luar_rentang_diabaikan) ... ok
 test_rating_disimpan_dan_agregasi (health.tests.HealthFeatureTest.test_rating_disimpan_dan_agregasi) ... ok
+test_rating_tetap_tersimpan_saat_broker_mati (health.tests.HealthFeatureTest.test_rating_tetap_tersimpan_saat_broker_mati) ... Gagal mengirim task health.tasks.update_food_rating ke broker, dihitung langsung
+Traceback (most recent call last):
+  File "/home/claude/ta/run/vitafit-fixed/health/views.py", line 19, in _dispatch_rating_update
+    task.delay(item_id)
+    ~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.13/unittest/mock.py", line 1169, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/unittest/mock.py", line 1173, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/unittest/mock.py", line 1234, in _execute_mock_call
+    raise effect
+ModuleNotFoundError: packaging
+ok
 test_slug_tidak_ada_404 (health.tests.HealthFeatureTest.test_slug_tidak_ada_404) ... ok
 test_filter_nilai_normal_dan_tidak_valid (health.tests.TemplateFilterTest.test_filter_nilai_normal_dan_tidak_valid) ... ok
+Seeding food categories...
+  Created food category: Breakfast
+  Created food category: Lunch
+  Created food category: Dinner
+  Created food category: Snacks
+  Created food category: Smoothies & Drinks
+  Created food category: Salads & Bowls
+Seeding exercise categories...
+  Created exercise category: Cardio
+  Created exercise category: Strength
+  Created exercise category: Flexibility
+  Created exercise category: HIIT
+  Created exercise category: Low-Impact
+  Created exercise category: Core
+Seeding foods...
+  Created food: Avocado Toast
+  Created food: Grilled Salmon with Broccoli
+  Created food: Buddha Bowl
+  Created food: Greek Yogurt Parfait
+  Created food: Veggie Stir-Fry with Tofu
+  Created food: Egg White Omelette
+  Created food: Berry Green Smoothie
+  Created food: Turkey Lettuce Wraps
+  Created food: Overnight Oats
+  Created food: Tuna Nicoise Salad
+  Created food: Lentil Soup
+  Created food: Chia Pudding
+Seeding exercises...
+  Created exercise: Morning Yoga Flow
+  Created exercise: Interval Running
+  Created exercise: Full-Body Strength Training
+  Created exercise: Cycling Sprint Session
+  Created exercise: HIIT Bodyweight Blast
+  Created exercise: Swimming Laps
+  Created exercise: Core Power Circuit
+  Created exercise: Shadow Boxing
+  Created exercise: Pilates Mat Class
+  Created exercise: Pull-Up & Push-Up Superset
+Done! Database seeded successfully.
+Next step: python manage.py train_recommender
 test_allowed_ids_membatasi_hasil (recommender.tests.AlgoritmaTest.test_allowed_ids_membatasi_hasil) ... ok
 test_bobot_dapat_dikonfigurasi (recommender.tests.AlgoritmaTest.test_bobot_dapat_dikonfigurasi) ... ok
 test_input_kosong_menghasilkan_list_kosong (recommender.tests.AlgoritmaTest.test_input_kosong_menghasilkan_list_kosong) ... ok
@@ -47,6 +155,46 @@ test_item_serupa_id_tidak_ada (recommender.tests.AlgoritmaTest.test_item_serupa_
 test_item_serupa_makanan_dan_olahraga (recommender.tests.AlgoritmaTest.test_item_serupa_makanan_dan_olahraga) ... ok
 test_pembobotan_combined_feature (recommender.tests.AlgoritmaTest.test_pembobotan_combined_feature) ... ok
 test_rekomendasi_tidak_memuat_item_yang_sudah_dilog_dan_terurut (recommender.tests.AlgoritmaTest.test_rekomendasi_tidak_memuat_item_yang_sudah_dilog_dan_terurut) ... ok
+Seeding food categories...
+  Created food category: Breakfast
+  Created food category: Lunch
+  Created food category: Dinner
+  Created food category: Snacks
+  Created food category: Smoothies & Drinks
+  Created food category: Salads & Bowls
+Seeding exercise categories...
+  Created exercise category: Cardio
+  Created exercise category: Strength
+  Created exercise category: Flexibility
+  Created exercise category: HIIT
+  Created exercise category: Low-Impact
+  Created exercise category: Core
+Seeding foods...
+  Created food: Avocado Toast
+  Created food: Grilled Salmon with Broccoli
+  Created food: Buddha Bowl
+  Created food: Greek Yogurt Parfait
+  Created food: Veggie Stir-Fry with Tofu
+  Created food: Egg White Omelette
+  Created food: Berry Green Smoothie
+  Created food: Turkey Lettuce Wraps
+  Created food: Overnight Oats
+  Created food: Tuna Nicoise Salad
+  Created food: Lentil Soup
+  Created food: Chia Pudding
+Seeding exercises...
+  Created exercise: Morning Yoga Flow
+  Created exercise: Interval Running
+  Created exercise: Full-Body Strength Training
+  Created exercise: Cycling Sprint Session
+  Created exercise: HIIT Bodyweight Blast
+  Created exercise: Swimming Laps
+  Created exercise: Core Power Circuit
+  Created exercise: Shadow Boxing
+  Created exercise: Pilates Mat Class
+  Created exercise: Pull-Up & Push-Up Superset
+Done! Database seeded successfully.
+Next step: python manage.py train_recommender
 test_command_evaluate_recommender_menulis_json (recommender.tests.EndpointCommandTest.test_command_evaluate_recommender_menulis_json) ... ok
 test_command_seed_demo (recommender.tests.EndpointCommandTest.test_command_seed_demo) ... ok
 test_dashboard_hanya_staf (recommender.tests.EndpointCommandTest.test_dashboard_hanya_staf) ... ok
@@ -54,7 +202,87 @@ test_dashboard_menampilkan_label_kohort (recommender.tests.EndpointCommandTest.t
 test_endpoint_data_metrik (recommender.tests.EndpointCommandTest.test_endpoint_data_metrik) ... ok
 test_endpoint_metrik_per_pengguna (recommender.tests.EndpointCommandTest.test_endpoint_metrik_per_pengguna) ... ok
 test_simulasi_deterministik_dan_patuh_filter (recommender.tests.EndpointCommandTest.test_simulasi_deterministik_dan_patuh_filter) ... ok
+Seeding food categories...
+  Created food category: Breakfast
+  Created food category: Lunch
+  Created food category: Dinner
+  Created food category: Snacks
+  Created food category: Smoothies & Drinks
+  Created food category: Salads & Bowls
+Seeding exercise categories...
+  Created exercise category: Cardio
+  Created exercise category: Strength
+  Created exercise category: Flexibility
+  Created exercise category: HIIT
+  Created exercise category: Low-Impact
+  Created exercise category: Core
+Seeding foods...
+  Created food: Avocado Toast
+  Created food: Grilled Salmon with Broccoli
+  Created food: Buddha Bowl
+  Created food: Greek Yogurt Parfait
+  Created food: Veggie Stir-Fry with Tofu
+  Created food: Egg White Omelette
+  Created food: Berry Green Smoothie
+  Created food: Turkey Lettuce Wraps
+  Created food: Overnight Oats
+  Created food: Tuna Nicoise Salad
+  Created food: Lentil Soup
+  Created food: Chia Pudding
+Seeding exercises...
+  Created exercise: Morning Yoga Flow
+  Created exercise: Interval Running
+  Created exercise: Full-Body Strength Training
+  Created exercise: Cycling Sprint Session
+  Created exercise: HIIT Bodyweight Blast
+  Created exercise: Swimming Laps
+  Created exercise: Core Power Circuit
+  Created exercise: Shadow Boxing
+  Created exercise: Pilates Mat Class
+  Created exercise: Pull-Up & Push-Up Superset
+Done! Database seeded successfully.
+Next step: python manage.py train_recommender
 test_uji_ketahanan_tidak_mengubah_data_utama (recommender.tests.EvaluateSeedsTest.test_uji_ketahanan_tidak_mengubah_data_utama) ... ok
+Seeding food categories...
+  Created food category: Breakfast
+  Created food category: Lunch
+  Created food category: Dinner
+  Created food category: Snacks
+  Created food category: Smoothies & Drinks
+  Created food category: Salads & Bowls
+Seeding exercise categories...
+  Created exercise category: Cardio
+  Created exercise category: Strength
+  Created exercise category: Flexibility
+  Created exercise category: HIIT
+  Created exercise category: Low-Impact
+  Created exercise category: Core
+Seeding foods...
+  Created food: Avocado Toast
+  Created food: Grilled Salmon with Broccoli
+  Created food: Buddha Bowl
+  Created food: Greek Yogurt Parfait
+  Created food: Veggie Stir-Fry with Tofu
+  Created food: Egg White Omelette
+  Created food: Berry Green Smoothie
+  Created food: Turkey Lettuce Wraps
+  Created food: Overnight Oats
+  Created food: Tuna Nicoise Salad
+  Created food: Lentil Soup
+  Created food: Chia Pudding
+Seeding exercises...
+  Created exercise: Morning Yoga Flow
+  Created exercise: Interval Running
+  Created exercise: Full-Body Strength Training
+  Created exercise: Cycling Sprint Session
+  Created exercise: HIIT Bodyweight Blast
+  Created exercise: Swimming Laps
+  Created exercise: Core Power Circuit
+  Created exercise: Shadow Boxing
+  Created exercise: Pilates Mat Class
+  Created exercise: Pull-Up & Push-Up Superset
+Done! Database seeded successfully.
+Next step: python manage.py train_recommender
 test_aturan_diet_per_item (recommender.tests.FilterDietLevelTest.test_aturan_diet_per_item) ... ok
 test_cold_start_olahraga_tidak_melonggarkan_level (recommender.tests.FilterDietLevelTest.test_cold_start_olahraga_tidak_melonggarkan_level) ... ok
 test_cold_start_utamakan_goal_lalu_isi_item_aman (recommender.tests.FilterDietLevelTest.test_cold_start_utamakan_goal_lalu_isi_item_aman) ... ok
@@ -70,12 +298,96 @@ test_populer_hanya_dari_data_latih (recommender.tests.MetrikManualTest.test_popu
 test_precision_dibagi_k_walau_rekomendasi_lebih_sedikit (recommender.tests.MetrikManualTest.test_precision_dibagi_k_walau_rekomendasi_lebih_sedikit) ... ok
 test_skor_precision_recall_hit (recommender.tests.MetrikManualTest.test_skor_precision_recall_hit) ... ok
 test_split_80_20 (recommender.tests.MetrikManualTest.test_split_80_20) ... ok
+Seeding food categories...
+  Created food category: Breakfast
+  Created food category: Lunch
+  Created food category: Dinner
+  Created food category: Snacks
+  Created food category: Smoothies & Drinks
+  Created food category: Salads & Bowls
+Seeding exercise categories...
+  Created exercise category: Cardio
+  Created exercise category: Strength
+  Created exercise category: Flexibility
+  Created exercise category: HIIT
+  Created exercise category: Low-Impact
+  Created exercise category: Core
+Seeding foods...
+  Created food: Avocado Toast
+  Created food: Grilled Salmon with Broccoli
+  Created food: Buddha Bowl
+  Created food: Greek Yogurt Parfait
+  Created food: Veggie Stir-Fry with Tofu
+  Created food: Egg White Omelette
+  Created food: Berry Green Smoothie
+  Created food: Turkey Lettuce Wraps
+  Created food: Overnight Oats
+  Created food: Tuna Nicoise Salad
+  Created food: Lentil Soup
+  Created food: Chia Pudding
+Seeding exercises...
+  Created exercise: Morning Yoga Flow
+  Created exercise: Interval Running
+  Created exercise: Full-Body Strength Training
+  Created exercise: Cycling Sprint Session
+  Created exercise: HIIT Bodyweight Blast
+  Created exercise: Swimming Laps
+  Created exercise: Core Power Circuit
+  Created exercise: Shadow Boxing
+  Created exercise: Pilates Mat Class
+  Created exercise: Pull-Up & Push-Up Superset
+Done! Database seeded successfully.
+Next step: python manage.py train_recommender
 test_command_train_recommender (recommender.tests.ModelStaleTest.test_command_train_recommender) ... ok
 test_item_baru_membuat_model_stale_lalu_dilatih_ulang (recommender.tests.ModelStaleTest.test_item_baru_membuat_model_stale_lalu_dilatih_ulang) ... ok
 test_perubahan_isi_item_terdeteksi (recommender.tests.ModelStaleTest.test_perubahan_isi_item_terdeteksi) ... ok
 test_pickle_hilang_dilatih_otomatis (recommender.tests.ModelStaleTest.test_pickle_hilang_dilatih_otomatis) ... ok
+Seeding food categories...
+  Created food category: Breakfast
+  Created food category: Lunch
+  Created food category: Dinner
+  Created food category: Snacks
+  Created food category: Smoothies & Drinks
+  Created food category: Salads & Bowls
+Seeding exercise categories...
+  Created exercise category: Cardio
+  Created exercise category: Strength
+  Created exercise category: Flexibility
+  Created exercise category: HIIT
+  Created exercise category: Low-Impact
+  Created exercise category: Core
+Seeding foods...
+  Created food: Avocado Toast
+  Created food: Grilled Salmon with Broccoli
+  Created food: Buddha Bowl
+  Created food: Greek Yogurt Parfait
+  Created food: Veggie Stir-Fry with Tofu
+  Created food: Egg White Omelette
+  Created food: Berry Green Smoothie
+  Created food: Turkey Lettuce Wraps
+  Created food: Overnight Oats
+  Created food: Tuna Nicoise Salad
+  Created food: Lentil Soup
+  Created food: Chia Pudding
+Seeding exercises...
+  Created exercise: Morning Yoga Flow
+  Created exercise: Interval Running
+  Created exercise: Full-Body Strength Training
+  Created exercise: Cycling Sprint Session
+  Created exercise: HIIT Bodyweight Blast
+  Created exercise: Swimming Laps
+  Created exercise: Core Power Circuit
+  Created exercise: Shadow Boxing
+  Created exercise: Pilates Mat Class
+  Created exercise: Pull-Up & Push-Up Superset
+Done! Database seeded successfully.
+Next step: python manage.py train_recommender
 test_evaluate_menghasilkan_metrik_lengkap_dan_kandidat_sama (recommender.tests.ProtokolEvaluasiTest.test_evaluate_menghasilkan_metrik_lengkap_dan_kandidat_sama) ... ok
 test_ground_truth_hanya_item_baru (recommender.tests.ProtokolEvaluasiTest.test_ground_truth_hanya_item_baru) ... ok
 test_pengguna_kurang_dari_2_log_dilewati (recommender.tests.ProtokolEvaluasiTest.test_pengguna_kurang_dari_2_log_dilewati) ... ok
-Ran 78 tests in 59.053s
+
+----------------------------------------------------------------------
+Ran 80 tests in 43.513s
+
 OK
+Destroying test database for alias 'default' ('test_vitafit')...

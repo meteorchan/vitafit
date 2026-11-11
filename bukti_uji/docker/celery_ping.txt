@@ -1,0 +1,4 @@
+->  celery@622bb4e1ac4e: OK
+        pong
+
+1 node online.

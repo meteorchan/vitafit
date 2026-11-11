@@ -1,0 +1,15 @@
+vitafit-1  | Operations to perform:
+vitafit-1  |   Apply all migrations: accounts, admin, admin_interface, auth, contenttypes, django_celery_beat, health, recommender, sessions, sites
+vitafit-1  | Running migrations:
+vitafit-1  |   No migrations to apply.
+vitafit-1  | Found another file with the destination path 'admin/js/popup_response.js'. It will be ignored since only the first encountered file is collected. If this is not what you want, make sure every static file has a unique path.
+vitafit-1  | Found another file with the destination path 'admin/js/cancel.js'. It will be ignored since only the first encountered file is collected. If this is not what you want, make sure every static file has a unique path.
+vitafit-1  | 
+vitafit-1  | 205 static files copied to '/app/staticfiles'.
+vitafit-1  | [INFO] Websockets are not supported on WSGI, ignoring
+vitafit-1  | [INFO] Starting granian (main PID: 1)
+vitafit-1  | [INFO] Listening at: http://0.0.0.0:8000
+vitafit-1  | [INFO] Spawning worker-1 with PID: 63
+vitafit-1  | [INFO] Spawning worker-2 with PID: 65
+vitafit-1  | [INFO] Started worker-2
+vitafit-1  | [INFO] Started worker-1
