@@ -44,12 +44,14 @@ ENV PYTHONDONTWRITEBYTECODE=1
 ENV PYTHONUNBUFFERED=1
 
 COPY --from=builder --chown=appuser:appuser /app /app
+RUN mkdir -p /app/media /app/staticfiles /app/recommender/pickles && chown -R appuser /app/media /app/staticfiles /app/recommender/pickles
 
 ENV PATH="/app/.venv/bin:$PATH" \
     USER="appuser"
 
+RUN sed -i 's/\r$//' /app/entrypoint.sh && chmod +x /app/entrypoint.sh
+
 USER appuser
 
 EXPOSE 8000
-RUN chmod +x /app/entrypoint.sh
 CMD ["/app/entrypoint.sh"]

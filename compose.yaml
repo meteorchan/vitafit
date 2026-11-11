@@ -6,16 +6,26 @@ services:
       POSTGRES_USER: ${DB_USER}
       POSTGRES_PASSWORD: ${DB_PASSWORD}
     ports:
-      - "${DB_PORT}:5432"
+      - "${DB_HOST_PORT:-5433}:5432"       # port di laptop (5433 agar tidak bentrok dengan PostgreSQL lokal)
     volumes:
       - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U ${DB_USER} -d ${DB_NAME}"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
     networks:
       - vitafit_network
 
   redis:
     image: redis:7-alpine
     ports:
-      - "${REDIS_PORT:-6379}:6379"
+      - "${REDIS_HOST_PORT:-6380}:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
     networks:
       - vitafit_network
 
@@ -32,11 +42,13 @@ services:
     networks:
       - vitafit_network
     depends_on:
-      - db
-      - redis
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
     volumes:
-      - ./staticfiles:/app/staticfiles:z
-      - ./media:/app/media:z
+      - media_data:/app/media
 
   celery:
     build: .
@@ -50,9 +62,13 @@ services:
     networks:
       - vitafit_network
     depends_on:
-      - db
-      - redis
-      - vitafit
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      vitafit:
+        condition: service_started
+    restart: unless-stopped
 
   celery-beat:
     build: .
@@ -66,9 +82,13 @@ services:
     networks:
       - vitafit_network
     depends_on:
-      - db
-      - redis
-      - vitafit
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      vitafit:
+        condition: service_started
+    restart: unless-stopped
 
 networks:
   vitafit_network:
@@ -76,3 +96,4 @@ networks:
 
 volumes:
   postgres_data:
+  media_data:

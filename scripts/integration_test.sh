@@ -14,15 +14,16 @@ export E2E_EMAIL="${E2E_EMAIL:-rina@vitafit.id}" E2E_PASSWORD="${E2E_PASSWORD:?i
 run() { echo "\$ $*" | tee -a "$LOG_DIR/perintah.log"; "$@"; }
 
 if [ "$MODE" = "docker" ]; then
-  run docker compose up -d --build
-  sleep 10
+  run docker compose up -d --build --wait
   run docker compose ps | tee "$LOG_DIR/status_container.txt"
   run docker compose exec -T vitafit python manage.py migrate --noinput | tee "$LOG_DIR/migrasi.txt"
   run docker compose exec -T vitafit python manage.py seed_data | tee -a "$LOG_DIR/migrasi.txt"
   run docker compose exec -T vitafit python manage.py train_recommender | tee -a "$LOG_DIR/migrasi.txt"
   run docker compose exec -T vitafit python manage.py seed_demo --password "$E2E_PASSWORD" --admin-password "${ADMIN_PASSWORD:-$E2E_PASSWORD}x"
   run docker compose exec -T celery celery -A vitafit inspect ping | tee "$LOG_DIR/celery_ping.txt"
-  BASE_URL="http://127.0.0.1:${APP_PORT:-8000}" DB_HOST=127.0.0.1 python scripts/e2e_check.py | tee "$LOG_DIR/e2e.txt"
+  run docker compose exec -T -e E2E_EMAIL="$E2E_EMAIL" -e E2E_PASSWORD="$E2E_PASSWORD" -e BASE_URL=http://127.0.0.1:8000 \
+      vitafit python scripts/e2e_check.py | tee "$LOG_DIR/e2e.txt"
+  sleep 2
   docker compose logs celery | grep -E "update_food_rating|ready" | tail -20 | tee "$LOG_DIR/log_task_rating.txt"
   exit 0
 fi

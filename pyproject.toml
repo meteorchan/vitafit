@@ -5,23 +5,24 @@ description = "VitaFit — Smart Health & Fitness Recommender"
 requires-python = ">=3.13"
 readme = "README.md"
 dependencies = [
-    "celery>=5.5.2",
-    "django>=5.2.1",
+    "celery>=5.5.2,<5.7",
+    "django>=5.2.1,<6.0",
     "django-admin-interface>=0.30.0",
     "django-browser-reload>=1.18.0",
     "django-celery-beat>=2.8.1",
     "django-colorfield>=0.14.0",
     "django-widget-tweaks>=1.5.0",
     "environs>=14.1.1",
-    "granian>=2.3.1",
+    "granian>=2.3.1,<2.9",
     "hiredis>=3.1.1",
     "joblib>=1.5.0",
     "numpy>=2.2.6",
     "psycopg>=3.2.9",
     "psycopg-binary>=3.2.13",
     "redis>=6.1.0",
-    "scikit-learn>=1.6.1",
+    "scikit-learn>=1.6.1,<1.10",
     "Pillow>=11.0.0",
+    "requests>=2.32.0",
 ]
 
 [tool.uv]
