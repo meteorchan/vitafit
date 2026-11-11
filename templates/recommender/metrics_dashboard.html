@@ -19,54 +19,18 @@
       <p>Evaluating recommendations…</p>
     </div>
 
+    <div class="cohort-switch" style="margin-bottom:1rem">
+      <strong>Kohort evaluasi:</strong>
+      {% for key, label in cohorts.items %}
+        <a href="?cohort={{ key }}" class="btn btn-sm {% if cohort == key %}btn-primary{% else %}btn-outline{% endif %}">{{ label }}</a>
+      {% endfor %}
+    </div>
+
     <div id="metrics-content" style="display:none">
-
-      <div class="metrics-grid" id="food-metrics-grid">
-        <div class="metric-card">
-          <span class="metric-label">Food Precision@10</span>
-          <strong class="metric-value" id="food-precision">—</strong>
-        </div>
-        <div class="metric-card">
-          <span class="metric-label">Food Recall@10</span>
-          <strong class="metric-value" id="food-recall">—</strong>
-        </div>
-        <div class="metric-card">
-          <span class="metric-label">Food F1 Score</span>
-          <strong class="metric-value" id="food-f1">—</strong>
-        </div>
-        <div class="metric-card">
-          <span class="metric-label">Diversity</span>
-          <strong class="metric-value" id="food-diversity">—</strong>
-        </div>
-        <div class="metric-card">
-          <span class="metric-label">Novelty</span>
-          <strong class="metric-value" id="food-novelty">—</strong>
-        </div>
-        <div class="metric-card">
-          <span class="metric-label">Users Evaluated</span>
-          <strong class="metric-value" id="food-users">—</strong>
-        </div>
-      </div>
-
-      <h3 style="margin: 2rem 0 1rem">Exercise Recommender</h3>
-      <div class="metrics-grid">
-        <div class="metric-card">
-          <span class="metric-label">Exercise Precision@10</span>
-          <strong class="metric-value" id="ex-precision">—</strong>
-        </div>
-        <div class="metric-card">
-          <span class="metric-label">Exercise Recall@10</span>
-          <strong class="metric-value" id="ex-recall">—</strong>
-        </div>
-        <div class="metric-card">
-          <span class="metric-label">Exercise F1 Score</span>
-          <strong class="metric-value" id="ex-f1">—</strong>
-        </div>
-        <div class="metric-card">
-          <span class="metric-label">Users Evaluated</span>
-          <strong class="metric-value" id="ex-users">—</strong>
-        </div>
-      </div>
+      <p class="metrics-note">Protokol: split 80:20 berdasarkan waktu per pengguna, ground truth = item baru pada data uji,
+      kandidat = item yang lolos filter diet/level dan belum dicatat di data latih. Baseline populer dihitung dari data latih saja;
+      baseline acak = nilai harapan. Nilai ditampilkan dalam skala 0&ndash;1.</p>
+      <div id="metrics-tables"></div>
     </div>
 
     <div id="metrics-error" class="metrics-error" style="display:none">
@@ -78,32 +42,43 @@
 
 {% block extra_js %}
 <script>
-fetch("{% url 'metrics_data' %}")
+fetch("{% url 'metrics_data' %}?cohort={{ cohort }}")
   .then(r => r.json())
   .then(data => {
     document.getElementById("metrics-loading").style.display = "none";
     document.getElementById("metrics-content").style.display = "block";
-
-    const fm = data.food_metrics || {};
-    const em = data.exercise_metrics || {};
-    const fmt = v => v != null ? (v * 100).toFixed(1) + "%" : "N/A";
-    const fmtN = v => v != null ? v : "N/A";
-
-    document.getElementById("food-precision").textContent = fmt(fm.avg_precision_at_10);
-    document.getElementById("food-recall").textContent = fmt(fm.avg_recall_at_10);
-    document.getElementById("food-f1").textContent = fmt(fm.avg_f1_score);
-    document.getElementById("food-diversity").textContent = fmt(fm.avg_diversity);
-    document.getElementById("food-novelty").textContent = fmt(fm.avg_novelty);
-    document.getElementById("food-users").textContent = fmtN(fm.users_evaluated);
-
-    document.getElementById("ex-precision").textContent = fmt(em.avg_precision_at_10);
-    document.getElementById("ex-recall").textContent = fmt(em.avg_recall_at_10);
-    document.getElementById("ex-f1").textContent = fmt(em.avg_f1_score);
-    document.getElementById("ex-users").textContent = fmtN(em.users_evaluated);
+    const f = v => v == null ? "N/A" : v.toFixed(3);
+    const names = {cbf: "CBF (VitaFit)", popular: "Populer (data latih)", random: "Acak (nilai harapan)"};
+    let html = "";
+    for (const [dom, title] of [["food", "Rekomendasi Makanan"], ["exercise", "Rekomendasi Olahraga"]]) {
+      const d = data[dom];
+      html += `<h3 style="margin:1.5rem 0 .5rem">${title}</h3>
+        <p>Kohort: <b>${data.cohort.label}</b> &middot; pengguna dievaluasi: <b>${d.users_evaluated}</b> dari ${d.users_with_logs}
+        &middot; rata-rata kandidat: ${d.avg_candidates} &middot; porsi log uji berupa item berulang: ${f(d.repeat_share)}
+        ${dom === "food" && d.diversity_at_5 != null ? "&middot; Diversity@5: " + f(d.diversity_at_5) : ""}</p>
+        <table class="metrics-table"><thead><tr><th>Metode</th>`;
+      for (const k of data.ks) html += `<th>P@${k}</th><th>R@${k}</th><th>Hit@${k}</th>`;
+      html += "</tr></thead><tbody>";
+      for (const m of ["cbf", "popular", "random"]) {
+        html += `<tr><td>${names[m]}</td>`;
+        for (const k of data.ks) { const r = d.per_k[k][m]; html += `<td>${f(r.precision)}</td><td>${f(r.recall)}</td><td>${f(r.hit)}</td>`; }
+        html += "</tr>";
+      }
+      html += "</tbody></table>";
+    }
+    document.getElementById("metrics-tables").innerHTML = html;
   })
   .catch(() => {
     document.getElementById("metrics-loading").style.display = "none";
     document.getElementById("metrics-error").style.display = "block";
   });
 </script>
+<style>
+.metrics-table{width:100%;border-collapse:collapse;margin-bottom:1rem;font-size:.95rem}
+.metrics-table th,.metrics-table td{border:1px solid #d9e2dc;padding:.45rem .6rem;text-align:center}
+.metrics-table td:first-child{text-align:left}
+.metrics-table thead{background:#eef5f0}
+.metrics-note{font-size:.9rem;color:#555}
+.cohort-switch a{margin-left:.4rem}
+</style>
 {% endblock %}

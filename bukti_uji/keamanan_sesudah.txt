@@ -1,0 +1,10 @@
+BB-08 login ?next=//evil.com: HTTP 302 Location=/
+BB-08 login ?next=https://evil.com/x: HTTP 302 Location=/
+BB-26 log servings=-5: HTTP 302 Location=/food/grilled-salmon-with-broccoli/
+BB-26 log servings=abc: HTTP 302 Location=/food/grilled-salmon-with-broccoli/
+BB-26 log servings=nan: HTTP 302 Location=/food/grilled-salmon-with-broccoli/
+BB-26 log servings=9999: HTTP 302 Location=/food/grilled-salmon-with-broccoli/
+BB-26 katalog category=abc: HTTP 200
+BB-26 rating=x: HTTP 302
+BB-25 7x login gagal berturut-turut: [200, 200, 200, 200, 200, 429, 429]
+log Rina: 4 servings<=0: 0

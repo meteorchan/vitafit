@@ -1,0 +1,7 @@
+$ python manage.py migrate --noinput
+Operations to perform:
+  Apply all migrations: accounts, admin, admin_interface, auth, contenttypes, django_celery_beat, health, recommender, sessions, sites
+Running migrations:
+  No migrations to apply.
+$ python manage.py check
+System check identified no issues (0 silenced).

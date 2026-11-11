@@ -21,6 +21,12 @@ services:
 
   vitafit:
     build: .
+    env_file: .env
+    environment:
+      DB_HOST: db
+      DB_PORT: "5432"
+      REDIS_CACHE_LOCATION: redis://redis:6379/0
+      CELERY_BROKER_URL: redis://redis:6379/1
     ports:
       - "${APP_PORT:-8000}:8000"
     networks:
@@ -35,19 +41,33 @@ services:
   celery:
     build: .
     command: celery -A vitafit worker --loglevel=info
+    env_file: .env
+    environment:
+      DB_HOST: db
+      DB_PORT: "5432"
+      REDIS_CACHE_LOCATION: redis://redis:6379/0
+      CELERY_BROKER_URL: redis://redis:6379/1
     networks:
       - vitafit_network
     depends_on:
       - db
+      - redis
       - vitafit
 
   celery-beat:
     build: .
     command: celery -A vitafit beat --loglevel=info
+    env_file: .env
+    environment:
+      DB_HOST: db
+      DB_PORT: "5432"
+      REDIS_CACHE_LOCATION: redis://redis:6379/0
+      CELERY_BROKER_URL: redis://redis:6379/1
     networks:
       - vitafit_network
     depends_on:
       - db
+      - redis
       - vitafit
 
 networks:

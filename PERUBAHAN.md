@@ -41,3 +41,26 @@ dijalankan setelah `seed_data` dan `train_recommender`.
 Sebelum deploy: buat SECRET_KEY acak, misalnya
 `python -c "import secrets; print(secrets.token_urlsafe(50))"`, isi `ALLOWED_HOSTS` dengan domainmu,
 lalu jalankan `python manage.py check --deploy`.
+
+## Revisi bimbingan (Catatan Bimbingan 09-11-2026)
+
+13. **Preferensi diet dan level kebugaran menjadi filter wajib** (`recommender/constraints.py`). Berlaku untuk
+    rekomendasi personal dan cold-start. Cold-start tidak lagi menghapus filter level; jika item sesuai goal
+    kurang, sisa slot diisi item lain yang tetap lolos filter. Diuji untuk vegetarian, vegan, dairy-free,
+    low-carb, high-protein dan level beginner/intermediate (0 pelanggaran pada 24 akun).
+14. **Model stale** – tanda tangan katalog (jumlah, id maks, updated_at maks) disimpan bersama pickle; model
+    dilatih ulang otomatis bila katalog berubah atau pickle hilang/rusak.
+15. **Item serupa** – hanya menghitung satu baris cosine (bukan matriks penuh n×n).
+16. **Bobot atribut dapat dikonfigurasi** lewat settings; bobot bawaan tetap heuristik.
+17. **Protokol evaluasi baru** (`recommender/evaluation.py`): ground truth = item baru, kandidat sama untuk
+    semua metode, baseline populer dari data latih saja (tidak bocor), baseline acak = nilai harapan,
+    K utama 3 dan 5, HitRate, jumlah kandidat dan item berulang dilaporkan.
+18. **Dashboard metrik** memakai protokol yang sama dan label kohort (`?cohort=sim|all`).
+19. **Generator data simulasi** menjadi management command `simulate_users` (seed 42, patuh filter diet/level),
+    serta `evaluate_recommender` dan `evaluate_seeds` (30 seed, rollback).
+20. **compose.yaml** – host basis data/Redis di dalam kontainer diperbaiki (`db`, `redis`), celery bergantung
+    pada redis. Skrip `scripts/integration_test.sh` (MODE=native|docker) dan `scripts/e2e_check.py`.
+21. **Test** – 78 test (SQLite dan PostgreSQL+Redis), coverage cabang total 92%.
+22. **Tampilan** – nomor daftar pada breadcrumb disembunyikan.
+
+Bukti uji ada di folder `bukti_uji/` (lihat `bukti_uji/README.txt`).

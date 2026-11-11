@@ -227,7 +227,7 @@ input, select, textarea { font-family: inherit; }
 /* ── Breadcrumb bar ──────────────────────────────────────────────────── */
 .breadcrumb-bar { background: #fff; border-bottom: 1px solid var(--border); padding: 1.5rem 0; }
 .breadcrumb-bar h1 { font-size: 1.6rem; font-weight: 600; margin-bottom: 4px; }
-.breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-muted); }
+.breadcrumb { list-style: none; padding: 0; margin: 0; display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-muted); }
 .breadcrumb a:hover { color: var(--green); }
 .breadcrumb i { font-size: 10px; }
 

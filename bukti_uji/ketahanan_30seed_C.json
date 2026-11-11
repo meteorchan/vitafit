@@ -1,0 +1,2550 @@
+{
+ "seeds": [
+  1,
+  30
+ ],
+ "summary": {
+  "food": {
+   "mean_users_scored": 9.4,
+   "hit3_cbf_minus_random": {
+    "mean": 0.0822,
+    "ci95": [
+     0.0289,
+     0.1354
+    ],
+    "seeds_cbf_better": 21,
+    "seeds_equal": 0,
+    "seeds_cbf_worse": 9
+   },
+   "hit3_cbf_minus_popular": {
+    "mean": 0.0909,
+    "ci95": [
+     0.0237,
+     0.1582
+    ],
+    "seeds_cbf_better": 16,
+    "seeds_equal": 8,
+    "seeds_cbf_worse": 6
+   },
+   "precision3_cbf_mean": 0.2421,
+   "hit3_cbf_mean": 0.6888,
+   "precision3_popular_mean": 0.2132,
+   "hit3_popular_mean": 0.5978,
+   "precision3_random_mean": 0.2152,
+   "hit3_random_mean": 0.6066,
+   "hit5_cbf_minus_random": {
+    "mean": 0.0362,
+    "ci95": [
+     -0.0052,
+     0.0775
+    ],
+    "seeds_cbf_better": 21,
+    "seeds_equal": 0,
+    "seeds_cbf_worse": 9
+   },
+   "hit5_cbf_minus_popular": {
+    "mean": 0.0472,
+    "ci95": [
+     0.006,
+     0.0883
+    ],
+    "seeds_cbf_better": 17,
+    "seeds_equal": 8,
+    "seeds_cbf_worse": 5
+   },
+   "precision5_cbf_mean": 0.1996,
+   "hit5_cbf_mean": 0.8794,
+   "precision5_popular_mean": 0.1882,
+   "hit5_popular_mean": 0.8322,
+   "precision5_random_mean": 0.1908,
+   "hit5_random_mean": 0.8432
+  },
+  "exercise": {
+   "mean_users_scored": 8.966666666666667,
+   "hit3_cbf_minus_random": {
+    "mean": 0.1852,
+    "ci95": [
+     0.1462,
+     0.2241
+    ],
+    "seeds_cbf_better": 30,
+    "seeds_equal": 0,
+    "seeds_cbf_worse": 0
+   },
+   "hit3_cbf_minus_popular": {
+    "mean": 0.2095,
+    "ci95": [
+     0.1386,
+     0.2805
+    ],
+    "seeds_cbf_better": 25,
+    "seeds_equal": 3,
+    "seeds_cbf_worse": 2
+   },
+   "precision3_cbf_mean": 0.313,
+   "hit3_cbf_mean": 0.8788,
+   "precision3_popular_mean": 0.2363,
+   "hit3_popular_mean": 0.6693,
+   "precision3_random_mean": 0.2417,
+   "hit3_random_mean": 0.6937,
+   "hit5_cbf_minus_random": {
+    "mean": 0.0455,
+    "ci95": [
+     0.0273,
+     0.0636
+    ],
+    "seeds_cbf_better": 24,
+    "seeds_equal": 1,
+    "seeds_cbf_worse": 5
+   },
+   "hit5_cbf_minus_popular": {
+    "mean": 0.0361,
+    "ci95": [
+     0.0052,
+     0.0669
+    ],
+    "seeds_cbf_better": 13,
+    "seeds_equal": 13,
+    "seeds_cbf_worse": 4
+   },
+   "precision5_cbf_mean": 0.2151,
+   "hit5_cbf_mean": 0.9778,
+   "precision5_popular_mean": 0.2025,
+   "hit5_popular_mean": 0.9417,
+   "precision5_random_mean": 0.2025,
+   "hit5_random_mean": 0.9323
+  }
+ },
+ "rows": [
+  {
+   "seed": 1,
+   "food": {
+    "n_scored": 6,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3333,
+       "recall": 0.8333,
+       "hit": 0.8333
+      },
+      "popular": {
+       "precision": 0.1667,
+       "recall": 0.4167,
+       "hit": 0.5
+      },
+      "random": {
+       "precision": 0.2657,
+       "recall": 0.6347,
+       "hit": 0.7294
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 0.8333,
+       "hit": 0.8333
+      },
+      "popular": {
+       "precision": 0.1667,
+       "recall": 0.6667,
+       "hit": 0.6667
+      },
+      "random": {
+       "precision": 0.2269,
+       "recall": 0.8634,
+       "hit": 0.9081
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 12,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3056,
+       "recall": 0.7917,
+       "hit": 0.8333
+      },
+      "popular": {
+       "precision": 0.2778,
+       "recall": 0.7083,
+       "hit": 0.75
+      },
+      "random": {
+       "precision": 0.2531,
+       "recall": 0.6506,
+       "hit": 0.7217
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2167,
+       "recall": 0.875,
+       "hit": 0.9167
+      },
+      "popular": {
+       "precision": 0.2333,
+       "recall": 0.9583,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.2086,
+       "recall": 0.8621,
+       "hit": 0.9182
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 2,
+   "food": {
+    "n_scored": 9,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2963,
+       "recall": 0.7222,
+       "hit": 0.7778
+      },
+      "popular": {
+       "precision": 0.2963,
+       "recall": 0.7222,
+       "hit": 0.7778
+      },
+      "random": {
+       "precision": 0.228,
+       "recall": 0.5758,
+       "hit": 0.6389
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 0.8333,
+       "hit": 0.8889
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.7778,
+       "hit": 0.7778
+      },
+      "random": {
+       "precision": 0.2077,
+       "recall": 0.8578,
+       "hit": 0.8876
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 9,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3333,
+       "recall": 0.7222,
+       "hit": 0.7778
+      },
+      "popular": {
+       "precision": 0.2222,
+       "recall": 0.5556,
+       "hit": 0.6667
+      },
+      "random": {
+       "precision": 0.2526,
+       "recall": 0.6071,
+       "hit": 0.704
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2444,
+       "recall": 0.8889,
+       "hit": 0.8889
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.8333,
+       "hit": 0.8889
+      },
+      "random": {
+       "precision": 0.2175,
+       "recall": 0.836,
+       "hit": 0.9074
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 3,
+   "food": {
+    "n_scored": 9,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.1852,
+       "recall": 0.5556,
+       "hit": 0.5556
+      },
+      "popular": {
+       "precision": 0.1481,
+       "recall": 0.4444,
+       "hit": 0.4444
+      },
+      "random": {
+       "precision": 0.1945,
+       "recall": 0.536,
+       "hit": 0.5677
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.1778,
+       "recall": 0.8333,
+       "hit": 0.8889
+      },
+      "popular": {
+       "precision": 0.1556,
+       "recall": 0.7222,
+       "hit": 0.7778
+      },
+      "random": {
+       "precision": 0.1649,
+       "recall": 0.7451,
+       "hit": 0.7716
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 11,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3333,
+       "recall": 0.8182,
+       "hit": 0.9091
+      },
+      "popular": {
+       "precision": 0.2727,
+       "recall": 0.6364,
+       "hit": 0.7273
+      },
+      "random": {
+       "precision": 0.2935,
+       "recall": 0.6961,
+       "hit": 0.7494
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2545,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2182,
+       "recall": 0.8636,
+       "hit": 0.9091
+      },
+      "random": {
+       "precision": 0.2359,
+       "recall": 0.9329,
+       "hit": 0.9545
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 4,
+   "food": {
+    "n_scored": 11,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3636,
+       "recall": 0.8636,
+       "hit": 0.9091
+      },
+      "popular": {
+       "precision": 0.2727,
+       "recall": 0.6364,
+       "hit": 0.6364
+      },
+      "random": {
+       "precision": 0.2527,
+       "recall": 0.5828,
+       "hit": 0.636
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2364,
+       "recall": 0.9091,
+       "hit": 0.9091
+      },
+      "popular": {
+       "precision": 0.2364,
+       "recall": 0.9091,
+       "hit": 0.9091
+      },
+      "random": {
+       "precision": 0.2118,
+       "recall": 0.8274,
+       "hit": 0.8642
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 8,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2917,
+       "recall": 0.875,
+       "hit": 0.875
+      },
+      "popular": {
+       "precision": 0.25,
+       "recall": 0.75,
+       "hit": 0.75
+      },
+      "random": {
+       "precision": 0.2274,
+       "recall": 0.6821,
+       "hit": 0.6821
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.175,
+       "recall": 0.875,
+       "hit": 0.875
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.1815,
+       "recall": 0.9077,
+       "hit": 0.9077
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 5,
+   "food": {
+    "n_scored": 12,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2222,
+       "recall": 0.625,
+       "hit": 0.6667
+      },
+      "popular": {
+       "precision": 0.2222,
+       "recall": 0.5833,
+       "hit": 0.5833
+      },
+      "random": {
+       "precision": 0.2322,
+       "recall": 0.6465,
+       "hit": 0.6715
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 0.9167,
+       "hit": 0.9167
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.9167,
+       "hit": 0.9167
+      },
+      "random": {
+       "precision": 0.1947,
+       "recall": 0.89,
+       "hit": 0.89
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 6,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3333,
+       "recall": 0.9167,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.3333,
+       "recall": 0.8333,
+       "hit": 0.8333
+      },
+      "random": {
+       "precision": 0.225,
+       "recall": 0.5917,
+       "hit": 0.6417
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 0.9167,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.8333,
+       "hit": 0.8333
+      },
+      "random": {
+       "precision": 0.2167,
+       "recall": 0.9444,
+       "hit": 0.9722
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 6,
+   "food": {
+    "n_scored": 12,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2222,
+       "recall": 0.625,
+       "hit": 0.6667
+      },
+      "popular": {
+       "precision": 0.1944,
+       "recall": 0.5,
+       "hit": 0.5833
+      },
+      "random": {
+       "precision": 0.1961,
+       "recall": 0.4891,
+       "hit": 0.5575
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.1667,
+       "recall": 0.75,
+       "hit": 0.8333
+      },
+      "popular": {
+       "precision": 0.1833,
+       "recall": 0.75,
+       "hit": 0.8333
+      },
+      "random": {
+       "precision": 0.1808,
+       "recall": 0.7388,
+       "hit": 0.8016
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 8,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3333,
+       "recall": 0.9375,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2083,
+       "recall": 0.5625,
+       "hit": 0.625
+      },
+      "random": {
+       "precision": 0.2595,
+       "recall": 0.7036,
+       "hit": 0.7411
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.225,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.875,
+       "hit": 0.875
+      },
+      "random": {
+       "precision": 0.2137,
+       "recall": 0.9435,
+       "hit": 0.9435
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 7,
+   "food": {
+    "n_scored": 9,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2222,
+       "recall": 0.6111,
+       "hit": 0.6667
+      },
+      "popular": {
+       "precision": 0.2593,
+       "recall": 0.6111,
+       "hit": 0.6667
+      },
+      "random": {
+       "precision": 0.228,
+       "recall": 0.5619,
+       "hit": 0.6286
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2222,
+       "recall": 0.9444,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.8333,
+       "hit": 0.8889
+      },
+      "random": {
+       "precision": 0.2132,
+       "recall": 0.8624,
+       "hit": 0.881
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 10,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3,
+       "recall": 0.9,
+       "hit": 0.9
+      },
+      "popular": {
+       "precision": 0.2667,
+       "recall": 0.8,
+       "hit": 0.8
+      },
+      "random": {
+       "precision": 0.2219,
+       "recall": 0.6657,
+       "hit": 0.6657
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.1819,
+       "recall": 0.9095,
+       "hit": 0.9095
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 8,
+   "food": {
+    "n_scored": 7,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2381,
+       "recall": 0.5714,
+       "hit": 0.5714
+      },
+      "popular": {
+       "precision": 0.2381,
+       "recall": 0.6429,
+       "hit": 0.7143
+      },
+      "random": {
+       "precision": 0.2241,
+       "recall": 0.6189,
+       "hit": 0.6571
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2286,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.9286,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.1861,
+       "recall": 0.841,
+       "hit": 0.8793
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 9,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2963,
+       "recall": 0.7222,
+       "hit": 0.7778
+      },
+      "popular": {
+       "precision": 0.4074,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.2717,
+       "recall": 0.7008,
+       "hit": 0.7659
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2222,
+       "recall": 0.8889,
+       "hit": 0.8889
+      },
+      "popular": {
+       "precision": 0.2444,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.2217,
+       "recall": 0.918,
+       "hit": 0.9444
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 9,
+   "food": {
+    "n_scored": 11,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2424,
+       "recall": 0.6364,
+       "hit": 0.7273
+      },
+      "popular": {
+       "precision": 0.2424,
+       "recall": 0.6364,
+       "hit": 0.7273
+      },
+      "random": {
+       "precision": 0.1986,
+       "recall": 0.5226,
+       "hit": 0.5729
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 0.8636,
+       "hit": 0.9091
+      },
+      "popular": {
+       "precision": 0.1636,
+       "recall": 0.7273,
+       "hit": 0.8182
+      },
+      "random": {
+       "precision": 0.1743,
+       "recall": 0.7498,
+       "hit": 0.7958
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 11,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2727,
+       "recall": 0.8182,
+       "hit": 0.8182
+      },
+      "popular": {
+       "precision": 0.1515,
+       "recall": 0.4545,
+       "hit": 0.4545
+      },
+      "random": {
+       "precision": 0.1987,
+       "recall": 0.5961,
+       "hit": 0.5961
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.1818,
+       "recall": 0.9091,
+       "hit": 0.9091
+      },
+      "random": {
+       "precision": 0.1775,
+       "recall": 0.8874,
+       "hit": 0.8874
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 10,
+   "food": {
+    "n_scored": 8,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.25,
+       "recall": 0.6875,
+       "hit": 0.75
+      },
+      "popular": {
+       "precision": 0.25,
+       "recall": 0.6875,
+       "hit": 0.75
+      },
+      "random": {
+       "precision": 0.2149,
+       "recall": 0.6071,
+       "hit": 0.6363
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 0.9375,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.175,
+       "recall": 0.8125,
+       "hit": 0.875
+      },
+      "random": {
+       "precision": 0.1815,
+       "recall": 0.8452,
+       "hit": 0.88
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 6,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3889,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.1111,
+       "recall": 0.3333,
+       "hit": 0.3333
+      },
+      "random": {
+       "precision": 0.2532,
+       "recall": 0.6881,
+       "hit": 0.7357
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2333,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.9167,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.2087,
+       "recall": 0.9246,
+       "hit": 0.9643
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 11,
+   "food": {
+    "n_scored": 10,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2333,
+       "recall": 0.55,
+       "hit": 0.7
+      },
+      "popular": {
+       "precision": 0.2333,
+       "recall": 0.55,
+       "hit": 0.6
+      },
+      "random": {
+       "precision": 0.221,
+       "recall": 0.5327,
+       "hit": 0.6181
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.18,
+       "recall": 0.7,
+       "hit": 0.8
+      },
+      "popular": {
+       "precision": 0.16,
+       "recall": 0.65,
+       "hit": 0.7
+      },
+      "random": {
+       "precision": 0.1944,
+       "recall": 0.7546,
+       "hit": 0.8218
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 8,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.25,
+       "recall": 0.75,
+       "hit": 0.75
+      },
+      "popular": {
+       "precision": 0.25,
+       "recall": 0.75,
+       "hit": 0.75
+      },
+      "random": {
+       "precision": 0.2241,
+       "recall": 0.6723,
+       "hit": 0.6723
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.1887,
+       "recall": 0.9435,
+       "hit": 0.9435
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 12,
+   "food": {
+    "n_scored": 9,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2963,
+       "recall": 0.7778,
+       "hit": 0.8889
+      },
+      "popular": {
+       "precision": 0.2593,
+       "recall": 0.6111,
+       "hit": 0.6667
+      },
+      "random": {
+       "precision": 0.2183,
+       "recall": 0.5516,
+       "hit": 0.6167
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2222,
+       "recall": 0.8889,
+       "hit": 0.8889
+      },
+      "popular": {
+       "precision": 0.1778,
+       "recall": 0.6667,
+       "hit": 0.6667
+      },
+      "random": {
+       "precision": 0.1979,
+       "recall": 0.8175,
+       "hit": 0.8624
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 8,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3333,
+       "recall": 0.875,
+       "hit": 0.875
+      },
+      "popular": {
+       "precision": 0.2083,
+       "recall": 0.5625,
+       "hit": 0.625
+      },
+      "random": {
+       "precision": 0.2107,
+       "recall": 0.5786,
+       "hit": 0.6143
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.225,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.9375,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.194,
+       "recall": 0.881,
+       "hit": 0.9107
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 13,
+   "food": {
+    "n_scored": 9,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.1852,
+       "recall": 0.5556,
+       "hit": 0.5556
+      },
+      "popular": {
+       "precision": 0.1111,
+       "recall": 0.3333,
+       "hit": 0.3333
+      },
+      "random": {
+       "precision": 0.1618,
+       "recall": 0.4853,
+       "hit": 0.4853
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.1556,
+       "recall": 0.7778,
+       "hit": 0.7778
+      },
+      "popular": {
+       "precision": 0.1778,
+       "recall": 0.8889,
+       "hit": 0.8889
+      },
+      "random": {
+       "precision": 0.1562,
+       "recall": 0.7811,
+       "hit": 0.7811
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 11,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3333,
+       "recall": 0.9091,
+       "hit": 0.9091
+      },
+      "popular": {
+       "precision": 0.2121,
+       "recall": 0.6364,
+       "hit": 0.6364
+      },
+      "random": {
+       "precision": 0.2433,
+       "recall": 0.6844,
+       "hit": 0.7117
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2182,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.9545,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.1948,
+       "recall": 0.8983,
+       "hit": 0.9134
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 14,
+   "food": {
+    "n_scored": 11,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.1515,
+       "recall": 0.3636,
+       "hit": 0.4545
+      },
+      "popular": {
+       "precision": 0.1515,
+       "recall": 0.3636,
+       "hit": 0.4545
+      },
+      "random": {
+       "precision": 0.2089,
+       "recall": 0.5422,
+       "hit": 0.5955
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.1818,
+       "recall": 0.7273,
+       "hit": 0.7273
+      },
+      "popular": {
+       "precision": 0.1636,
+       "recall": 0.6818,
+       "hit": 0.7273
+      },
+      "random": {
+       "precision": 0.1846,
+       "recall": 0.7825,
+       "hit": 0.8193
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 9,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2593,
+       "recall": 0.7222,
+       "hit": 0.7778
+      },
+      "popular": {
+       "precision": 0.2222,
+       "recall": 0.6111,
+       "hit": 0.6667
+      },
+      "random": {
+       "precision": 0.2585,
+       "recall": 0.7198,
+       "hit": 0.7532
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 0.9444,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.8889,
+       "hit": 0.8889
+      },
+      "random": {
+       "precision": 0.2085,
+       "recall": 0.9497,
+       "hit": 0.9683
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 15,
+   "food": {
+    "n_scored": 9,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2963,
+       "recall": 0.7778,
+       "hit": 0.7778
+      },
+      "popular": {
+       "precision": 0.1852,
+       "recall": 0.4444,
+       "hit": 0.4444
+      },
+      "random": {
+       "precision": 0.2332,
+       "recall": 0.6328,
+       "hit": 0.6661
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.1778,
+       "recall": 0.7778,
+       "hit": 0.7778
+      },
+      "popular": {
+       "precision": 0.1556,
+       "recall": 0.6667,
+       "hit": 0.6667
+      },
+      "random": {
+       "precision": 0.1887,
+       "recall": 0.8325,
+       "hit": 0.8325
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 5,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3333,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.6,
+       "hit": 0.6
+      },
+      "random": {
+       "precision": 0.2019,
+       "recall": 0.6057,
+       "hit": 0.6057
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.16,
+       "recall": 0.8,
+       "hit": 0.8
+      },
+      "random": {
+       "precision": 0.1752,
+       "recall": 0.8762,
+       "hit": 0.8762
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 16,
+   "food": {
+    "n_scored": 9,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2593,
+       "recall": 0.7222,
+       "hit": 0.7778
+      },
+      "popular": {
+       "precision": 0.2963,
+       "recall": 0.7778,
+       "hit": 0.7778
+      },
+      "random": {
+       "precision": 0.2229,
+       "recall": 0.621,
+       "hit": 0.6528
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2222,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.8889,
+       "hit": 0.8889
+      },
+      "random": {
+       "precision": 0.1784,
+       "recall": 0.8128,
+       "hit": 0.8393
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 10,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3,
+       "recall": 0.8,
+       "hit": 0.8
+      },
+      "popular": {
+       "precision": 0.2667,
+       "recall": 0.75,
+       "hit": 0.8
+      },
+      "random": {
+       "precision": 0.2593,
+       "recall": 0.7279,
+       "hit": 0.7579
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.22,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.9,
+       "hit": 0.9
+      },
+      "random": {
+       "precision": 0.201,
+       "recall": 0.9214,
+       "hit": 0.9381
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 17,
+   "food": {
+    "n_scored": 10,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3667,
+       "recall": 0.95,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2333,
+       "recall": 0.6,
+       "hit": 0.7
+      },
+      "random": {
+       "precision": 0.2329,
+       "recall": 0.5862,
+       "hit": 0.638
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.22,
+       "recall": 0.95,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.8,
+       "hit": 0.8
+      },
+      "random": {
+       "precision": 0.1962,
+       "recall": 0.8187,
+       "hit": 0.8454
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 11,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.303,
+       "recall": 0.7727,
+       "hit": 0.8182
+      },
+      "popular": {
+       "precision": 0.2424,
+       "recall": 0.5909,
+       "hit": 0.6364
+      },
+      "random": {
+       "precision": 0.2629,
+       "recall": 0.6523,
+       "hit": 0.6795
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2364,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2182,
+       "recall": 0.9545,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.2174,
+       "recall": 0.9205,
+       "hit": 0.9356
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 18,
+   "food": {
+    "n_scored": 8,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.1667,
+       "recall": 0.5,
+       "hit": 0.5
+      },
+      "popular": {
+       "precision": 0.25,
+       "recall": 0.6875,
+       "hit": 0.75
+      },
+      "random": {
+       "precision": 0.2192,
+       "recall": 0.5415,
+       "hit": 0.6147
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.25,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.8125,
+       "hit": 0.875
+      },
+      "random": {
+       "precision": 0.2025,
+       "recall": 0.8192,
+       "hit": 0.8698
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 8,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.25,
+       "recall": 0.75,
+       "hit": 0.75
+      },
+      "popular": {
+       "precision": 0.1667,
+       "recall": 0.5,
+       "hit": 0.5
+      },
+      "random": {
+       "precision": 0.2283,
+       "recall": 0.6848,
+       "hit": 0.6848
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.175,
+       "recall": 0.875,
+       "hit": 0.875
+      },
+      "popular": {
+       "precision": 0.175,
+       "recall": 0.875,
+       "hit": 0.875
+      },
+      "random": {
+       "precision": 0.1887,
+       "recall": 0.9435,
+       "hit": 0.9435
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 19,
+   "food": {
+    "n_scored": 8,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.1667,
+       "recall": 0.4375,
+       "hit": 0.5
+      },
+      "popular": {
+       "precision": 0.2083,
+       "recall": 0.5625,
+       "hit": 0.625
+      },
+      "random": {
+       "precision": 0.2242,
+       "recall": 0.5565,
+       "hit": 0.6298
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.125,
+       "recall": 0.5,
+       "hit": 0.5
+      },
+      "popular": {
+       "precision": 0.175,
+       "recall": 0.75,
+       "hit": 0.75
+      },
+      "random": {
+       "precision": 0.1909,
+       "recall": 0.7609,
+       "hit": 0.8115
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 10,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3333,
+       "recall": 0.95,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.6,
+       "hit": 0.6
+      },
+      "random": {
+       "precision": 0.2495,
+       "recall": 0.7057,
+       "hit": 0.7343
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 0.95,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.18,
+       "recall": 0.85,
+       "hit": 0.9
+      },
+      "random": {
+       "precision": 0.1995,
+       "recall": 0.9262,
+       "hit": 0.95
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 20,
+   "food": {
+    "n_scored": 10,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.1333,
+       "recall": 0.25,
+       "hit": 0.3
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.4,
+       "hit": 0.5
+      },
+      "random": {
+       "precision": 0.2286,
+       "recall": 0.4857,
+       "hit": 0.5457
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.16,
+       "recall": 0.55,
+       "hit": 0.6
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.7,
+       "hit": 0.7
+      },
+      "random": {
+       "precision": 0.2019,
+       "recall": 0.7429,
+       "hit": 0.7762
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 12,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2778,
+       "recall": 0.7917,
+       "hit": 0.8333
+      },
+      "popular": {
+       "precision": 0.2778,
+       "recall": 0.75,
+       "hit": 0.75
+      },
+      "random": {
+       "precision": 0.2347,
+       "recall": 0.6542,
+       "hit": 0.6792
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2167,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.9167,
+       "hit": 0.9167
+      },
+      "random": {
+       "precision": 0.2083,
+       "recall": 0.9583,
+       "hit": 0.9583
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 21,
+   "food": {
+    "n_scored": 11,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.303,
+       "recall": 0.9091,
+       "hit": 0.9091
+      },
+      "popular": {
+       "precision": 0.1818,
+       "recall": 0.5455,
+       "hit": 0.5455
+      },
+      "random": {
+       "precision": 0.1935,
+       "recall": 0.5805,
+       "hit": 0.5805
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.1818,
+       "recall": 0.9091,
+       "hit": 0.9091
+      },
+      "popular": {
+       "precision": 0.1636,
+       "recall": 0.8182,
+       "hit": 0.8182
+      },
+      "random": {
+       "precision": 0.1647,
+       "recall": 0.8236,
+       "hit": 0.8236
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 8,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.375,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.25,
+       "recall": 0.625,
+       "hit": 0.625
+      },
+      "random": {
+       "precision": 0.2437,
+       "recall": 0.6844,
+       "hit": 0.7179
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.225,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.875,
+       "hit": 0.875
+      },
+      "random": {
+       "precision": 0.1979,
+       "recall": 0.9115,
+       "hit": 0.9449
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 22,
+   "food": {
+    "n_scored": 8,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.25,
+       "recall": 0.6875,
+       "hit": 0.75
+      },
+      "popular": {
+       "precision": 0.125,
+       "recall": 0.375,
+       "hit": 0.375
+      },
+      "random": {
+       "precision": 0.2177,
+       "recall": 0.5994,
+       "hit": 0.6351
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 0.875,
+       "hit": 0.875
+      },
+      "popular": {
+       "precision": 0.15,
+       "recall": 0.75,
+       "hit": 0.75
+      },
+      "random": {
+       "precision": 0.1843,
+       "recall": 0.8323,
+       "hit": 0.8621
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 10,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3333,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.1667,
+       "recall": 0.5,
+       "hit": 0.5
+      },
+      "random": {
+       "precision": 0.2143,
+       "recall": 0.6429,
+       "hit": 0.6429
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.191,
+       "recall": 0.9548,
+       "hit": 0.9548
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 23,
+   "food": {
+    "n_scored": 11,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2121,
+       "recall": 0.5455,
+       "hit": 0.6364
+      },
+      "popular": {
+       "precision": 0.2424,
+       "recall": 0.6364,
+       "hit": 0.7273
+      },
+      "random": {
+       "precision": 0.2409,
+       "recall": 0.5636,
+       "hit": 0.6409
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 0.7727,
+       "hit": 0.8182
+      },
+      "popular": {
+       "precision": 0.2545,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.2197,
+       "recall": 0.8561,
+       "hit": 0.8864
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 5,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.4,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2667,
+       "recall": 0.8,
+       "hit": 0.8
+      },
+      "random": {
+       "precision": 0.32,
+       "recall": 0.84,
+       "hit": 0.9
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.24,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.24,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.24,
+       "recall": 1.0,
+       "hit": 1.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 24,
+   "food": {
+    "n_scored": 11,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.1515,
+       "recall": 0.4545,
+       "hit": 0.4545
+      },
+      "popular": {
+       "precision": 0.1515,
+       "recall": 0.4545,
+       "hit": 0.4545
+      },
+      "random": {
+       "precision": 0.1675,
+       "recall": 0.5026,
+       "hit": 0.5026
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.1455,
+       "recall": 0.7273,
+       "hit": 0.7273
+      },
+      "popular": {
+       "precision": 0.1636,
+       "recall": 0.8182,
+       "hit": 0.8182
+      },
+      "random": {
+       "precision": 0.163,
+       "recall": 0.8149,
+       "hit": 0.8149
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 8,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.25,
+       "recall": 0.75,
+       "hit": 0.75
+      },
+      "popular": {
+       "precision": 0.25,
+       "recall": 0.75,
+       "hit": 0.75
+      },
+      "random": {
+       "precision": 0.2375,
+       "recall": 0.7125,
+       "hit": 0.7125
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.175,
+       "recall": 0.875,
+       "hit": 0.875
+      },
+      "random": {
+       "precision": 0.1917,
+       "recall": 0.9583,
+       "hit": 0.9583
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 25,
+   "food": {
+    "n_scored": 8,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.25,
+       "recall": 0.625,
+       "hit": 0.75
+      },
+      "popular": {
+       "precision": 0.2917,
+       "recall": 0.6875,
+       "hit": 0.75
+      },
+      "random": {
+       "precision": 0.2352,
+       "recall": 0.5421,
+       "hit": 0.6443
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.225,
+       "recall": 0.875,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.225,
+       "recall": 0.875,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.2186,
+       "recall": 0.8202,
+       "hit": 0.8884
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 7,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2857,
+       "recall": 0.8571,
+       "hit": 0.8571
+      },
+      "popular": {
+       "precision": 0.2381,
+       "recall": 0.7143,
+       "hit": 0.7143
+      },
+      "random": {
+       "precision": 0.2238,
+       "recall": 0.6714,
+       "hit": 0.6714
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.1857,
+       "recall": 0.9286,
+       "hit": 0.9286
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 26,
+   "food": {
+    "n_scored": 8,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.25,
+       "recall": 0.6875,
+       "hit": 0.75
+      },
+      "popular": {
+       "precision": 0.2083,
+       "recall": 0.5625,
+       "hit": 0.625
+      },
+      "random": {
+       "precision": 0.2232,
+       "recall": 0.6071,
+       "hit": 0.6446
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.225,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.875,
+       "hit": 0.875
+      },
+      "random": {
+       "precision": 0.194,
+       "recall": 0.8661,
+       "hit": 0.8869
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 8,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.25,
+       "recall": 0.625,
+       "hit": 0.75
+      },
+      "popular": {
+       "precision": 0.3333,
+       "recall": 0.875,
+       "hit": 0.875
+      },
+      "random": {
+       "precision": 0.2173,
+       "recall": 0.5357,
+       "hit": 0.6089
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.25,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.225,
+       "recall": 0.9375,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.2006,
+       "recall": 0.8095,
+       "hit": 0.8601
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 27,
+   "food": {
+    "n_scored": 10,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3,
+       "recall": 0.8,
+       "hit": 0.8
+      },
+      "popular": {
+       "precision": 0.2333,
+       "recall": 0.65,
+       "hit": 0.7
+      },
+      "random": {
+       "precision": 0.1751,
+       "recall": 0.4754,
+       "hit": 0.5054
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 0.9,
+       "hit": 0.9
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.9,
+       "hit": 0.9
+      },
+      "random": {
+       "precision": 0.1751,
+       "recall": 0.7923,
+       "hit": 0.8089
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 12,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3056,
+       "recall": 0.875,
+       "hit": 0.9167
+      },
+      "popular": {
+       "precision": 0.1944,
+       "recall": 0.5833,
+       "hit": 0.5833
+      },
+      "random": {
+       "precision": 0.2313,
+       "recall": 0.6524,
+       "hit": 0.6774
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2167,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.1833,
+       "recall": 0.875,
+       "hit": 0.9167
+      },
+      "random": {
+       "precision": 0.198,
+       "recall": 0.9206,
+       "hit": 0.9345
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 28,
+   "food": {
+    "n_scored": 9,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2593,
+       "recall": 0.6667,
+       "hit": 0.6667
+      },
+      "popular": {
+       "precision": 0.2963,
+       "recall": 0.7778,
+       "hit": 0.7778
+      },
+      "random": {
+       "precision": 0.1987,
+       "recall": 0.5406,
+       "hit": 0.5739
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2222,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.8889,
+       "hit": 0.8889
+      },
+      "random": {
+       "precision": 0.1839,
+       "recall": 0.8269,
+       "hit": 0.8455
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 9,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3333,
+       "recall": 0.8889,
+       "hit": 0.8889
+      },
+      "popular": {
+       "precision": 0.2222,
+       "recall": 0.5556,
+       "hit": 0.5556
+      },
+      "random": {
+       "precision": 0.2762,
+       "recall": 0.7175,
+       "hit": 0.7175
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2222,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.8889,
+       "hit": 0.8889
+      },
+      "random": {
+       "precision": 0.2058,
+       "recall": 0.918,
+       "hit": 0.918
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 29,
+   "food": {
+    "n_scored": 9,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2222,
+       "recall": 0.6111,
+       "hit": 0.6667
+      },
+      "popular": {
+       "precision": 0.1481,
+       "recall": 0.3889,
+       "hit": 0.4444
+      },
+      "random": {
+       "precision": 0.194,
+       "recall": 0.5263,
+       "hit": 0.5597
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2222,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.8889,
+       "hit": 0.8889
+      },
+      "random": {
+       "precision": 0.1828,
+       "recall": 0.8216,
+       "hit": 0.8402
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 11,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3636,
+       "recall": 0.9091,
+       "hit": 0.9091
+      },
+      "popular": {
+       "precision": 0.2727,
+       "recall": 0.7273,
+       "hit": 0.7273
+      },
+      "random": {
+       "precision": 0.2481,
+       "recall": 0.637,
+       "hit": 0.6857
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2364,
+       "recall": 1.0,
+       "hit": 1.0
+      },
+      "popular": {
+       "precision": 0.2182,
+       "recall": 0.9545,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.2147,
+       "recall": 0.9177,
+       "hit": 0.9394
+      }
+     }
+    }
+   }
+  },
+  {
+   "seed": 30,
+   "food": {
+    "n_scored": 10,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.2333,
+       "recall": 0.55,
+       "hit": 0.7
+      },
+      "popular": {
+       "precision": 0.1,
+       "recall": 0.3,
+       "hit": 0.3
+      },
+      "random": {
+       "precision": 0.2041,
+       "recall": 0.4624,
+       "hit": 0.5524
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.24,
+       "recall": 0.9,
+       "hit": 0.9
+      },
+      "popular": {
+       "precision": 0.2,
+       "recall": 0.8,
+       "hit": 0.9
+      },
+      "random": {
+       "precision": 0.2041,
+       "recall": 0.7706,
+       "hit": 0.8206
+      }
+     }
+    }
+   },
+   "exercise": {
+    "n_scored": 9,
+    "per_k": {
+     "3": {
+      "cbf": {
+       "precision": 0.3333,
+       "recall": 0.8333,
+       "hit": 0.8889
+      },
+      "popular": {
+       "precision": 0.1481,
+       "recall": 0.4444,
+       "hit": 0.4444
+      },
+      "random": {
+       "precision": 0.2097,
+       "recall": 0.5147,
+       "hit": 0.5798
+      }
+     },
+     "5": {
+      "cbf": {
+       "precision": 0.2,
+       "recall": 0.8333,
+       "hit": 0.8889
+      },
+      "popular": {
+       "precision": 0.2222,
+       "recall": 0.9444,
+       "hit": 1.0
+      },
+      "random": {
+       "precision": 0.2097,
+       "recall": 0.8578,
+       "hit": 0.8843
+      }
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+/usr/local/lib/python3.13/dist-packages/celery/platforms.py:841: SecurityWarning: You're running the worker with superuser privileges: this is
+absolutely not recommended!
+
+Please specify a different user using the --uid option.
+
+User information: uid=0 euid=0 gid=0 egid=0
+
+  warnings.warn(SecurityWarning(ROOT_DISCOURAGED.format(
+ 
+ -------------- celery@vm v5.6.3 (recovery)
+--- ***** ----- 
+-- ******* ---- Linux-6.18.44-fc-v338-x86_64-with-glibc2.39 2026-11-11 00:07:07
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         vitafit:0x7f6bd9c38590
+- ** ---------- .> transport:   redis://127.0.0.1:6379/1
+- ** ---------- .> results:     disabled://
+- *** --- * --- .> concurrency: 2 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> celery           exchange=celery(direct) key=celery
+                
+
+[tasks]
+  . health.tasks.update_exercise_rating
+  . health.tasks.update_food_rating
+
+[2026-11-11 00:07:07,606: INFO/MainProcess] Connected to redis://127.0.0.1:6379/1
+[2026-11-11 00:07:07,612: INFO/MainProcess] mingle: searching for neighbors
+[2026-11-11 00:07:08,624: INFO/MainProcess] mingle: all alone
+[2026-11-11 00:07:08,642: INFO/MainProcess] celery@vm ready.
+[2026-11-11 00:07:16,363: INFO/MainProcess] Task health.tasks.update_food_rating[c13b81c4-4b86-424a-a177-74ca3c14025c] received
+[2026-11-11 00:07:16,386: INFO/ForkPoolWorker-1] Updated food rating for Chia Pudding: 4.0
+[2026-11-11 00:07:16,387: INFO/ForkPoolWorker-1] Task health.tasks.update_food_rating[c13b81c4-4b86-424a-a177-74ca3c14025c] succeeded in 0.02250014900005226s: None
+
+worker: Warm shutdown (MainProcess)

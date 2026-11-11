@@ -1,0 +1,10 @@
+Ringkasan probe keamanan pada versi v1.0-awal (9 November 2026, sebelum perbaikan; dicatat dari log pengujian manual)
+BB-08 login ?next=//evil.com: HTTP 302 Location=//evil.com  (dialihkan ke situs luar)
+BB-08 signup ?next=https://evil.com: HTTP 302 Location=https://evil.com  (dialihkan ke situs luar)
+BB-26 log servings=-5: diterima, log tersimpan dengan serving negatif
+BB-26 log servings=abc: HTTP 500
+BB-26 log servings=nan: HTTP 500
+BB-26 katalog category=abc: HTTP 500
+BB-26 rating=x: HTTP 500
+BB-25 30x login gagal berturut-turut: semua HTTP 200, tidak ada pembatasan
+BB-27 signup rina@lain.com saat rina@vitafit.id ada: gagal (IntegrityError username)

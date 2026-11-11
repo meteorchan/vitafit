@@ -124,3 +124,19 @@ class HealthFeatureTest(TestCase):
         self.client.force_login(self.user)
         resp = self.client.get(reverse("my_activity"))
         self.assertEqual(resp.context["total_calories_consumed"], 0)
+
+
+class TemplateFilterTest(TestCase):
+    def test_filter_nilai_normal_dan_tidak_valid(self):
+        from health.templatetags import health_filters as hf
+        self.assertEqual(hf.to_int("7"), 7)
+        self.assertEqual(hf.to_int("abc"), 0)
+        self.assertEqual(hf.macro_percent(25, 100), 25)
+        self.assertEqual(hf.macro_percent(5, 0), 0)
+        self.assertEqual(list(hf.star_range(3)), [1, 2, 3, 4, 5])
+        self.assertEqual(hf.split_tags("vegan, dairy_free"), ["vegan", "dairy_free"])
+        self.assertEqual(hf.split_tags(""), [])
+        self.assertEqual(hf.calorie_bar_width(400), 50)
+        self.assertEqual(hf.calorie_bar_width(5000), 100)
+        self.assertEqual(hf.calorie_bar_width("x"), 0)
+        self.assertEqual(hf.humanize_tag("stress_relief"), "Stress Relief")

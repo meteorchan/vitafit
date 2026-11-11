@@ -1,0 +1,1040 @@
+{
+ "cohort": "Akun simulasi (seed 42)",
+ "n_accounts": 20,
+ "environment": {
+  "python": "3.13.16",
+  "platform": "Linux-6.18.44-fc-v338-x86_64-with-glibc2.39",
+  "db": "postgresql 16.15"
+ },
+ "main": {
+  "food": {
+   "n_users": 20,
+   "n_scored": 11,
+   "n_test_logs": 40,
+   "n_repeat_test_logs": 28,
+   "avg_candidates": 5.35,
+   "avg_ground_truth": 1.0909090909090908,
+   "per_k": {
+    "3": {
+     "cbf": {
+      "precision": 0.2121,
+      "recall": 0.5909,
+      "hit": 0.6364
+     },
+     "popular": {
+      "precision": 0.2121,
+      "recall": 0.5909,
+      "hit": 0.6364
+     },
+     "random": {
+      "precision": 0.2131,
+      "recall": 0.5847,
+      "hit": 0.612
+     }
+    },
+    "5": {
+     "cbf": {
+      "precision": 0.1818,
+      "recall": 0.8182,
+      "hit": 0.8182
+     },
+     "popular": {
+      "precision": 0.2,
+      "recall": 0.9091,
+      "hit": 0.9091
+     },
+     "random": {
+      "precision": 0.1889,
+      "recall": 0.8534,
+      "hit": 0.8534
+     }
+    },
+    "10": {
+     "cbf": {
+      "precision": 0.1091,
+      "recall": 1.0,
+      "hit": 1.0
+     },
+     "popular": {
+      "precision": 0.1091,
+      "recall": 1.0,
+      "hit": 1.0
+     },
+     "random": {
+      "precision": 0.1091,
+      "recall": 1.0,
+      "hit": 1.0
+     }
+    }
+   },
+   "per_user": [
+    {
+     "user": "Sim01",
+     "user_id": 1,
+     "candidates": 7,
+     "ground_truth": [
+      7
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      2,
+      6,
+      8,
+      10,
+      9
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim02",
+     "user_id": 2,
+     "candidates": 6,
+     "ground_truth": [
+      7
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      7,
+      1,
+      12,
+      9,
+      11
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim03",
+     "user_id": 3,
+     "candidates": 8,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      12,
+      4,
+      6,
+      1,
+      10
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim04",
+     "user_id": 4,
+     "candidates": 1,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      7
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim05",
+     "user_id": 5,
+     "candidates": 5,
+     "ground_truth": [
+      5
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      7,
+      6,
+      2,
+      10,
+      5
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim06",
+     "user_id": 6,
+     "candidates": 8,
+     "ground_truth": [
+      7
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      8,
+      3,
+      1,
+      5,
+      10
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim07",
+     "user_id": 7,
+     "candidates": 6,
+     "ground_truth": [
+      5
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      9,
+      12,
+      6,
+      2,
+      5
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim08",
+     "user_id": 8,
+     "candidates": 0,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim09",
+     "user_id": 9,
+     "candidates": 9,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      12,
+      4,
+      6,
+      11,
+      1
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim10",
+     "user_id": 10,
+     "candidates": 5,
+     "ground_truth": [
+      4,
+      7
+     ],
+     "repeat_test": 0,
+     "test_logs": 2,
+     "cbf_top5": [
+      9,
+      1,
+      7,
+      4,
+      3
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 2
+    },
+    {
+     "user": "Sim11",
+     "user_id": 11,
+     "candidates": 6,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      9,
+      6,
+      8,
+      2,
+      10
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim12",
+     "user_id": 12,
+     "candidates": 5,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      6,
+      12,
+      7,
+      9,
+      4
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim13",
+     "user_id": 13,
+     "candidates": 5,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      9,
+      4,
+      3,
+      6,
+      1
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim14",
+     "user_id": 14,
+     "candidates": 2,
+     "ground_truth": [
+      12
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      7,
+      12
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim15",
+     "user_id": 15,
+     "candidates": 9,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      4,
+      12,
+      6,
+      11,
+      2
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim16",
+     "user_id": 16,
+     "candidates": 6,
+     "ground_truth": [
+      1
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      7,
+      3,
+      1,
+      8,
+      11
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim17",
+     "user_id": 17,
+     "candidates": 7,
+     "ground_truth": [
+      12
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      12,
+      6,
+      8,
+      3,
+      1
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim18",
+     "user_id": 18,
+     "candidates": 1,
+     "ground_truth": [
+      6
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      6
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim19",
+     "user_id": 19,
+     "candidates": 5,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      2,
+      7,
+      9,
+      12,
+      4
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim20",
+     "user_id": 20,
+     "candidates": 6,
+     "ground_truth": [
+      12
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      9,
+      12,
+      1,
+      11,
+      5
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 1
+    }
+   ],
+   "diversity_at_5": 0.7926
+  },
+  "exercise": {
+   "n_users": 20,
+   "n_scored": 7,
+   "n_test_logs": 40,
+   "n_repeat_test_logs": 32,
+   "avg_candidates": 3.45,
+   "avg_ground_truth": 1.0,
+   "per_k": {
+    "3": {
+     "cbf": {
+      "precision": 0.3333,
+      "recall": 1.0,
+      "hit": 1.0
+     },
+     "popular": {
+      "precision": 0.2381,
+      "recall": 0.7143,
+      "hit": 0.7143
+     },
+     "random": {
+      "precision": 0.2323,
+      "recall": 0.6969,
+      "hit": 0.6969
+     }
+    },
+    "5": {
+     "cbf": {
+      "precision": 0.2,
+      "recall": 1.0,
+      "hit": 1.0
+     },
+     "popular": {
+      "precision": 0.1714,
+      "recall": 0.8571,
+      "hit": 0.8571
+     },
+     "random": {
+      "precision": 0.1871,
+      "recall": 0.9354,
+      "hit": 0.9354
+     }
+    },
+    "10": {
+     "cbf": {
+      "precision": 0.1,
+      "recall": 1.0,
+      "hit": 1.0
+     },
+     "popular": {
+      "precision": 0.1,
+      "recall": 1.0,
+      "hit": 1.0
+     },
+     "random": {
+      "precision": 0.1,
+      "recall": 1.0,
+      "hit": 1.0
+     }
+    }
+   },
+   "per_user": [
+    {
+     "user": "Sim01",
+     "user_id": 1,
+     "candidates": 1,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      1
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim02",
+     "user_id": 2,
+     "candidates": 3,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      2,
+      6,
+      1
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim03",
+     "user_id": 3,
+     "candidates": 5,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      2,
+      8,
+      6,
+      7,
+      1
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim04",
+     "user_id": 4,
+     "candidates": 1,
+     "ground_truth": [
+      6
+     ],
+     "repeat_test": 0,
+     "test_logs": 2,
+     "cbf_top5": [
+      6
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim05",
+     "user_id": 5,
+     "candidates": 5,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      6,
+      5,
+      9,
+      3,
+      7
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim06",
+     "user_id": 6,
+     "candidates": 6,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      2,
+      9,
+      5,
+      4,
+      10
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim07",
+     "user_id": 7,
+     "candidates": 1,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      1
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim08",
+     "user_id": 8,
+     "candidates": 4,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      1,
+      6,
+      8,
+      2
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim09",
+     "user_id": 9,
+     "candidates": 5,
+     "ground_truth": [
+      6
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      4,
+      6,
+      9,
+      1,
+      7
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim10",
+     "user_id": 10,
+     "candidates": 0,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim11",
+     "user_id": 11,
+     "candidates": 4,
+     "ground_truth": [
+      2
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      6,
+      2,
+      5,
+      7
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim12",
+     "user_id": 12,
+     "candidates": 7,
+     "ground_truth": [
+      4
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      6,
+      4,
+      5,
+      1,
+      3
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim13",
+     "user_id": 13,
+     "candidates": 1,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      1
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim14",
+     "user_id": 14,
+     "candidates": 2,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      6,
+      1
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim15",
+     "user_id": 15,
+     "candidates": 6,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      2,
+      8,
+      9,
+      10,
+      1
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim16",
+     "user_id": 16,
+     "candidates": 0,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim17",
+     "user_id": 17,
+     "candidates": 5,
+     "ground_truth": [
+      1
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      6,
+      1,
+      3,
+      9,
+      7
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim18",
+     "user_id": 18,
+     "candidates": 6,
+     "ground_truth": [
+      6
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      4,
+      6,
+      3,
+      5,
+      7
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim19",
+     "user_id": 19,
+     "candidates": 2,
+     "ground_truth": [
+      7
+     ],
+     "repeat_test": 1,
+     "test_logs": 2,
+     "cbf_top5": [
+      1,
+      7
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim20",
+     "user_id": 20,
+     "candidates": 5,
+     "ground_truth": [],
+     "repeat_test": 2,
+     "test_logs": 2,
+     "cbf_top5": [
+      1,
+      6,
+      5,
+      8,
+      2
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    }
+   ],
+   "diversity_at_5": 0.9
+  }
+ },
+ "ablation": {
+  "food": {
+   "A_bawaan (goal x1)": {
+    "weights": {},
+    "per_k": {
+     "3": {
+      "precision": 0.2121,
+      "recall": 0.5909,
+      "hit": 0.6364
+     },
+     "5": {
+      "precision": 0.1818,
+      "recall": 0.8182,
+      "hit": 0.8182
+     }
+    },
+    "top5_first_user": [
+     2,
+     6,
+     8,
+     10,
+     9
+    ]
+   },
+   "B_goal x2": {
+    "weights": {
+     "goal_tags": 2
+    },
+    "per_k": {
+     "3": {
+      "precision": 0.2121,
+      "recall": 0.5909,
+      "hit": 0.6364
+     },
+     "5": {
+      "precision": 0.2,
+      "recall": 0.9091,
+      "hit": 0.9091
+     }
+    },
+    "top5_first_user": [
+     2,
+     6,
+     8,
+     7,
+     10
+    ]
+   },
+   "C_goal x3": {
+    "weights": {
+     "goal_tags": 3
+    },
+    "per_k": {
+     "3": {
+      "precision": 0.2424,
+      "recall": 0.6818,
+      "hit": 0.7273
+     },
+     "5": {
+      "precision": 0.2,
+      "recall": 0.9091,
+      "hit": 0.9091
+     }
+    },
+    "top5_first_user": [
+     2,
+     7,
+     6,
+     8,
+     10
+    ]
+   },
+   "D_rata (semua x1)": {
+    "weights": {
+     "description": 1,
+     "category": 1,
+     "ingredients": 1,
+     "diet_tags": 1,
+     "goal_tags": 1,
+     "meal_time": 1
+    },
+    "per_k": {
+     "3": {
+      "precision": 0.2424,
+      "recall": 0.6818,
+      "hit": 0.7273
+     },
+     "5": {
+      "precision": 0.2182,
+      "recall": 1.0,
+      "hit": 1.0
+     }
+    },
+    "top5_first_user": [
+     7,
+     2,
+     6,
+     8,
+     9
+    ]
+   }
+  },
+  "exercise": {
+   "A_bawaan (goal x1)": {
+    "weights": {},
+    "per_k": {
+     "3": {
+      "precision": 0.3333,
+      "recall": 1.0,
+      "hit": 1.0
+     },
+     "5": {
+      "precision": 0.2,
+      "recall": 1.0,
+      "hit": 1.0
+     }
+    },
+    "top5_first_user": [
+     1
+    ]
+   },
+   "B_goal x2": {
+    "weights": {
+     "goal_tags": 2
+    },
+    "per_k": {
+     "3": {
+      "precision": 0.3333,
+      "recall": 1.0,
+      "hit": 1.0
+     },
+     "5": {
+      "precision": 0.2,
+      "recall": 1.0,
+      "hit": 1.0
+     }
+    },
+    "top5_first_user": [
+     1
+    ]
+   },
+   "C_goal x3": {
+    "weights": {
+     "goal_tags": 3
+    },
+    "per_k": {
+     "3": {
+      "precision": 0.3333,
+      "recall": 1.0,
+      "hit": 1.0
+     },
+     "5": {
+      "precision": 0.2,
+      "recall": 1.0,
+      "hit": 1.0
+     }
+    },
+    "top5_first_user": [
+     1
+    ]
+   },
+   "D_rata (semua x1)": {
+    "weights": {
+     "description": 1,
+     "category": 1,
+     "muscles_targeted": 1,
+     "goal_tags": 1,
+     "level": 1,
+     "instructions": 1
+    },
+    "per_k": {
+     "3": {
+      "precision": 0.3333,
+      "recall": 1.0,
+      "hit": 1.0
+     },
+     "5": {
+      "precision": 0.2,
+      "recall": 1.0,
+      "hit": 1.0
+     }
+    },
+    "top5_first_user": [
+     1
+    ]
+   }
+  }
+ },
+ "threshold": {
+  "food": {
+   "0.1": {
+    "items_with_similar": 8,
+    "avg_similar": 1.0,
+    "n_items": 12
+   },
+   "0.2": {
+    "items_with_similar": 2,
+    "avg_similar": 0.17,
+    "n_items": 12
+   },
+   "0.3": {
+    "items_with_similar": 0,
+    "avg_similar": 0.0,
+    "n_items": 12
+   },
+   "aplikasi": {
+    "items_with_similar": 8,
+    "avg_shown": 1.0
+   }
+  },
+  "exercise": {
+   "0.1": {
+    "items_with_similar": 5,
+    "avg_similar": 0.6,
+    "n_items": 10
+   },
+   "0.2": {
+    "items_with_similar": 0,
+    "avg_similar": 0.0,
+    "n_items": 10
+   },
+   "0.3": {
+    "items_with_similar": 0,
+    "avg_similar": 0.0,
+    "n_items": 10
+   },
+   "aplikasi": {
+    "items_with_similar": 5,
+    "avg_shown": 0.6
+   }
+  }
+ },
+ "constraints": {
+  "accounts_checked": 24,
+  "violations": {
+   "food": 0,
+   "exercise": 0
+  }
+ }
+}

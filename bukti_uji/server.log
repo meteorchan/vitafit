@@ -1,0 +1,14 @@
+[WARNING] Configuration allows spawning up to 256 Python threads, which seems quite high compared to the number of CPU cores available. Consider reviewing your configuration and using `backpressure` to limit the concurrency on the Python interpreter. If this configuration is intentional, you can safely ignore this message.
+[INFO] Websockets are not supported on WSGI, ignoring
+[INFO] Starting granian (main PID: 868)
+[INFO] Listening at: http://127.0.0.1:8000
+[INFO] Spawning worker-1 with PID: 870
+[INFO] Spawning worker-2 with PID: 872
+[INFO] Started worker-1
+[INFO] Started worker-2
+[INFO] Shutting down granian
+[INFO] Stopping worker-1
+[INFO] Stopping worker-2
+[INFO] Stopped worker-1
+[INFO] Stopped worker-2
+[INFO] Granian shutdown completed, see ya!

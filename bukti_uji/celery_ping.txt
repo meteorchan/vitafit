@@ -1,0 +1,5 @@
+$ celery -A vitafit inspect ping
+->  celery@vm: OK
+        pong
+
+1 node online.

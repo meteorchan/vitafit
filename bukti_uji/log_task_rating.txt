@@ -1,0 +1,4 @@
+[2026-11-11 00:07:07,606: INFO/MainProcess] Connected to redis://127.0.0.1:6379/1
+[2026-11-11 00:07:08,642: INFO/MainProcess] celery@vm ready.
+[2026-11-11 00:07:16,363: INFO/MainProcess] Task health.tasks.update_food_rating[c13b81c4-4b86-424a-a177-74ca3c14025c] received
+[2026-11-11 00:07:16,387: INFO/ForkPoolWorker-1] Task health.tasks.update_food_rating[c13b81c4-4b86-424a-a177-74ca3c14025c] succeeded in 0.02250014900005226s: None

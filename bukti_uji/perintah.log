@@ -1,0 +1,4 @@
+$ redis-cli ping
+$ python manage.py migrate --noinput
+$ python manage.py check
+$ celery -A vitafit inspect ping
