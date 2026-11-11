@@ -12,6 +12,16 @@ from .tasks import update_food_rating, update_exercise_rating
 logger = logging.getLogger(__name__)
 
 
+def _dispatch_rating_update(task, item_id):
+    """Kirim agregasi rating ke Celery. Jika broker/worker tidak dapat dihubungi, rating yang sudah tersimpan
+    tetap dihitung langsung (sinkron) agar pengguna tidak mendapat error 500."""
+    try:
+        task.delay(item_id)
+    except Exception:  # noqa: BLE001 - kegagalan broker apa pun
+        logger.exception("Gagal mengirim task %s ke broker, dihitung langsung", task.name)
+        task(item_id)
+
+
 def index(request):
     top_food_categories = FoodCategory.objects.all()[:6]
     top_exercise_categories = ExerciseCategory.objects.all()[:6]
@@ -229,7 +239,7 @@ def rate_food(request, slug):
             food=food,
             defaults={"rating": rating_val, "review": review_text},
         )
-        update_food_rating.delay(food.id)
+        _dispatch_rating_update(update_food_rating, food.id)
         messages.success(request, "Your rating has been saved!")
     return redirect("food_detail", slug=slug)
 
@@ -249,7 +259,7 @@ def rate_exercise(request, slug):
             exercise=exercise,
             defaults={"rating": rating_val, "review": review_text},
         )
-        update_exercise_rating.delay(exercise.id)
+        _dispatch_rating_update(update_exercise_rating, exercise.id)
         messages.success(request, "Your rating has been saved!")
     return redirect("exercise_detail", slug=slug)
 

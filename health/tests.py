@@ -71,6 +71,17 @@ class HealthFeatureTest(TestCase):
         self.assertEqual(FoodRating.objects.filter(user=self.user).count(), 1)  # update_or_create
         self.assertEqual(Food.objects.get(slug="avocado-toast").total_rating, 5.0)
 
+    def test_rating_tetap_tersimpan_saat_broker_mati(self):
+        from unittest import mock
+        self.client.force_login(self.user)
+        with mock.patch("health.tasks.update_food_rating.delay", side_effect=ModuleNotFoundError("packaging")):
+            resp = self.client.post(reverse("rate_food", args=["avocado-toast"]), {"rating": 3})
+        self.assertEqual(resp.status_code, 302)                       # bukan 500
+        self.assertEqual(Food.objects.get(slug="avocado-toast").total_rating, 3.0)
+
+    def test_dependensi_transport_redis_terpasang(self):
+        import kombu.transport.redis  # noqa: F401  (gagal jika paket 'packaging' tidak ada)
+
     def test_rating_di_luar_rentang_diabaikan(self):
         self.client.force_login(self.user)
         self.client.post(reverse("rate_food", args=["avocado-toast"]), {"rating": 9})

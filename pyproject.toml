@@ -23,6 +23,7 @@ dependencies = [
     "scikit-learn>=1.6.1,<1.10",
     "Pillow>=11.0.0",
     "requests>=2.32.0",
+    "packaging>=24.0",  # dibutuhkan kombu (transport Redis) saat Celery terhubung ke broker
 ]
 
 [tool.uv]

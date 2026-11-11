@@ -64,3 +64,7 @@ lalu jalankan `python manage.py check --deploy`.
 22. **Tampilan** – nomor daftar pada breadcrumb disembunyikan.
 
 Bukti uji ada di folder `bukti_uji/` (lihat `bukti_uji/README.txt`).
+23. **Uji Docker Compose (11-11-2026)** menemukan bahwa paket `packaging` tidak ikut terpasang di image, padahal
+    dibutuhkan kombu untuk transport Redis. Akibatnya Celery worker gagal start dan POST rating menghasilkan 500.
+    Paket ditambahkan ke dependensi; pengiriman task kini punya cadangan (agregasi dihitung langsung jika broker
+    gagal) sehingga rating tetap tersimpan tanpa error 500. Ditambah 2 test (total 80).
