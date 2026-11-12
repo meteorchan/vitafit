@@ -68,3 +68,18 @@ Bukti uji ada di folder `bukti_uji/` (lihat `bukti_uji/README.txt`).
     dibutuhkan kombu untuk transport Redis. Akibatnya Celery worker gagal start dan POST rating menghasilkan 500.
     Paket ditambahkan ke dependensi; pengiriman task kini punya cadangan (agregasi dihitung langsung jika broker
     gagal) sehingga rating tetap tersimpan tanpa error 500. Ditambah 2 test (total 80).
+
+## Katalog dari dataset nyata (12 November 2026)
+
+24. **Katalog makanan** diganti 314 resep masakan Indonesia hasil pembersihan dari dataset Purwanto, Wibawa & Devi
+    (2026), *Nutritional Analysis and Macro-Micro Nutrient Profiling of Indonesian Culinary Recipes* (Mendeley Data,
+    CC BY 4.0, gizi dari TKPI). Command `import_foods` (pembersihan: duplikat, bahan utama tidak ada di TKPI, energi
+    tidak wajar; atribut turunan: kategori, diet_tags, goal_tags). Data asli di `data/resep-indonesia/`.
+25. **Katalog olahraga** diganti 876 latihan free-exercise-db (Unlicense). Command `import_exercises` (level expert ->
+    advanced, goal_tags dari kategori, kalori = MET 2024 Compendium x 70 kg x durasi). Data di `data/free-exercise-db/`.
+26. Serat makanan kini boleh kosong (migrasi `0002_fiber_opsional`, tampil "n/a"); filter waktu makan disembunyikan bila
+    katalog tidak memilikinya; atribusi sumber data di footer.
+27. Stop word bahasa Indonesia untuk TF-IDF (`recommender/stopwords_id.py`).
+28. `seed_demo` memakai item dataset; `evaluate_seeds --ks` (default 3,5,10); dashboard menampilkan K = 3, 5, 10.
+29. Skenario black box yang bergantung pada katalog dijalankan ulang dengan `scripts/bb_dataset.py`.
+30. 5 test baru untuk impor dataset (total 85 test, coverage 93%). `seed_data` tetap dipakai sebagai fixture test.

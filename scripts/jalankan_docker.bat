@@ -37,7 +37,8 @@ type %B%\status_container.txt
 
 echo [5/8] Migrasi, data katalog, model, dan akun demo ...
 (echo $ manage.py check & docker compose exec -T vitafit python manage.py check & echo. & echo $ manage.py showmigrations & docker compose exec -T vitafit python manage.py showmigrations) > %B%\migrasi.txt 2>&1
-docker compose exec -T vitafit python manage.py seed_data >> %B%\migrasi.txt 2>&1
+docker compose exec -T vitafit python manage.py import_foods --replace >> %B%\migrasi.txt 2>&1
+docker compose exec -T vitafit python manage.py import_exercises --replace >> %B%\migrasi.txt 2>&1
 docker compose exec -T vitafit python manage.py train_recommender >> %B%\migrasi.txt 2>&1
 docker compose exec -T vitafit python manage.py seed_demo --password "PasswordDemo#1" --admin-password "PasswordAdmin#1" >> %B%\migrasi.txt 2>&1
 
@@ -48,7 +49,7 @@ docker compose exec -T celery celery -A vitafit inspect ping > %B%\celery_ping.t
 type %B%\celery_ping.txt
 
 echo [7/8] Uji end-to-end: login, kirim rating, worker Celery memperbarui PostgreSQL ...
-docker compose exec -T -e E2E_EMAIL=rina@vitafit.id -e "E2E_PASSWORD=PasswordDemo#1" -e E2E_FOOD=lentil-soup -e E2E_RATING=5 -e BASE_URL=http://127.0.0.1:8000 vitafit python scripts/e2e_check.py > %B%\e2e.txt 2>&1
+docker compose exec -T -e E2E_EMAIL=rina@vitafit.id -e "E2E_PASSWORD=PasswordDemo#1" -e E2E_FOOD=resep-1345-sayur-asem -e E2E_RATING=5 -e BASE_URL=http://127.0.0.1:8000 vitafit python scripts/e2e_check.py > %B%\e2e.txt 2>&1
 type %B%\e2e.txt
 timeout /t 3 /nobreak >nul
 

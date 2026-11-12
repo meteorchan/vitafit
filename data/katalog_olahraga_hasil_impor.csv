@@ -1,0 +1,877 @@
+nama,kategori,level,durasi_menit,kalori_kkal,alat,otot,goal_tags
+3/4 Sit-Up,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+90/90 Hamstring,Stretching,beginner,10,27,body only,"hamstrings,calves","flexibility,stress_relief"
+Ab Crunch Machine,Strength,intermediate,20,82,machine,abdominals,muscle_gain
+Ab Roller,Strength,intermediate,20,82,other,"abdominals,shoulders",muscle_gain
+Adductor,Stretching,intermediate,10,27,foam roll,adductors,"flexibility,stress_relief"
+Adductor/Groin,Stretching,intermediate,10,27,None,adductors,"flexibility,stress_relief"
+Advanced Kettlebell Windmill,Strength,intermediate,20,82,kettlebells,"abdominals,glutes,hamstrings,shoulders",muscle_gain
+Air Bike,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+All Fours Quad Stretch,Stretching,intermediate,10,27,body only,quadriceps,"flexibility,stress_relief"
+Alternate Hammer Curl,Strength,beginner,20,82,dumbbell,"biceps,forearms",muscle_gain
+Alternate Heel Touchers,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Alternate Incline Dumbbell Curl,Strength,beginner,20,82,dumbbell,"biceps,forearms",muscle_gain
+Alternate Leg Diagonal Bound,Plyometrics,beginner,15,131,None,"quadriceps,abductors,adductors,calves,glutes,hamstrings","weight_loss,energy,endurance"
+Alternating Cable Shoulder Press,Strength,beginner,20,82,cable,"shoulders,triceps",muscle_gain
+Alternating Deltoid Raise,Strength,beginner,20,82,dumbbell,shoulders,muscle_gain
+Alternating Floor Press,Strength,beginner,20,82,kettlebells,"chest,abdominals,shoulders,triceps",muscle_gain
+Alternating Hang Clean,Strength,intermediate,20,82,kettlebells,"hamstrings,biceps,calves,forearms,glutes,lower back,traps",muscle_gain
+Alternating Kettlebell Press,Strength,intermediate,20,82,kettlebells,"shoulders,triceps",muscle_gain
+Alternating Kettlebell Row,Strength,intermediate,20,82,kettlebells,"middle back,biceps,lats",muscle_gain
+Alternating Renegade Row,Strength,advanced,20,82,kettlebells,"middle back,abdominals,biceps,chest,lats,triceps",muscle_gain
+Ankle Circles,Stretching,beginner,10,27,None,calves,"flexibility,stress_relief"
+Ankle On The Knee,Stretching,beginner,10,27,None,glutes,"flexibility,stress_relief"
+Anterior Tibialis-SMR,Stretching,intermediate,10,27,other,calves,"flexibility,stress_relief"
+Anti-Gravity Press,Strength,beginner,20,82,barbell,"shoulders,middle back,traps,triceps",muscle_gain
+Arm Circles,Stretching,beginner,10,27,None,"shoulders,traps","flexibility,stress_relief"
+Arnold Dumbbell Press,Strength,intermediate,20,82,dumbbell,"shoulders,triceps",muscle_gain
+Around The Worlds,Strength,intermediate,20,82,dumbbell,"chest,shoulders",muscle_gain
+Atlas Stone Trainer,Strongman,intermediate,20,140,other,"lower back,biceps,forearms,glutes,hamstrings,quadriceps","muscle_gain,energy"
+Atlas Stones,Strongman,advanced,20,140,other,"lower back,abdominals,adductors,biceps,calves,forearms,glutes,hamstrings,middle back,quadriceps,traps","muscle_gain,energy"
+Axle Deadlift,Strongman,intermediate,20,140,other,"lower back,forearms,glutes,hamstrings,middle back,quadriceps,traps","muscle_gain,energy"
+Back Flyes - With Bands,Strength,beginner,20,82,bands,"shoulders,middle back,triceps",muscle_gain
+Backward Drag,Strongman,beginner,20,140,other,"quadriceps,calves,forearms,glutes,hamstrings,lower back","muscle_gain,energy"
+Backward Medicine Ball Throw,Plyometrics,beginner,15,131,medicine ball,shoulders,"weight_loss,energy,endurance"
+Balance Board,Strength,beginner,20,82,other,"calves,hamstrings,quadriceps",muscle_gain
+Ball Leg Curl,Strength,beginner,20,82,exercise ball,"hamstrings,calves,glutes",muscle_gain
+Band Assisted Pull-Up,Strength,beginner,20,82,other,"lats,abdominals,forearms,middle back",muscle_gain
+Band Good Morning,Powerlifting,beginner,20,140,bands,"hamstrings,glutes,lower back",muscle_gain
+Band Good Morning (Pull Through),Powerlifting,beginner,20,140,bands,"hamstrings,glutes,lower back",muscle_gain
+Band Hip Adductions,Strength,beginner,20,82,bands,adductors,muscle_gain
+Band Pull Apart,Strength,beginner,20,82,bands,"shoulders,middle back,traps",muscle_gain
+Band Skull Crusher,Strength,beginner,20,82,bands,triceps,muscle_gain
+Barbell Ab Rollout,Strength,intermediate,20,82,barbell,"abdominals,lower back,shoulders",muscle_gain
+Barbell Ab Rollout - On Knees,Strength,advanced,20,82,barbell,"abdominals,lower back,shoulders",muscle_gain
+Barbell Bench Press - Medium Grip,Strength,beginner,20,82,barbell,"chest,shoulders,triceps",muscle_gain
+Barbell Curl,Strength,beginner,20,82,barbell,"biceps,forearms",muscle_gain
+Barbell Curls Lying Against An Incline,Strength,beginner,20,82,barbell,biceps,muscle_gain
+Barbell Deadlift,Strength,intermediate,20,82,barbell,"lower back,calves,forearms,glutes,hamstrings,lats,middle back,quadriceps,traps",muscle_gain
+Barbell Full Squat,Strength,intermediate,20,82,barbell,"quadriceps,calves,glutes,hamstrings,lower back",muscle_gain
+Barbell Glute Bridge,Powerlifting,intermediate,20,140,barbell,"glutes,calves,hamstrings",muscle_gain
+Barbell Guillotine Bench Press,Strength,intermediate,20,82,barbell,"chest,shoulders,triceps",muscle_gain
+Barbell Hack Squat,Strength,intermediate,20,82,barbell,"quadriceps,calves,forearms,hamstrings",muscle_gain
+Barbell Hip Thrust,Powerlifting,intermediate,20,140,barbell,"glutes,calves,hamstrings",muscle_gain
+Barbell Incline Bench Press - Medium Grip,Strength,beginner,20,82,barbell,"chest,shoulders,triceps",muscle_gain
+Barbell Incline Shoulder Raise,Strength,beginner,20,82,barbell,"shoulders,chest",muscle_gain
+Barbell Lunge,Strength,intermediate,20,82,barbell,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Barbell Rear Delt Row,Strength,beginner,20,82,barbell,"shoulders,biceps,lats,middle back",muscle_gain
+Barbell Rollout from Bench,Strength,intermediate,20,82,barbell,"abdominals,glutes,hamstrings,lats,shoulders",muscle_gain
+Barbell Seated Calf Raise,Strength,beginner,20,82,barbell,calves,muscle_gain
+Barbell Shoulder Press,Strength,intermediate,20,82,barbell,"shoulders,chest,triceps",muscle_gain
+Barbell Shrug,Strength,beginner,20,82,barbell,traps,muscle_gain
+Barbell Shrug Behind The Back,Strength,beginner,20,82,barbell,"traps,forearms,middle back",muscle_gain
+Barbell Side Bend,Strength,beginner,20,82,barbell,"abdominals,lower back",muscle_gain
+Barbell Side Split Squat,Strength,beginner,20,82,barbell,"quadriceps,calves,hamstrings,lower back",muscle_gain
+Barbell Squat,Strength,beginner,20,82,barbell,"quadriceps,calves,glutes,hamstrings,lower back",muscle_gain
+Barbell Squat To A Bench,Strength,advanced,20,82,barbell,"quadriceps,calves,glutes,hamstrings,lower back",muscle_gain
+Barbell Step Ups,Strength,intermediate,20,82,barbell,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Barbell Walking Lunge,Strength,beginner,20,82,barbell,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Battling Ropes,Strength,beginner,20,82,other,"shoulders,chest,forearms",muscle_gain
+Bear Crawl Sled Drags,Strongman,beginner,20,140,other,"quadriceps,calves,glutes,hamstrings","muscle_gain,energy"
+Behind Head Chest Stretch,Stretching,advanced,10,27,other,"chest,shoulders","flexibility,stress_relief"
+Bench Dips,Strength,beginner,20,82,body only,"triceps,chest,shoulders","muscle_gain,endurance"
+Bench Jump,Plyometrics,intermediate,15,131,body only,"quadriceps,calves,glutes,hamstrings","weight_loss,energy,endurance"
+Bench Press - Powerlifting,Powerlifting,intermediate,20,140,barbell,"triceps,chest,forearms,lats,shoulders",muscle_gain
+Bench Press - With Bands,Strength,beginner,20,82,bands,"chest,shoulders,triceps",muscle_gain
+Bench Press with Chains,Powerlifting,advanced,20,140,barbell,"triceps,chest,lats,shoulders",muscle_gain
+Bench Sprint,Plyometrics,beginner,15,131,other,"quadriceps,calves,glutes,hamstrings","weight_loss,energy,endurance"
+Bent-Arm Barbell Pullover,Strength,intermediate,20,82,barbell,"lats,chest,shoulders,triceps",muscle_gain
+Bent-Arm Dumbbell Pullover,Strength,intermediate,20,82,dumbbell,"chest,lats,shoulders,triceps",muscle_gain
+Bent-Knee Hip Raise,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Bent Over Barbell Row,Strength,beginner,20,82,barbell,"middle back,biceps,lats,shoulders",muscle_gain
+Bent Over Dumbbell Rear Delt Raise With Head On Bench,Strength,beginner,20,82,dumbbell,shoulders,muscle_gain
+Bent Over Low-Pulley Side Lateral,Strength,beginner,20,82,cable,"shoulders,lower back,middle back,traps",muscle_gain
+Bent Over One-Arm Long Bar Row,Strength,beginner,20,82,barbell,"middle back,biceps,lats,lower back,traps",muscle_gain
+Bent Over Two-Arm Long Bar Row,Strength,intermediate,20,82,barbell,"middle back,biceps,lats",muscle_gain
+Bent Over Two-Dumbbell Row,Strength,beginner,20,82,dumbbell,"middle back,biceps,lats,shoulders",muscle_gain
+Bent Over Two-Dumbbell Row With Palms In,Strength,beginner,20,82,dumbbell,"middle back,biceps,lats",muscle_gain
+Bent Press,Strength,advanced,20,82,kettlebells,"abdominals,glutes,hamstrings,lower back,quadriceps,shoulders,triceps",muscle_gain
+Bicycling,Cardio,beginner,30,262,other,"quadriceps,calves,glutes,hamstrings","weight_loss,endurance"
+"Bicycling, Stationary",Cardio,beginner,30,262,machine,"quadriceps,calves,glutes,hamstrings","weight_loss,endurance"
+Board Press,Powerlifting,intermediate,20,140,barbell,"triceps,chest,forearms,lats,shoulders",muscle_gain
+Body-Up,Strength,intermediate,20,82,body only,"triceps,abdominals,forearms","muscle_gain,endurance"
+Body Tricep Press,Strength,beginner,20,82,body only,triceps,"muscle_gain,endurance"
+Bodyweight Flyes,Strength,intermediate,20,82,e-z curl bar,"chest,abdominals,shoulders,triceps",muscle_gain
+Bodyweight Mid Row,Strength,intermediate,20,82,other,"middle back,biceps,lats",muscle_gain
+Bodyweight Squat,Strength,beginner,20,82,body only,"quadriceps,glutes,hamstrings","muscle_gain,endurance"
+Bodyweight Walking Lunge,Strength,beginner,20,82,None,"quadriceps,calves,glutes,hamstrings","muscle_gain,endurance"
+Bosu Ball Cable Crunch With Side Bends,Strength,beginner,20,82,cable,abdominals,muscle_gain
+Bottoms-Up Clean From The Hang Position,Strength,intermediate,20,82,kettlebells,"forearms,biceps,shoulders",muscle_gain
+Bottoms Up,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Box Jump (Multiple Response),Plyometrics,beginner,15,131,other,"hamstrings,abductors,adductors,calves,glutes,quadriceps","weight_loss,energy,endurance"
+Box Skip,Plyometrics,beginner,15,131,other,"hamstrings,abductors,adductors,calves,glutes,quadriceps","weight_loss,energy,endurance"
+Box Squat,Powerlifting,intermediate,20,140,barbell,"quadriceps,adductors,calves,glutes,hamstrings,lower back",muscle_gain
+Box Squat with Bands,Powerlifting,advanced,20,140,barbell,"quadriceps,abductors,adductors,calves,glutes,hamstrings,lower back",muscle_gain
+Box Squat with Chains,Strength,advanced,20,82,barbell,"quadriceps,abductors,adductors,calves,glutes,hamstrings,lower back",muscle_gain
+Brachialis-SMR,Stretching,intermediate,10,27,foam roll,biceps,"flexibility,stress_relief"
+Bradford/Rocky Presses,Strength,beginner,20,82,barbell,"shoulders,triceps",muscle_gain
+Butt-Ups,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Butt Lift (Bridge),Strength,beginner,20,82,body only,"glutes,hamstrings","muscle_gain,endurance"
+Butterfly,Strength,beginner,20,82,machine,chest,muscle_gain
+Cable Chest Press,Strength,beginner,20,82,cable,"chest,shoulders,triceps",muscle_gain
+Cable Crossover,Strength,beginner,20,82,cable,"chest,shoulders",muscle_gain
+Cable Crunch,Strength,beginner,20,82,cable,abdominals,muscle_gain
+Cable Deadlifts,Strength,beginner,20,82,cable,"quadriceps,forearms,glutes,hamstrings,lower back",muscle_gain
+Cable Hammer Curls - Rope Attachment,Strength,beginner,20,82,cable,biceps,muscle_gain
+Cable Hip Adduction,Strength,beginner,20,82,cable,quadriceps,muscle_gain
+Cable Incline Pushdown,Strength,beginner,20,82,cable,lats,muscle_gain
+Cable Incline Triceps Extension,Strength,beginner,20,82,cable,triceps,muscle_gain
+Cable Internal Rotation,Strength,beginner,20,82,cable,shoulders,muscle_gain
+Cable Iron Cross,Strength,beginner,20,82,cable,chest,muscle_gain
+Cable Judo Flip,Strength,beginner,20,82,cable,abdominals,muscle_gain
+Cable Lying Triceps Extension,Strength,beginner,20,82,cable,triceps,muscle_gain
+Cable One Arm Tricep Extension,Strength,beginner,20,82,cable,triceps,muscle_gain
+Cable Preacher Curl,Strength,beginner,20,82,cable,"biceps,forearms",muscle_gain
+Cable Rear Delt Fly,Strength,beginner,20,82,cable,shoulders,muscle_gain
+Cable Reverse Crunch,Strength,beginner,20,82,cable,abdominals,muscle_gain
+Cable Rope Overhead Triceps Extension,Strength,beginner,20,82,cable,triceps,muscle_gain
+Cable Rope Rear-Delt Rows,Strength,beginner,20,82,cable,"shoulders,biceps,middle back",muscle_gain
+Cable Russian Twists,Strength,beginner,20,82,cable,abdominals,muscle_gain
+Cable Seated Crunch,Strength,beginner,20,82,cable,abdominals,muscle_gain
+Cable Seated Lateral Raise,Strength,beginner,20,82,cable,"shoulders,middle back,traps",muscle_gain
+Cable Shoulder Press,Strength,beginner,20,82,cable,"shoulders,triceps",muscle_gain
+Cable Shrugs,Strength,beginner,20,82,cable,traps,muscle_gain
+Cable Wrist Curl,Strength,beginner,20,82,cable,forearms,muscle_gain
+Calf-Machine Shoulder Shrug,Strength,beginner,20,82,machine,traps,muscle_gain
+Calf Press,Strength,beginner,20,82,machine,calves,muscle_gain
+Calf Press On The Leg Press Machine,Strength,beginner,20,82,machine,calves,muscle_gain
+Calf Raise On A Dumbbell,Strength,intermediate,20,82,dumbbell,calves,muscle_gain
+Calf Raises - With Bands,Strength,beginner,20,82,bands,calves,muscle_gain
+Calf Stretch Elbows Against Wall,Stretching,beginner,10,27,None,calves,"flexibility,stress_relief"
+Calf Stretch Hands Against Wall,Stretching,beginner,10,27,None,calves,"flexibility,stress_relief"
+Calves-SMR,Stretching,intermediate,10,27,foam roll,calves,"flexibility,stress_relief"
+Car Deadlift,Strongman,intermediate,20,140,other,"quadriceps,forearms,glutes,hamstrings,lower back,traps","muscle_gain,energy"
+Car Drivers,Strength,beginner,20,82,barbell,"shoulders,forearms",muscle_gain
+Carioca Quick Step,Plyometrics,beginner,15,131,None,"adductors,abdominals,abductors,calves,glutes,hamstrings,quadriceps","weight_loss,energy,endurance"
+Cat Stretch,Stretching,beginner,10,27,None,"lower back,middle back,traps","flexibility,stress_relief"
+Catch and Overhead Throw,Plyometrics,beginner,15,131,medicine ball,"lats,abdominals,chest,shoulders","weight_loss,energy,endurance"
+Chain Handle Extension,Powerlifting,intermediate,20,140,other,triceps,muscle_gain
+Chain Press,Powerlifting,intermediate,20,140,other,"chest,shoulders,triceps",muscle_gain
+Chair Leg Extended Stretch,Stretching,beginner,10,27,other,"hamstrings,adductors","flexibility,stress_relief"
+Chair Lower Back Stretch,Stretching,beginner,10,27,None,"lats,lower back","flexibility,stress_relief"
+Chair Squat,Strength,beginner,20,82,machine,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Chair Upper Body Stretch,Stretching,beginner,10,27,other,"shoulders,biceps,chest","flexibility,stress_relief"
+Chest And Front Of Shoulder Stretch,Stretching,beginner,10,27,other,"chest,shoulders","flexibility,stress_relief"
+Chest Push from 3 point stance,Plyometrics,beginner,15,131,medicine ball,"chest,abdominals,shoulders,triceps","weight_loss,energy,endurance"
+Chest Push (multiple response),Plyometrics,beginner,15,131,medicine ball,"chest,abdominals,shoulders,triceps","weight_loss,energy,endurance"
+Chest Push (single response),Plyometrics,beginner,15,131,medicine ball,"chest,abdominals,shoulders,triceps","weight_loss,energy,endurance"
+Chest Push with Run Release,Plyometrics,beginner,15,131,medicine ball,"chest,abdominals,shoulders,triceps","weight_loss,energy,endurance"
+Chest Stretch on Stability Ball,Stretching,beginner,10,27,exercise ball,chest,"flexibility,stress_relief"
+Child's Pose,Stretching,beginner,10,27,None,"lower back,glutes,middle back","flexibility,stress_relief"
+Chin-Up,Strength,beginner,20,82,body only,"lats,biceps,forearms,middle back","muscle_gain,endurance"
+Chin To Chest Stretch,Stretching,beginner,10,27,None,"neck,traps","flexibility,stress_relief"
+Circus Bell,Strongman,advanced,20,140,other,"shoulders,forearms,glutes,hamstrings,lower back,traps,triceps","muscle_gain,energy"
+Clean,Olympic Weightlifting,intermediate,20,140,barbell,"hamstrings,calves,forearms,glutes,lower back,quadriceps,shoulders,traps","muscle_gain,energy"
+Clean Deadlift,Olympic Weightlifting,beginner,20,140,barbell,"hamstrings,forearms,glutes,lower back,middle back,quadriceps,traps","muscle_gain,energy"
+Clean Pull,Olympic Weightlifting,intermediate,20,140,barbell,"quadriceps,forearms,glutes,hamstrings,lower back,traps","muscle_gain,energy"
+Clean Shrug,Olympic Weightlifting,beginner,20,140,barbell,"traps,forearms,shoulders","muscle_gain,energy"
+Clean and Jerk,Olympic Weightlifting,advanced,20,140,barbell,"shoulders,abdominals,glutes,hamstrings,lower back,quadriceps,traps,triceps","muscle_gain,energy"
+Clean and Press,Strength,intermediate,20,82,barbell,"shoulders,abdominals,calves,glutes,hamstrings,lower back,middle back,quadriceps,traps,triceps",muscle_gain
+Clean from Blocks,Olympic Weightlifting,intermediate,20,140,barbell,"quadriceps,calves,glutes,hamstrings,shoulders,traps","muscle_gain,energy"
+Clock Push-Up,Strength,intermediate,20,82,body only,"chest,shoulders,triceps","muscle_gain,endurance"
+Close-Grip Barbell Bench Press,Strength,beginner,20,82,barbell,"triceps,chest,shoulders",muscle_gain
+Close-Grip Dumbbell Press,Strength,beginner,20,82,dumbbell,"triceps,chest,shoulders",muscle_gain
+Close-Grip EZ-Bar Curl with Band,Strength,beginner,20,82,e-z curl bar,"biceps,forearms",muscle_gain
+Close-Grip EZ-Bar Press,Strength,beginner,20,82,e-z curl bar,"triceps,chest,shoulders",muscle_gain
+Close-Grip EZ Bar Curl,Strength,beginner,20,82,barbell,"biceps,forearms",muscle_gain
+Close-Grip Front Lat Pulldown,Strength,beginner,20,82,cable,"lats,biceps,middle back,shoulders",muscle_gain
+Close-Grip Push-Up off of a Dumbbell,Strength,intermediate,20,82,body only,"triceps,abdominals,chest,shoulders","muscle_gain,endurance"
+Close-Grip Standing Barbell Curl,Strength,beginner,20,82,barbell,"biceps,forearms",muscle_gain
+Cocoons,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Conan's Wheel,Strongman,intermediate,20,140,other,"quadriceps,abdominals,biceps,calves,forearms,lower back,shoulders,traps","muscle_gain,energy"
+Concentration Curls,Strength,beginner,20,82,dumbbell,"biceps,forearms",muscle_gain
+Cross-Body Crunch,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Cross Body Hammer Curl,Strength,beginner,20,82,dumbbell,"biceps,forearms",muscle_gain
+Cross Over - With Bands,Strength,beginner,20,82,bands,"chest,biceps,shoulders",muscle_gain
+Crossover Reverse Lunge,Stretching,intermediate,10,27,None,"lower back,abdominals,abductors,glutes,hamstrings,quadriceps","flexibility,stress_relief"
+Crucifix,Strongman,beginner,20,140,other,"shoulders,forearms","muscle_gain,energy"
+Crunch - Hands Overhead,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Crunch - Legs On Exercise Ball,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Crunches,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Cuban Press,Strength,intermediate,20,82,dumbbell,"shoulders,traps",muscle_gain
+Dancer's Stretch,Stretching,beginner,10,27,None,"lower back,abductors,glutes","flexibility,stress_relief"
+Dead Bug,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Deadlift with Bands,Powerlifting,advanced,20,140,barbell,"lower back,forearms,glutes,hamstrings,middle back,quadriceps,traps",muscle_gain
+Deadlift with Chains,Powerlifting,advanced,20,140,barbell,"lower back,forearms,glutes,hamstrings,middle back,quadriceps,traps",muscle_gain
+Decline Barbell Bench Press,Strength,beginner,20,82,barbell,"chest,shoulders,triceps",muscle_gain
+Decline Close-Grip Bench To Skull Crusher,Strength,intermediate,20,82,barbell,"triceps,chest,shoulders",muscle_gain
+Decline Crunch,Strength,intermediate,20,82,body only,abdominals,"muscle_gain,endurance"
+Decline Dumbbell Bench Press,Strength,beginner,20,82,dumbbell,"chest,shoulders,triceps",muscle_gain
+Decline Dumbbell Flyes,Strength,beginner,20,82,dumbbell,chest,muscle_gain
+Decline Dumbbell Triceps Extension,Strength,beginner,20,82,dumbbell,triceps,muscle_gain
+Decline EZ Bar Triceps Extension,Strength,beginner,20,82,barbell,triceps,muscle_gain
+Decline Oblique Crunch,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Decline Push-Up,Strength,beginner,20,82,None,"chest,shoulders,triceps","muscle_gain,endurance"
+Decline Reverse Crunch,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Decline Smith Press,Strength,beginner,20,82,machine,"chest,shoulders,triceps",muscle_gain
+Deficit Deadlift,Powerlifting,intermediate,20,140,barbell,"lower back,forearms,glutes,hamstrings,middle back,quadriceps,traps",muscle_gain
+Depth Jump Leap,Plyometrics,beginner,15,131,other,"quadriceps,abductors,adductors,calves,glutes,hamstrings","weight_loss,energy,endurance"
+Dip Machine,Strength,beginner,20,82,machine,"triceps,chest,shoulders",muscle_gain
+Dips - Chest Version,Strength,intermediate,20,82,other,"chest,shoulders,triceps",muscle_gain
+Dips - Triceps Version,Strength,beginner,20,82,body only,"triceps,chest,shoulders","muscle_gain,endurance"
+Donkey Calf Raises,Strength,intermediate,20,82,other,calves,muscle_gain
+Double Kettlebell Alternating Hang Clean,Strength,intermediate,20,82,kettlebells,"hamstrings,biceps,calves,forearms,glutes,lower back,quadriceps,traps",muscle_gain
+Double Kettlebell Jerk,Strength,intermediate,20,82,kettlebells,"shoulders,calves,quadriceps,triceps",muscle_gain
+Double Kettlebell Push Press,Strength,intermediate,20,82,kettlebells,"shoulders,calves,quadriceps,triceps",muscle_gain
+Double Kettlebell Snatch,Strength,advanced,20,82,kettlebells,"shoulders,glutes,hamstrings,quadriceps",muscle_gain
+Double Kettlebell Windmill,Strength,intermediate,20,82,kettlebells,"abdominals,glutes,hamstrings,shoulders,triceps",muscle_gain
+Double Leg Butt Kick,Plyometrics,beginner,15,131,body only,"quadriceps,abductors,adductors,calves,glutes,hamstrings","weight_loss,energy,endurance"
+Downward Facing Balance,Strength,intermediate,20,82,exercise ball,"glutes,abdominals,hamstrings",muscle_gain
+Drag Curl,Strength,intermediate,20,82,barbell,"biceps,forearms",muscle_gain
+Drop Push,Plyometrics,intermediate,15,131,other,"chest,shoulders,triceps","weight_loss,energy,endurance"
+Dumbbell Alternate Bicep Curl,Strength,beginner,20,82,dumbbell,"biceps,forearms",muscle_gain
+Dumbbell Bench Press,Strength,beginner,20,82,dumbbell,"chest,shoulders,triceps",muscle_gain
+Dumbbell Bench Press with Neutral Grip,Strength,beginner,20,82,dumbbell,"chest,shoulders,triceps",muscle_gain
+Dumbbell Bicep Curl,Strength,beginner,20,82,dumbbell,"biceps,forearms",muscle_gain
+Dumbbell Clean,Strength,intermediate,20,82,dumbbell,"hamstrings,calves,forearms,glutes,lower back,quadriceps,shoulders,traps",muscle_gain
+Dumbbell Floor Press,Powerlifting,intermediate,20,140,dumbbell,"triceps,chest,shoulders",muscle_gain
+Dumbbell Flyes,Strength,beginner,20,82,dumbbell,chest,muscle_gain
+Dumbbell Incline Row,Strength,beginner,20,82,dumbbell,"middle back,biceps,forearms,lats,shoulders",muscle_gain
+Dumbbell Incline Shoulder Raise,Strength,beginner,20,82,dumbbell,"shoulders,triceps",muscle_gain
+Dumbbell Lunges,Strength,beginner,20,82,dumbbell,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Dumbbell Lying One-Arm Rear Lateral Raise,Strength,intermediate,20,82,dumbbell,"shoulders,middle back",muscle_gain
+Dumbbell Lying Pronation,Strength,intermediate,20,82,dumbbell,forearms,muscle_gain
+Dumbbell Lying Rear Lateral Raise,Strength,intermediate,20,82,dumbbell,shoulders,muscle_gain
+Dumbbell Lying Supination,Strength,intermediate,20,82,dumbbell,forearms,muscle_gain
+Dumbbell One-Arm Shoulder Press,Strength,intermediate,20,82,dumbbell,"shoulders,triceps",muscle_gain
+Dumbbell One-Arm Triceps Extension,Strength,intermediate,20,82,dumbbell,triceps,muscle_gain
+Dumbbell One-Arm Upright Row,Strength,intermediate,20,82,dumbbell,"shoulders,biceps,traps",muscle_gain
+Dumbbell Prone Incline Curl,Strength,intermediate,20,82,dumbbell,biceps,muscle_gain
+Dumbbell Raise,Strength,beginner,20,82,dumbbell,"shoulders,biceps",muscle_gain
+Dumbbell Rear Lunge,Strength,intermediate,20,82,dumbbell,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Dumbbell Scaption,Strength,beginner,20,82,dumbbell,"shoulders,traps",muscle_gain
+Dumbbell Seated Box Jump,Plyometrics,intermediate,15,131,dumbbell,"quadriceps,calves,glutes,hamstrings","weight_loss,energy,endurance"
+Dumbbell Seated One-Leg Calf Raise,Strength,beginner,20,82,dumbbell,calves,muscle_gain
+Dumbbell Shoulder Press,Strength,intermediate,20,82,dumbbell,"shoulders,triceps",muscle_gain
+Dumbbell Shrug,Strength,beginner,20,82,dumbbell,traps,muscle_gain
+Dumbbell Side Bend,Strength,beginner,20,82,dumbbell,abdominals,muscle_gain
+Dumbbell Squat,Strength,beginner,20,82,dumbbell,"quadriceps,calves,glutes,hamstrings,lower back",muscle_gain
+Dumbbell Squat To A Bench,Strength,intermediate,20,82,dumbbell,"quadriceps,calves,glutes,hamstrings,lower back",muscle_gain
+Dumbbell Step Ups,Strength,intermediate,20,82,dumbbell,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Dumbbell Tricep Extension -Pronated Grip,Strength,beginner,20,82,dumbbell,triceps,muscle_gain
+Dynamic Back Stretch,Stretching,beginner,10,27,None,lats,"flexibility,stress_relief"
+Dynamic Chest Stretch,Stretching,beginner,10,27,None,"chest,middle back","flexibility,stress_relief"
+EZ-Bar Curl,Strength,beginner,20,82,e-z curl bar,biceps,muscle_gain
+EZ-Bar Skullcrusher,Strength,beginner,20,82,e-z curl bar,"triceps,forearms",muscle_gain
+Elbow Circles,Stretching,beginner,10,27,None,"shoulders,traps","flexibility,stress_relief"
+Elbow to Knee,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Elbows Back,Stretching,beginner,10,27,None,"chest,shoulders","flexibility,stress_relief"
+Elevated Back Lunge,Strength,intermediate,20,82,barbell,"quadriceps,glutes,hamstrings",muscle_gain
+Elevated Cable Rows,Strength,intermediate,20,82,cable,"lats,middle back,traps",muscle_gain
+Elliptical Trainer,Cardio,intermediate,30,262,machine,"quadriceps,calves,glutes,hamstrings","weight_loss,endurance"
+Exercise Ball Crunch,Strength,beginner,20,82,exercise ball,abdominals,muscle_gain
+Exercise Ball Pull-In,Strength,beginner,20,82,exercise ball,abdominals,muscle_gain
+Extended Range One-Arm Kettlebell Floor Press,Strength,beginner,20,82,kettlebells,"chest,shoulders,triceps",muscle_gain
+External Rotation,Strength,beginner,20,82,dumbbell,shoulders,muscle_gain
+External Rotation with Band,Strength,beginner,20,82,bands,shoulders,muscle_gain
+External Rotation with Cable,Strength,beginner,20,82,cable,shoulders,muscle_gain
+Face Pull,Strength,intermediate,20,82,cable,"shoulders,middle back",muscle_gain
+Farmer's Walk,Strongman,intermediate,20,140,other,"forearms,abdominals,glutes,hamstrings,lower back,quadriceps,traps","muscle_gain,energy"
+Fast Skipping,Plyometrics,beginner,15,131,body only,"quadriceps,abductors,adductors,calves,glutes,hamstrings","weight_loss,energy,endurance"
+Finger Curls,Strength,beginner,20,82,barbell,forearms,muscle_gain
+Flat Bench Cable Flyes,Strength,intermediate,20,82,cable,chest,muscle_gain
+Flat Bench Leg Pull-In,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Flat Bench Lying Leg Raise,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Flexor Incline Dumbbell Curls,Strength,beginner,20,82,dumbbell,biceps,muscle_gain
+Floor Glute-Ham Raise,Strength,intermediate,20,82,None,"hamstrings,calves,glutes","muscle_gain,endurance"
+Floor Press,Powerlifting,intermediate,20,140,barbell,"triceps,chest,shoulders",muscle_gain
+Floor Press with Chains,Powerlifting,intermediate,20,140,barbell,"triceps,chest,shoulders",muscle_gain
+Flutter Kicks,Strength,beginner,20,82,body only,"glutes,hamstrings","muscle_gain,endurance"
+Foot-SMR,Stretching,intermediate,10,27,other,calves,"flexibility,stress_relief"
+Forward Drag with Press,Strongman,intermediate,20,140,other,"chest,calves,glutes,hamstrings,quadriceps,shoulders,triceps","muscle_gain,energy"
+Frankenstein Squat,Olympic Weightlifting,intermediate,20,140,barbell,"quadriceps,abdominals,calves,glutes,hamstrings","muscle_gain,energy"
+Freehand Jump Squat,Strength,intermediate,20,82,body only,"quadriceps,calves,glutes,hamstrings","muscle_gain,endurance"
+Frog Hops,Stretching,intermediate,10,27,None,"quadriceps,calves,glutes,hamstrings","flexibility,stress_relief"
+Frog Sit-Ups,Strength,intermediate,20,82,body only,abdominals,"muscle_gain,endurance"
+Front Barbell Squat,Strength,advanced,20,82,barbell,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Front Barbell Squat To A Bench,Strength,advanced,20,82,barbell,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Front Box Jump,Plyometrics,beginner,15,131,other,"hamstrings,abductors,adductors,calves,glutes,quadriceps","weight_loss,energy,endurance"
+Front Cable Raise,Strength,beginner,20,82,cable,shoulders,muscle_gain
+Front Cone Hops (or hurdle hops),Plyometrics,beginner,15,131,other,"quadriceps,abductors,adductors,calves,glutes,hamstrings","weight_loss,energy,endurance"
+Front Dumbbell Raise,Strength,beginner,20,82,dumbbell,shoulders,muscle_gain
+Front Incline Dumbbell Raise,Strength,beginner,20,82,dumbbell,shoulders,muscle_gain
+Front Leg Raises,Stretching,beginner,10,27,body only,hamstrings,"flexibility,stress_relief"
+Front Plate Raise,Strength,intermediate,20,82,other,shoulders,muscle_gain
+Front Raise And Pullover,Strength,beginner,20,82,barbell,"chest,lats,shoulders,triceps",muscle_gain
+Front Squat (Clean Grip),Strength,intermediate,20,82,barbell,"quadriceps,abdominals,glutes,hamstrings",muscle_gain
+Front Squats With Two Kettlebells,Strength,intermediate,20,82,kettlebells,"quadriceps,calves,glutes",muscle_gain
+Front Two-Dumbbell Raise,Strength,beginner,20,82,dumbbell,shoulders,muscle_gain
+Full Range-Of-Motion Lat Pulldown,Strength,intermediate,20,82,cable,"lats,biceps,middle back,shoulders",muscle_gain
+Gironda Sternum Chins,Strength,intermediate,20,82,other,"lats,biceps,middle back",muscle_gain
+Glute Ham Raise,Powerlifting,intermediate,20,140,machine,"hamstrings,calves,glutes",muscle_gain
+Glute Kickback,Strength,beginner,20,82,body only,"glutes,hamstrings","muscle_gain,endurance"
+Goblet Squat,Strength,beginner,20,82,kettlebells,"quadriceps,calves,glutes,hamstrings,shoulders",muscle_gain
+Good Morning,Powerlifting,intermediate,20,140,barbell,"hamstrings,abdominals,glutes,lower back",muscle_gain
+Good Morning off Pins,Powerlifting,intermediate,20,140,barbell,"hamstrings,abdominals,glutes,lower back",muscle_gain
+Gorilla Chin/Crunch,Strength,intermediate,20,82,body only,"abdominals,biceps,lats","muscle_gain,endurance"
+Groin and Back Stretch,Stretching,intermediate,10,27,None,adductors,"flexibility,stress_relief"
+Groiners,Stretching,intermediate,10,27,body only,adductors,"flexibility,stress_relief"
+Hack Squat,Strength,beginner,20,82,machine,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Hammer Curls,Strength,beginner,20,82,dumbbell,biceps,muscle_gain
+Hammer Grip Incline DB Bench Press,Strength,beginner,20,82,dumbbell,"chest,shoulders,triceps",muscle_gain
+Hamstring-SMR,Stretching,beginner,10,27,foam roll,hamstrings,"flexibility,stress_relief"
+Hamstring Stretch,Stretching,beginner,10,27,None,hamstrings,"flexibility,stress_relief"
+Handstand Push-Ups,Strength,advanced,20,82,body only,"shoulders,triceps","muscle_gain,endurance"
+Hang Clean,Olympic Weightlifting,intermediate,20,140,barbell,"quadriceps,calves,forearms,glutes,hamstrings,lower back,shoulders,traps","muscle_gain,energy"
+Hang Clean - Below the Knees,Olympic Weightlifting,intermediate,20,140,barbell,"quadriceps,calves,forearms,glutes,hamstrings,lower back,shoulders,traps","muscle_gain,energy"
+Hang Snatch,Olympic Weightlifting,advanced,20,140,barbell,"hamstrings,abdominals,calves,forearms,glutes,lower back,quadriceps,shoulders,traps","muscle_gain,energy"
+Hang Snatch - Below Knees,Olympic Weightlifting,advanced,20,140,barbell,"hamstrings,abdominals,calves,forearms,glutes,lower back,quadriceps,shoulders,traps","muscle_gain,energy"
+Hanging Bar Good Morning,Powerlifting,intermediate,20,140,barbell,"hamstrings,abdominals,glutes,lower back",muscle_gain
+Hanging Leg Raise,Strength,advanced,20,82,body only,abdominals,"muscle_gain,endurance"
+Hanging Pike,Strength,advanced,20,82,body only,abdominals,"muscle_gain,endurance"
+Heaving Snatch Balance,Olympic Weightlifting,intermediate,20,140,barbell,"quadriceps,abdominals,forearms,glutes,hamstrings,shoulders,triceps","muscle_gain,energy"
+Heavy Bag Thrust,Plyometrics,beginner,15,131,other,"chest,abdominals,shoulders,triceps","weight_loss,energy,endurance"
+High Cable Curls,Strength,intermediate,20,82,cable,biceps,muscle_gain
+Hip Circles (prone),Stretching,beginner,10,27,body only,"abductors,adductors","flexibility,stress_relief"
+Hip Extension with Bands,Strength,beginner,20,82,bands,"glutes,hamstrings",muscle_gain
+Hip Flexion with Band,Strength,beginner,20,82,bands,quadriceps,muscle_gain
+Hip Lift with Band,Powerlifting,beginner,20,140,bands,"glutes,calves,hamstrings",muscle_gain
+Hug A Ball,Stretching,beginner,10,27,exercise ball,"lower back,calves,glutes","flexibility,stress_relief"
+Hug Knees To Chest,Stretching,beginner,10,27,None,"lower back,glutes","flexibility,stress_relief"
+Hurdle Hops,Plyometrics,beginner,15,131,other,"hamstrings,abductors,adductors,calves,glutes","weight_loss,energy,endurance"
+Hyperextensions (Back Extensions),Strength,beginner,20,82,other,"lower back,glutes,hamstrings",muscle_gain
+Hyperextensions With No Hyperextension Bench,Strength,intermediate,20,82,body only,"lower back,glutes,hamstrings","muscle_gain,endurance"
+IT Band and Glute Stretch,Stretching,intermediate,10,27,other,abductors,"flexibility,stress_relief"
+Iliotibial Tract-SMR,Stretching,intermediate,10,27,foam roll,abductors,"flexibility,stress_relief"
+Inchworm,Stretching,beginner,10,27,body only,hamstrings,"flexibility,stress_relief"
+Incline Barbell Triceps Extension,Strength,intermediate,20,82,barbell,"triceps,forearms",muscle_gain
+Incline Bench Pull,Strength,beginner,20,82,barbell,"middle back,lats,shoulders",muscle_gain
+Incline Cable Chest Press,Strength,beginner,20,82,cable,"chest,shoulders,triceps",muscle_gain
+Incline Cable Flye,Strength,intermediate,20,82,cable,"chest,shoulders",muscle_gain
+Incline Dumbbell Bench With Palms Facing In,Strength,beginner,20,82,dumbbell,"chest,shoulders,triceps",muscle_gain
+Incline Dumbbell Curl,Strength,beginner,20,82,dumbbell,biceps,muscle_gain
+Incline Dumbbell Flyes,Strength,beginner,20,82,dumbbell,"chest,shoulders",muscle_gain
+Incline Dumbbell Flyes - With A Twist,Strength,beginner,20,82,dumbbell,"chest,shoulders",muscle_gain
+Incline Dumbbell Press,Strength,beginner,20,82,dumbbell,"chest,shoulders,triceps",muscle_gain
+Incline Hammer Curls,Strength,beginner,20,82,dumbbell,biceps,muscle_gain
+Incline Inner Biceps Curl,Strength,beginner,20,82,dumbbell,biceps,muscle_gain
+Incline Push-Up,Strength,beginner,20,82,body only,"chest,shoulders,triceps","muscle_gain,endurance"
+Incline Push-Up Close-Grip,Strength,beginner,20,82,body only,"triceps,chest,shoulders","muscle_gain,endurance"
+Incline Push-Up Depth Jump,Plyometrics,beginner,15,131,other,"chest,shoulders,triceps","weight_loss,energy,endurance"
+Incline Push-Up Medium,Strength,beginner,20,82,body only,"chest,abdominals,shoulders,triceps","muscle_gain,endurance"
+Incline Push-Up Reverse Grip,Strength,beginner,20,82,body only,"chest,abdominals,shoulders,triceps","muscle_gain,endurance"
+Incline Push-Up Wide,Strength,beginner,20,82,body only,"chest,abdominals,shoulders,triceps","muscle_gain,endurance"
+Intermediate Groin Stretch,Stretching,intermediate,10,27,other,hamstrings,"flexibility,stress_relief"
+Intermediate Hip Flexor and Quad Stretch,Stretching,intermediate,10,27,other,quadriceps,"flexibility,stress_relief"
+Internal Rotation with Band,Strength,beginner,20,82,bands,shoulders,muscle_gain
+Inverted Row,Strength,beginner,20,82,None,"middle back,lats","muscle_gain,endurance"
+Inverted Row with Straps,Strength,beginner,20,82,other,"middle back,biceps,lats",muscle_gain
+Iron Cross,Strength,intermediate,20,82,dumbbell,"shoulders,chest,glutes,hamstrings,lower back,quadriceps,traps",muscle_gain
+Iron Crosses (stretch),Stretching,intermediate,10,27,None,quadriceps,"flexibility,stress_relief"
+Isometric Chest Squeezes,Plyometrics,beginner,15,131,body only,"chest,shoulders,triceps","weight_loss,energy,endurance"
+Isometric Neck Exercise - Front And Back,Strength,beginner,20,82,body only,neck,"muscle_gain,endurance"
+Isometric Neck Exercise - Sides,Strength,beginner,20,82,body only,neck,"muscle_gain,endurance"
+Isometric Wipers,Strength,beginner,20,82,body only,"chest,abdominals,shoulders,triceps","muscle_gain,endurance"
+JM Press,Strength,beginner,20,82,barbell,"triceps,chest,shoulders",muscle_gain
+Jackknife Sit-Up,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Janda Sit-Up,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Jefferson Squats,Strength,intermediate,20,82,barbell,"quadriceps,calves,glutes,hamstrings,lower back,traps",muscle_gain
+Jerk Balance,Olympic Weightlifting,intermediate,20,140,barbell,"shoulders,glutes,hamstrings,quadriceps,triceps","muscle_gain,energy"
+Jerk Dip Squat,Olympic Weightlifting,intermediate,20,140,barbell,"quadriceps,abdominals,calves","muscle_gain,energy"
+"Jogging, Treadmill",Cardio,beginner,30,262,machine,"quadriceps,glutes,hamstrings","weight_loss,endurance"
+Keg Load,Strongman,intermediate,20,140,other,"lower back,abdominals,biceps,calves,forearms,glutes,hamstrings,middle back,quadriceps,shoulders,traps","muscle_gain,energy"
+Kettlebell Arnold Press,Strength,intermediate,20,82,kettlebells,"shoulders,triceps",muscle_gain
+Kettlebell Dead Clean,Strength,intermediate,20,82,kettlebells,"hamstrings,calves,glutes,lower back,quadriceps,traps",muscle_gain
+Kettlebell Figure 8,Strength,intermediate,20,82,kettlebells,"abdominals,hamstrings,shoulders",muscle_gain
+Kettlebell Halo,Strength,beginner,20,82,kettlebells,"shoulders,traps,middle back,abdominals,triceps",muscle_gain
+Kettlebell Halo with Overhead Extension,Strength,intermediate,20,82,kettlebells,"shoulders,triceps,traps,middle back,abdominals",muscle_gain
+Kettlebell Hang Clean,Strength,intermediate,20,82,kettlebells,"hamstrings,calves,glutes,lower back,shoulders,traps",muscle_gain
+Kettlebell One-Legged Deadlift,Strength,intermediate,20,82,kettlebells,"hamstrings,glutes,lower back",muscle_gain
+Kettlebell Overhead Triceps Extension,Strength,beginner,20,82,kettlebells,"triceps,shoulders,abdominals",muscle_gain
+Kettlebell Pass Between The Legs,Strength,intermediate,20,82,kettlebells,"abdominals,glutes,hamstrings,shoulders",muscle_gain
+Kettlebell Pirate Ships,Strength,beginner,20,82,kettlebells,"shoulders,abdominals",muscle_gain
+Kettlebell Pistol Squat,Strength,advanced,20,82,kettlebells,"quadriceps,calves,glutes,hamstrings,shoulders",muscle_gain
+Kettlebell Seated Press,Strength,intermediate,20,82,kettlebells,"shoulders,triceps",muscle_gain
+Kettlebell Seesaw Press,Strength,intermediate,20,82,kettlebells,"shoulders,triceps",muscle_gain
+Kettlebell Sumo High Pull,Strength,intermediate,20,82,kettlebells,"traps,adductors,glutes,hamstrings,quadriceps,shoulders",muscle_gain
+Kettlebell Thruster,Strength,intermediate,20,82,kettlebells,"shoulders,quadriceps,triceps",muscle_gain
+Kettlebell Turkish Get-Up (Lunge style),Strength,intermediate,20,82,kettlebells,"shoulders,abdominals,hamstrings,quadriceps,triceps",muscle_gain
+Kettlebell Turkish Get-Up (Squat style),Strength,intermediate,20,82,kettlebells,"shoulders,abdominals,calves,hamstrings,quadriceps,triceps",muscle_gain
+Kettlebell Windmill,Strength,intermediate,20,82,kettlebells,"abdominals,glutes,hamstrings,shoulders,triceps",muscle_gain
+Kipping Muscle Up,Strength,intermediate,20,82,other,"lats,abdominals,biceps,forearms,middle back,shoulders,traps,triceps",muscle_gain
+Knee Across The Body,Stretching,beginner,10,27,None,"glutes,abductors,lower back","flexibility,stress_relief"
+Knee Circles,Stretching,beginner,10,27,body only,"calves,hamstrings,quadriceps","flexibility,stress_relief"
+Knee/Hip Raise On Parallel Bars,Strength,beginner,20,82,other,abdominals,muscle_gain
+Knee Tuck Jump,Plyometrics,beginner,15,131,body only,"hamstrings,abductors,adductors,calves,glutes,quadriceps","weight_loss,energy,endurance"
+Kneeling Arm Drill,Plyometrics,beginner,15,131,None,"shoulders,abdominals","weight_loss,energy,endurance"
+Kneeling Cable Crunch With Alternating Oblique Twists,Strength,beginner,20,82,cable,abdominals,muscle_gain
+Kneeling Cable Triceps Extension,Strength,intermediate,20,82,cable,triceps,muscle_gain
+Kneeling Forearm Stretch,Stretching,beginner,10,27,None,forearms,"flexibility,stress_relief"
+Kneeling High Pulley Row,Strength,beginner,20,82,cable,"lats,biceps,middle back",muscle_gain
+Kneeling Hip Flexor,Stretching,beginner,10,27,None,quadriceps,"flexibility,stress_relief"
+Kneeling Jump Squat,Olympic Weightlifting,advanced,20,140,barbell,"glutes,calves,hamstrings,quadriceps","muscle_gain,energy"
+Kneeling Single-Arm High Pulley Row,Strength,beginner,20,82,cable,"lats,biceps,middle back",muscle_gain
+Kneeling Squat,Powerlifting,intermediate,20,140,barbell,"glutes,abdominals,hamstrings,lower back",muscle_gain
+Landmine 180's,Strength,beginner,20,82,barbell,"abdominals,glutes,lower back,shoulders",muscle_gain
+Landmine Linear Jammer,Strength,intermediate,20,82,barbell,"shoulders,abdominals,calves,chest,hamstrings,quadriceps,triceps",muscle_gain
+Lateral Bound,Plyometrics,beginner,15,131,body only,"adductors,abductors,calves,glutes,hamstrings,quadriceps","weight_loss,energy,endurance"
+Lateral Box Jump,Plyometrics,beginner,15,131,other,"adductors,abductors,calves,glutes,hamstrings,quadriceps","weight_loss,energy,endurance"
+Lateral Cone Hops,Plyometrics,beginner,15,131,other,"adductors,abductors,calves,glutes,hamstrings,quadriceps","weight_loss,energy,endurance"
+Lateral Raise - With Bands,Strength,beginner,20,82,bands,shoulders,muscle_gain
+Latissimus Dorsi-SMR,Stretching,beginner,10,27,foam roll,lats,"flexibility,stress_relief"
+Leg-Over Floor Press,Strength,intermediate,20,82,kettlebells,"chest,shoulders,triceps",muscle_gain
+Leg-Up Hamstring Stretch,Stretching,beginner,10,27,None,hamstrings,"flexibility,stress_relief"
+Leg Extensions,Strength,beginner,20,82,machine,quadriceps,muscle_gain
+Leg Lift,Strength,beginner,20,82,body only,"glutes,hamstrings","muscle_gain,endurance"
+Leg Press,Strength,beginner,20,82,machine,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Leg Pull-In,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Leverage Chest Press,Strength,beginner,20,82,machine,"chest,shoulders,triceps",muscle_gain
+Leverage Deadlift,Strength,beginner,20,82,machine,"quadriceps,glutes,hamstrings",muscle_gain
+Leverage Decline Chest Press,Strength,beginner,20,82,machine,"chest,shoulders,triceps",muscle_gain
+Leverage High Row,Strength,beginner,20,82,machine,"middle back,lats",muscle_gain
+Leverage Incline Chest Press,Strength,beginner,20,82,machine,"chest,shoulders,triceps",muscle_gain
+Leverage Iso Row,Strength,beginner,20,82,machine,"lats,biceps,middle back",muscle_gain
+Leverage Shoulder Press,Strength,beginner,20,82,machine,"shoulders,triceps",muscle_gain
+Leverage Shrug,Strength,beginner,20,82,machine,"traps,forearms",muscle_gain
+Linear 3-Part Start Technique,Plyometrics,beginner,15,131,None,"hamstrings,calves,quadriceps","weight_loss,energy,endurance"
+Linear Acceleration Wall Drill,Plyometrics,beginner,15,131,None,"hamstrings,calves,glutes,quadriceps","weight_loss,energy,endurance"
+Linear Depth Jump,Plyometrics,intermediate,15,131,other,"quadriceps,calves,glutes,hamstrings","weight_loss,energy,endurance"
+Log Lift,Strongman,intermediate,20,140,other,"shoulders,abdominals,chest,glutes,hamstrings,lower back,middle back,quadriceps,traps,triceps","muscle_gain,energy"
+London Bridges,Strength,intermediate,20,82,other,"lats,biceps,forearms,middle back",muscle_gain
+Looking At Ceiling,Stretching,beginner,10,27,None,quadriceps,"flexibility,stress_relief"
+Low Cable Crossover,Strength,beginner,20,82,cable,"chest,shoulders",muscle_gain
+Low Cable Triceps Extension,Strength,beginner,20,82,cable,triceps,muscle_gain
+Low Pulley Row To Neck,Strength,beginner,20,82,cable,"shoulders,biceps,middle back,traps",muscle_gain
+Lower Back-SMR,Stretching,beginner,10,27,foam roll,lower back,"flexibility,stress_relief"
+Lower Back Curl,Stretching,beginner,10,27,body only,abdominals,"flexibility,stress_relief"
+Lunge Pass Through,Strength,intermediate,20,82,kettlebells,"hamstrings,calves,glutes,quadriceps",muscle_gain
+Lunge Sprint,Strength,intermediate,20,82,machine,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Lying Bent Leg Groin,Stretching,advanced,10,27,other,adductors,"flexibility,stress_relief"
+Lying Cable Curl,Strength,intermediate,20,82,cable,biceps,muscle_gain
+Lying Cambered Barbell Row,Strength,beginner,20,82,barbell,"middle back,biceps,lats,traps",muscle_gain
+Lying Close-Grip Bar Curl On High Pulley,Strength,beginner,20,82,cable,biceps,muscle_gain
+Lying Close-Grip Barbell Triceps Extension Behind The Head,Strength,intermediate,20,82,barbell,triceps,muscle_gain
+Lying Close-Grip Barbell Triceps Press To Chin,Strength,intermediate,20,82,e-z curl bar,triceps,muscle_gain
+Lying Crossover,Stretching,advanced,10,27,body only,abductors,"flexibility,stress_relief"
+Lying Dumbbell Tricep Extension,Strength,intermediate,20,82,dumbbell,"triceps,chest,shoulders",muscle_gain
+Lying Face Down Plate Neck Resistance,Strength,intermediate,20,82,other,neck,muscle_gain
+Lying Face Up Plate Neck Resistance,Strength,intermediate,20,82,other,neck,muscle_gain
+Lying Glute,Stretching,advanced,10,27,body only,"glutes,abductors","flexibility,stress_relief"
+Lying Hamstring,Stretching,advanced,10,27,other,"hamstrings,calves","flexibility,stress_relief"
+Lying High Bench Barbell Curl,Strength,intermediate,20,82,barbell,biceps,muscle_gain
+Lying Leg Curls,Strength,beginner,20,82,machine,hamstrings,muscle_gain
+Lying Machine Squat,Strength,intermediate,20,82,machine,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Lying One-Arm Lateral Raise,Strength,intermediate,20,82,dumbbell,shoulders,muscle_gain
+Lying Prone Quadriceps,Stretching,advanced,10,27,body only,quadriceps,"flexibility,stress_relief"
+Lying Rear Delt Raise,Strength,intermediate,20,82,dumbbell,shoulders,muscle_gain
+Lying Supine Dumbbell Curl,Strength,beginner,20,82,dumbbell,biceps,muscle_gain
+Lying T-Bar Row,Strength,intermediate,20,82,machine,"middle back,biceps,lats",muscle_gain
+Lying Triceps Press,Strength,intermediate,20,82,e-z curl bar,triceps,muscle_gain
+Machine Bench Press,Strength,beginner,20,82,machine,"chest,shoulders,triceps",muscle_gain
+Machine Bicep Curl,Strength,beginner,20,82,machine,biceps,muscle_gain
+Machine Preacher Curls,Strength,beginner,20,82,machine,biceps,muscle_gain
+Machine Shoulder (Military) Press,Strength,beginner,20,82,machine,"shoulders,triceps",muscle_gain
+Machine Triceps Extension,Strength,beginner,20,82,machine,triceps,muscle_gain
+Medicine Ball Chest Pass,Plyometrics,beginner,15,131,medicine ball,"chest,shoulders,triceps","weight_loss,energy,endurance"
+Medicine Ball Full Twist,Plyometrics,beginner,15,131,medicine ball,"abdominals,shoulders","weight_loss,energy,endurance"
+Medicine Ball Scoop Throw,Plyometrics,beginner,15,131,medicine ball,"shoulders,abdominals,hamstrings,quadriceps","weight_loss,energy,endurance"
+Middle Back Shrug,Strength,intermediate,20,82,dumbbell,middle back,muscle_gain
+Middle Back Stretch,Stretching,beginner,10,27,None,"middle back,abdominals,lats,lower back","flexibility,stress_relief"
+Mixed Grip Chin,Strength,advanced,20,82,other,"middle back,biceps,lats",muscle_gain
+Monster Walk,Strength,beginner,20,82,bands,abductors,muscle_gain
+Mountain Climbers,Plyometrics,beginner,15,131,None,"quadriceps,chest,hamstrings,shoulders","weight_loss,energy,endurance"
+Moving Claw Series,Plyometrics,beginner,15,131,None,"hamstrings,calves,quadriceps","weight_loss,energy,endurance"
+Muscle Snatch,Olympic Weightlifting,intermediate,20,140,barbell,"hamstrings,glutes,lower back,quadriceps,shoulders,triceps","muscle_gain,energy"
+Muscle Up,Strength,intermediate,20,82,other,"lats,abdominals,biceps,forearms,middle back,shoulders,traps,triceps",muscle_gain
+Narrow Stance Hack Squats,Strength,intermediate,20,82,machine,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Narrow Stance Leg Press,Strength,intermediate,20,82,machine,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Narrow Stance Squats,Strength,intermediate,20,82,barbell,"quadriceps,calves,glutes,hamstrings,lower back",muscle_gain
+Natural Glute Ham Raise,Strength,intermediate,20,82,body only,"hamstrings,calves,glutes,lower back","muscle_gain,endurance"
+Neck-SMR,Stretching,intermediate,10,27,other,neck,"flexibility,stress_relief"
+Neck Press,Strength,intermediate,20,82,barbell,"chest,shoulders,triceps",muscle_gain
+Oblique Crunches,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Oblique Crunches - On The Floor,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Olympic Squat,Olympic Weightlifting,intermediate,20,140,barbell,"quadriceps,calves,glutes,hamstrings","muscle_gain,energy"
+On-Your-Back Quad Stretch,Stretching,beginner,10,27,other,quadriceps,"flexibility,stress_relief"
+On Your Side Quad Stretch,Stretching,beginner,10,27,None,quadriceps,"flexibility,stress_relief"
+One-Arm Dumbbell Row,Strength,beginner,20,82,dumbbell,"middle back,biceps,lats,shoulders",muscle_gain
+One-Arm Flat Bench Dumbbell Flye,Strength,beginner,20,82,dumbbell,chest,muscle_gain
+One-Arm High-Pulley Cable Side Bends,Strength,beginner,20,82,cable,abdominals,muscle_gain
+One-Arm Incline Lateral Raise,Strength,beginner,20,82,dumbbell,shoulders,muscle_gain
+One-Arm Kettlebell Clean,Strength,intermediate,20,82,kettlebells,"hamstrings,glutes,lower back,shoulders,traps",muscle_gain
+One-Arm Kettlebell Clean and Jerk,Strength,intermediate,20,82,kettlebells,shoulders,muscle_gain
+One-Arm Kettlebell Floor Press,Strength,intermediate,20,82,kettlebells,"chest,triceps",muscle_gain
+One-Arm Kettlebell Jerk,Strength,intermediate,20,82,kettlebells,"shoulders,calves,quadriceps,triceps",muscle_gain
+One-Arm Kettlebell Military Press To The Side,Strength,intermediate,20,82,kettlebells,"shoulders,triceps",muscle_gain
+One-Arm Kettlebell Para Press,Strength,intermediate,20,82,kettlebells,"shoulders,triceps",muscle_gain
+One-Arm Kettlebell Push Press,Strength,intermediate,20,82,kettlebells,"shoulders,calves,quadriceps,triceps",muscle_gain
+One-Arm Kettlebell Row,Strength,intermediate,20,82,kettlebells,"middle back,biceps,lats",muscle_gain
+One-Arm Kettlebell Snatch,Strength,advanced,20,82,kettlebells,"shoulders,calves,glutes,hamstrings,lower back,traps,triceps",muscle_gain
+One-Arm Kettlebell Split Jerk,Strength,intermediate,20,82,kettlebells,"shoulders,glutes,hamstrings,quadriceps,triceps",muscle_gain
+One-Arm Kettlebell Split Snatch,Strength,advanced,20,82,kettlebells,"shoulders,hamstrings,quadriceps",muscle_gain
+One-Arm Kettlebell Swings,Strength,intermediate,20,82,kettlebells,"hamstrings,calves,glutes,lower back,shoulders",muscle_gain
+One-Arm Long Bar Row,Strength,beginner,20,82,barbell,"middle back,biceps,lats",muscle_gain
+One-Arm Medicine Ball Slam,Strength,beginner,20,82,medicine ball,"abdominals,lats,shoulders",muscle_gain
+One-Arm Open Palm Kettlebell Clean,Strength,intermediate,20,82,kettlebells,"hamstrings,forearms,glutes,lower back,quadriceps,shoulders",muscle_gain
+One-Arm Overhead Kettlebell Squats,Strength,advanced,20,82,kettlebells,"quadriceps,calves,glutes,hamstrings,shoulders",muscle_gain
+One-Arm Side Deadlift,Strength,advanced,20,82,barbell,"quadriceps,abdominals,calves,glutes,hamstrings,lower back,traps",muscle_gain
+One-Arm Side Laterals,Strength,beginner,20,82,dumbbell,shoulders,muscle_gain
+One-Legged Cable Kickback,Strength,intermediate,20,82,cable,"glutes,hamstrings",muscle_gain
+One Arm Against Wall,Stretching,beginner,10,27,None,lats,"flexibility,stress_relief"
+One Arm Chin-Up,Strength,advanced,20,82,other,"middle back,biceps,forearms,lats",muscle_gain
+One Arm Dumbbell Bench Press,Strength,beginner,20,82,dumbbell,"chest,shoulders,triceps",muscle_gain
+One Arm Dumbbell Preacher Curl,Strength,beginner,20,82,dumbbell,biceps,muscle_gain
+One Arm Floor Press,Strength,intermediate,20,82,barbell,"triceps,chest,shoulders",muscle_gain
+One Arm Lat Pulldown,Strength,beginner,20,82,cable,"lats,biceps,middle back",muscle_gain
+One Arm Pronated Dumbbell Triceps Extension,Strength,beginner,20,82,dumbbell,triceps,muscle_gain
+One Arm Supinated Dumbbell Triceps Extension,Strength,beginner,20,82,dumbbell,triceps,muscle_gain
+One Half Locust,Stretching,beginner,10,27,None,"quadriceps,abdominals,biceps,chest","flexibility,stress_relief"
+One Handed Hang,Stretching,beginner,10,27,other,"lats,biceps","flexibility,stress_relief"
+One Knee To Chest,Stretching,beginner,10,27,None,"glutes,hamstrings,lower back","flexibility,stress_relief"
+One Leg Barbell Squat,Strength,advanced,20,82,barbell,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Open Palm Kettlebell Clean,Strength,advanced,20,82,kettlebells,"hamstrings,glutes,lower back,quadriceps,shoulders",muscle_gain
+Otis-Up,Strength,beginner,20,82,other,"abdominals,chest,shoulders,triceps",muscle_gain
+Overhead Cable Curl,Strength,intermediate,20,82,cable,biceps,muscle_gain
+Overhead Lat,Stretching,advanced,10,27,other,"lats,triceps","flexibility,stress_relief"
+Overhead Slam,Plyometrics,beginner,15,131,medicine ball,lats,"weight_loss,energy,endurance"
+Overhead Squat,Olympic Weightlifting,advanced,20,140,barbell,"quadriceps,abdominals,calves,glutes,hamstrings,lower back,shoulders,triceps","muscle_gain,energy"
+Overhead Stretch,Stretching,beginner,10,27,None,"abdominals,chest,forearms,lats,triceps","flexibility,stress_relief"
+Overhead Triceps,Stretching,advanced,10,27,body only,"triceps,lats","flexibility,stress_relief"
+Pallof Press,Strength,beginner,20,82,cable,"abdominals,chest,shoulders,triceps",muscle_gain
+Pallof Press With Rotation,Strength,beginner,20,82,cable,"abdominals,chest,shoulders,triceps",muscle_gain
+Palms-Down Dumbbell Wrist Curl Over A Bench,Strength,beginner,20,82,dumbbell,forearms,muscle_gain
+Palms-Down Wrist Curl Over A Bench,Strength,beginner,20,82,barbell,forearms,muscle_gain
+Palms-Up Barbell Wrist Curl Over A Bench,Strength,beginner,20,82,barbell,forearms,muscle_gain
+Palms-Up Dumbbell Wrist Curl Over A Bench,Strength,beginner,20,82,dumbbell,forearms,muscle_gain
+Parallel Bar Dip,Strength,beginner,20,82,other,"triceps,chest,shoulders",muscle_gain
+Pelvic Tilt Into Bridge,Stretching,intermediate,10,27,None,lower back,"flexibility,stress_relief"
+Peroneals-SMR,Stretching,intermediate,10,27,foam roll,calves,"flexibility,stress_relief"
+Peroneals Stretch,Stretching,intermediate,10,27,other,calves,"flexibility,stress_relief"
+Physioball Hip Bridge,Strength,beginner,20,82,exercise ball,"glutes,hamstrings",muscle_gain
+Pin Presses,Powerlifting,intermediate,20,140,barbell,"triceps,chest,forearms,lats,middle back,shoulders",muscle_gain
+Piriformis-SMR,Stretching,intermediate,10,27,foam roll,glutes,"flexibility,stress_relief"
+Plank,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Plate Pinch,Strength,intermediate,20,82,other,forearms,muscle_gain
+Plate Twist,Strength,intermediate,20,82,other,abdominals,muscle_gain
+Platform Hamstring Slides,Strength,beginner,20,82,other,"hamstrings,glutes",muscle_gain
+Plie Dumbbell Squat,Strength,beginner,20,82,dumbbell,"quadriceps,abdominals,calves,glutes,hamstrings",muscle_gain
+Plyo Kettlebell Pushups,Strength,advanced,20,82,kettlebells,"chest,shoulders,triceps",muscle_gain
+Plyo Push-up,Plyometrics,beginner,15,131,body only,"chest,shoulders,triceps","weight_loss,energy,endurance"
+Posterior Tibialis Stretch,Stretching,intermediate,10,27,other,calves,"flexibility,stress_relief"
+Power Clean,Strength,intermediate,20,82,barbell,"hamstrings,calves,forearms,glutes,lower back,middle back,quadriceps,shoulders,traps,triceps",muscle_gain
+Power Clean from Blocks,Olympic Weightlifting,intermediate,20,140,barbell,"hamstrings,quadriceps","muscle_gain,energy"
+Power Jerk,Olympic Weightlifting,advanced,20,140,barbell,"quadriceps,abdominals,calves,glutes,hamstrings,shoulders,triceps","muscle_gain,energy"
+Power Partials,Strength,beginner,20,82,dumbbell,shoulders,muscle_gain
+Power Snatch,Olympic Weightlifting,advanced,20,140,barbell,"hamstrings,calves,glutes,lower back,quadriceps,shoulders,traps,triceps","muscle_gain,energy"
+Power Snatch from Blocks,Olympic Weightlifting,intermediate,20,140,barbell,"quadriceps,calves,forearms,glutes,hamstrings,lower back,shoulders,traps,triceps","muscle_gain,energy"
+Power Stairs,Strongman,intermediate,20,140,other,"hamstrings,adductors,calves,glutes,lower back,quadriceps,shoulders,traps","muscle_gain,energy"
+Preacher Curl,Strength,beginner,20,82,barbell,biceps,muscle_gain
+Preacher Hammer Dumbbell Curl,Strength,beginner,20,82,dumbbell,"biceps,forearms",muscle_gain
+Press Sit-Up,Strength,advanced,20,82,barbell,"abdominals,chest,shoulders,triceps",muscle_gain
+Prone Manual Hamstring,Strength,beginner,20,82,None,hamstrings,"muscle_gain,endurance"
+Prowler Sprint,Cardio,beginner,30,262,other,"hamstrings,calves,chest,glutes,quadriceps,shoulders","weight_loss,endurance"
+Pull Through,Strength,beginner,20,82,cable,"glutes,hamstrings,lower back",muscle_gain
+Pullups,Strength,beginner,20,82,body only,"lats,biceps,middle back","muscle_gain,endurance"
+Push-Up Wide,Strength,beginner,20,82,body only,"chest,abdominals,shoulders,triceps","muscle_gain,endurance"
+Push-Ups - Close Triceps Position,Strength,intermediate,20,82,body only,"triceps,chest,shoulders","muscle_gain,endurance"
+Push-Ups With Feet Elevated,Strength,beginner,20,82,body only,"chest,shoulders,triceps","muscle_gain,endurance"
+Push-Ups With Feet On An Exercise Ball,Strength,intermediate,20,82,exercise ball,"chest,shoulders,triceps",muscle_gain
+Push Press,Olympic Weightlifting,advanced,20,140,barbell,"shoulders,quadriceps,triceps","muscle_gain,energy"
+Push Press - Behind the Neck,Olympic Weightlifting,intermediate,20,140,barbell,"shoulders,calves,quadriceps,triceps","muscle_gain,energy"
+Push Up to Side Plank,Strength,beginner,20,82,body only,"chest,abdominals,shoulders,triceps","muscle_gain,endurance"
+Pushups,Strength,beginner,20,82,body only,"chest,shoulders,triceps","muscle_gain,endurance"
+Pushups (Close and Wide Hand Positions),Strength,beginner,20,82,body only,"chest,shoulders,triceps","muscle_gain,endurance"
+Pyramid,Stretching,beginner,10,27,exercise ball,"lower back,shoulders","flexibility,stress_relief"
+Quad Stretch,Stretching,intermediate,10,27,other,quadriceps,"flexibility,stress_relief"
+Quadriceps-SMR,Stretching,intermediate,10,27,foam roll,quadriceps,"flexibility,stress_relief"
+Quick Leap,Plyometrics,beginner,15,131,other,"quadriceps,calves,hamstrings","weight_loss,energy,endurance"
+Rack Delivery,Olympic Weightlifting,intermediate,20,140,barbell,"shoulders,forearms,traps","muscle_gain,energy"
+Rack Pull with Bands,Powerlifting,intermediate,20,140,barbell,"lower back,forearms,glutes,hamstrings,quadriceps,traps",muscle_gain
+Rack Pulls,Powerlifting,intermediate,20,140,barbell,"lower back,forearms,glutes,hamstrings,traps",muscle_gain
+Rear Leg Raises,Stretching,beginner,10,27,body only,quadriceps,"flexibility,stress_relief"
+Recumbent Bike,Cardio,beginner,30,262,machine,"quadriceps,calves,glutes,hamstrings","weight_loss,endurance"
+Return Push from Stance,Plyometrics,beginner,15,131,medicine ball,"shoulders,chest,triceps","weight_loss,energy,endurance"
+Reverse Band Bench Press,Powerlifting,intermediate,20,140,barbell,"triceps,chest,forearms,lats,middle back,shoulders",muscle_gain
+Reverse Band Box Squat,Powerlifting,intermediate,20,140,barbell,"quadriceps,abductors,adductors,calves,forearms,glutes,hamstrings,lower back",muscle_gain
+Reverse Band Deadlift,Powerlifting,advanced,20,140,barbell,"lower back,abductors,adductors,calves,glutes,hamstrings,quadriceps",muscle_gain
+Reverse Band Power Squat,Powerlifting,advanced,20,140,barbell,"quadriceps,adductors,calves,glutes,hamstrings,lower back",muscle_gain
+Reverse Band Sumo Deadlift,Powerlifting,advanced,20,140,barbell,"hamstrings,abductors,adductors,calves,forearms,glutes,lower back,quadriceps,traps",muscle_gain
+Reverse Barbell Curl,Strength,beginner,20,82,barbell,"biceps,forearms",muscle_gain
+Reverse Barbell Preacher Curls,Strength,intermediate,20,82,e-z curl bar,"biceps,forearms",muscle_gain
+Reverse Cable Curl,Strength,beginner,20,82,cable,"biceps,forearms",muscle_gain
+Reverse Crunch,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Reverse Flyes,Strength,beginner,20,82,dumbbell,shoulders,muscle_gain
+Reverse Flyes With External Rotation,Strength,intermediate,20,82,dumbbell,shoulders,muscle_gain
+Reverse Grip Bent-Over Rows,Strength,intermediate,20,82,barbell,"middle back,biceps,lats,shoulders",muscle_gain
+Reverse Grip Triceps Pushdown,Strength,beginner,20,82,cable,triceps,muscle_gain
+Reverse Hyperextension,Strength,intermediate,20,82,machine,"hamstrings,calves,glutes",muscle_gain
+Reverse Machine Flyes,Strength,beginner,20,82,machine,shoulders,muscle_gain
+Reverse Plate Curls,Strength,beginner,20,82,other,"biceps,forearms",muscle_gain
+Reverse Triceps Bench Press,Strength,intermediate,20,82,barbell,"triceps,chest,shoulders",muscle_gain
+Rhomboids-SMR,Stretching,intermediate,10,27,foam roll,"middle back,traps","flexibility,stress_relief"
+Rickshaw Carry,Strongman,intermediate,20,140,other,"forearms,abdominals,calves,glutes,hamstrings,lower back,quadriceps,traps","muscle_gain,energy"
+Rickshaw Deadlift,Strongman,intermediate,20,140,other,"quadriceps,forearms,glutes,hamstrings,lower back,traps","muscle_gain,energy"
+Ring Dips,Strength,intermediate,20,82,other,"triceps,chest,shoulders",muscle_gain
+Rocket Jump,Plyometrics,beginner,15,131,body only,"quadriceps,calves,hamstrings","weight_loss,energy,endurance"
+Rocking Standing Calf Raise,Strength,beginner,20,82,barbell,calves,muscle_gain
+Rocky Pull-Ups/Pulldowns,Strength,intermediate,20,82,other,"lats,biceps,middle back,shoulders",muscle_gain
+Romanian Deadlift,Strength,intermediate,20,82,barbell,"hamstrings,calves,glutes,lower back",muscle_gain
+Romanian Deadlift from Deficit,Olympic Weightlifting,intermediate,20,140,barbell,"hamstrings,forearms,glutes,lower back,traps","muscle_gain,energy"
+Rope Climb,Strength,intermediate,20,82,other,"lats,biceps,forearms,middle back,shoulders",muscle_gain
+Rope Crunch,Strength,beginner,20,82,cable,abdominals,muscle_gain
+Rope Jumping,Cardio,intermediate,30,262,other,"quadriceps,calves,hamstrings","weight_loss,endurance"
+Rope Straight-Arm Pulldown,Strength,beginner,20,82,cable,lats,muscle_gain
+Round The World Shoulder Stretch,Stretching,beginner,10,27,other,"shoulders,biceps,chest","flexibility,stress_relief"
+"Rowing, Stationary",Cardio,intermediate,30,262,machine,"quadriceps,biceps,calves,glutes,hamstrings,lower back,middle back","weight_loss,endurance"
+Runner's Stretch,Stretching,beginner,10,27,None,"hamstrings,calves","flexibility,stress_relief"
+"Running, Treadmill",Cardio,beginner,30,262,machine,"quadriceps,calves,glutes,hamstrings","weight_loss,endurance"
+Russian Twist,Strength,intermediate,20,82,body only,"abdominals,lower back","muscle_gain,endurance"
+Sandbag Load,Strongman,beginner,20,140,other,"quadriceps,abdominals,biceps,calves,forearms,glutes,hamstrings,lower back,middle back,shoulders,traps","muscle_gain,energy"
+Scapular Pull-Up,Strength,beginner,20,82,None,"traps,lats,middle back","muscle_gain,endurance"
+Scissor Kick,Stretching,beginner,10,27,body only,abdominals,"flexibility,stress_relief"
+Scissors Jump,Plyometrics,beginner,15,131,body only,"quadriceps,glutes,hamstrings","weight_loss,energy,endurance"
+Seated Band Hamstring Curl,Strength,beginner,20,82,other,hamstrings,muscle_gain
+Seated Barbell Military Press,Strength,intermediate,20,82,barbell,"shoulders,triceps",muscle_gain
+Seated Barbell Twist,Strength,beginner,20,82,barbell,abdominals,muscle_gain
+Seated Bent-Over One-Arm Dumbbell Triceps Extension,Strength,beginner,20,82,dumbbell,triceps,muscle_gain
+Seated Bent-Over Rear Delt Raise,Strength,intermediate,20,82,dumbbell,shoulders,muscle_gain
+Seated Bent-Over Two-Arm Dumbbell Triceps Extension,Strength,intermediate,20,82,dumbbell,triceps,muscle_gain
+Seated Biceps,Stretching,advanced,10,27,body only,"biceps,chest,shoulders","flexibility,stress_relief"
+Seated Cable Rows,Strength,beginner,20,82,cable,"middle back,biceps,lats,shoulders",muscle_gain
+Seated Cable Shoulder Press,Strength,beginner,20,82,cable,"shoulders,triceps",muscle_gain
+Seated Calf Raise,Strength,beginner,20,82,machine,calves,muscle_gain
+Seated Calf Stretch,Stretching,beginner,10,27,None,"calves,hamstrings,lower back","flexibility,stress_relief"
+Seated Close-Grip Concentration Barbell Curl,Strength,intermediate,20,82,barbell,biceps,muscle_gain
+Seated Dumbbell Curl,Strength,beginner,20,82,dumbbell,biceps,muscle_gain
+Seated Dumbbell Inner Biceps Curl,Strength,beginner,20,82,dumbbell,biceps,muscle_gain
+Seated Dumbbell Palms-Down Wrist Curl,Strength,beginner,20,82,dumbbell,forearms,muscle_gain
+Seated Dumbbell Palms-Up Wrist Curl,Strength,beginner,20,82,dumbbell,forearms,muscle_gain
+Seated Dumbbell Press,Strength,beginner,20,82,dumbbell,"shoulders,triceps",muscle_gain
+Seated Flat Bench Leg Pull-In,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Seated Floor Hamstring Stretch,Stretching,beginner,10,27,None,"hamstrings,calves","flexibility,stress_relief"
+Seated Front Deltoid,Stretching,advanced,10,27,body only,"shoulders,chest","flexibility,stress_relief"
+Seated Glute,Stretching,advanced,10,27,body only,"glutes,adductors","flexibility,stress_relief"
+Seated Good Mornings,Powerlifting,intermediate,20,140,barbell,"lower back,glutes",muscle_gain
+Seated Hamstring,Stretching,advanced,10,27,None,"hamstrings,calves","flexibility,stress_relief"
+Seated Hamstring and Calf Stretch,Stretching,intermediate,10,27,other,"hamstrings,calves","flexibility,stress_relief"
+Seated Head Harness Neck Resistance,Strength,intermediate,20,82,other,neck,muscle_gain
+Seated Leg Curl,Strength,beginner,20,82,machine,hamstrings,muscle_gain
+Seated Leg Tucks,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Seated One-Arm Dumbbell Palms-Down Wrist Curl,Strength,intermediate,20,82,dumbbell,forearms,muscle_gain
+Seated One-Arm Dumbbell Palms-Up Wrist Curl,Strength,beginner,20,82,dumbbell,forearms,muscle_gain
+Seated One-arm Cable Pulley Rows,Strength,intermediate,20,82,cable,"middle back,biceps,lats,traps",muscle_gain
+Seated Overhead Stretch,Stretching,beginner,10,27,None,abdominals,"flexibility,stress_relief"
+Seated Palm-Up Barbell Wrist Curl,Strength,beginner,20,82,barbell,forearms,muscle_gain
+Seated Palms-Down Barbell Wrist Curl,Strength,beginner,20,82,barbell,forearms,muscle_gain
+Seated Side Lateral Raise,Strength,beginner,20,82,dumbbell,shoulders,muscle_gain
+Seated Triceps Press,Strength,beginner,20,82,dumbbell,triceps,muscle_gain
+Seated Two-Arm Palms-Up Low-Pulley Wrist Curl,Strength,beginner,20,82,cable,forearms,muscle_gain
+See-Saw Press (Alternating Side Press),Strength,intermediate,20,82,dumbbell,"shoulders,abdominals,triceps",muscle_gain
+Shotgun Row,Strength,beginner,20,82,cable,"lats,biceps,middle back",muscle_gain
+Shoulder Circles,Stretching,beginner,10,27,None,"shoulders,traps","flexibility,stress_relief"
+Shoulder Press - With Bands,Strength,beginner,20,82,bands,"shoulders,triceps",muscle_gain
+Shoulder Raise,Stretching,beginner,10,27,None,"shoulders,lats","flexibility,stress_relief"
+Shoulder Stretch,Stretching,beginner,10,27,None,shoulders,"flexibility,stress_relief"
+Side-Lying Floor Stretch,Stretching,beginner,10,27,None,lats,"flexibility,stress_relief"
+Side Bridge,Strength,beginner,20,82,body only,"abdominals,shoulders","muscle_gain,endurance"
+Side Hop-Sprint,Plyometrics,beginner,15,131,other,"quadriceps,abductors,adductors,calves,hamstrings","weight_loss,energy,endurance"
+Side Jackknife,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Side Lateral Raise,Strength,beginner,20,82,dumbbell,shoulders,muscle_gain
+Side Laterals to Front Raise,Strength,beginner,20,82,dumbbell,"shoulders,traps",muscle_gain
+Side Leg Raises,Stretching,beginner,10,27,body only,adductors,"flexibility,stress_relief"
+Side Lying Groin Stretch,Stretching,beginner,10,27,None,"adductors,hamstrings","flexibility,stress_relief"
+Side Neck Stretch,Stretching,beginner,10,27,None,neck,"flexibility,stress_relief"
+Side Standing Long Jump,Plyometrics,beginner,15,131,None,"quadriceps,calves,glutes,hamstrings","weight_loss,energy,endurance"
+Side To Side Chins,Strength,intermediate,20,82,other,"lats,biceps,forearms,middle back,shoulders",muscle_gain
+Side Wrist Pull,Stretching,beginner,10,27,None,"shoulders,forearms,lats","flexibility,stress_relief"
+Side to Side Box Shuffle,Plyometrics,beginner,15,131,other,"quadriceps,abductors,adductors,calves,hamstrings","weight_loss,energy,endurance"
+Single-Arm Cable Crossover,Strength,beginner,20,82,cable,chest,muscle_gain
+Single-Arm Linear Jammer,Strength,intermediate,20,82,barbell,"shoulders,chest,triceps",muscle_gain
+Single-Arm Push-Up,Strength,intermediate,20,82,body only,"chest,shoulders,triceps","muscle_gain,endurance"
+Single-Cone Sprint Drill,Plyometrics,beginner,15,131,other,"quadriceps,calves,glutes,hamstrings","weight_loss,energy,endurance"
+Single-Leg High Box Squat,Strength,beginner,20,82,other,"quadriceps,glutes,hamstrings",muscle_gain
+Single-Leg Hop Progression,Plyometrics,beginner,15,131,other,"quadriceps,abductors,adductors,calves,hamstrings","weight_loss,energy,endurance"
+Single-Leg Lateral Hop,Plyometrics,beginner,15,131,other,"quadriceps,abductors,adductors,calves,hamstrings","weight_loss,energy,endurance"
+Single-Leg Leg Extension,Strength,beginner,20,82,machine,quadriceps,muscle_gain
+Single-Leg Stride Jump,Plyometrics,beginner,15,131,other,"quadriceps,abductors,adductors,calves,hamstrings","weight_loss,energy,endurance"
+Single Dumbbell Raise,Strength,beginner,20,82,dumbbell,"shoulders,forearms,traps",muscle_gain
+Single Leg Butt Kick,Plyometrics,beginner,15,131,body only,"quadriceps,calves,hamstrings","weight_loss,energy,endurance"
+Single Leg Glute Bridge,Strength,beginner,20,82,body only,"glutes,hamstrings","muscle_gain,endurance"
+Single Leg Push-off,Plyometrics,beginner,15,131,other,"quadriceps,calves,hamstrings","weight_loss,energy,endurance"
+Sit-Up,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Sit Squats,Stretching,beginner,10,27,None,"quadriceps,abductors,glutes,hamstrings","flexibility,stress_relief"
+Skating,Cardio,intermediate,30,262,other,"quadriceps,abductors,adductors,calves,glutes,hamstrings","weight_loss,endurance"
+Sled Drag - Harness,Strongman,beginner,20,140,other,"quadriceps,calves,glutes,hamstrings","muscle_gain,energy"
+Sled Overhead Backward Walk,Strength,beginner,20,82,other,"shoulders,calves,middle back,quadriceps",muscle_gain
+Sled Overhead Triceps Extension,Strength,beginner,20,82,other,triceps,muscle_gain
+Sled Push,Strongman,beginner,20,140,other,"quadriceps,calves,chest,glutes,hamstrings,triceps","muscle_gain,energy"
+Sled Reverse Flye,Strength,beginner,20,82,other,shoulders,muscle_gain
+Sled Row,Strength,beginner,20,82,other,"middle back,biceps,lats",muscle_gain
+Sledgehammer Swings,Plyometrics,beginner,15,131,other,"abdominals,calves,forearms,lats,middle back,shoulders","weight_loss,energy,endurance"
+Smith Incline Shoulder Raise,Strength,beginner,20,82,barbell,"shoulders,chest",muscle_gain
+Smith Machine Behind the Back Shrug,Strength,beginner,20,82,machine,"traps,shoulders",muscle_gain
+Smith Machine Bench Press,Strength,beginner,20,82,machine,"chest,shoulders,triceps",muscle_gain
+Smith Machine Bent Over Row,Strength,beginner,20,82,machine,"middle back,biceps,lats,shoulders",muscle_gain
+Smith Machine Calf Raise,Strength,beginner,20,82,machine,calves,muscle_gain
+Smith Machine Close-Grip Bench Press,Strength,beginner,20,82,machine,"triceps,chest,shoulders",muscle_gain
+Smith Machine Decline Press,Strength,beginner,20,82,machine,"chest,shoulders,triceps",muscle_gain
+Smith Machine Hang Power Clean,Strength,intermediate,20,82,machine,"hamstrings,glutes,lower back,quadriceps,shoulders,traps",muscle_gain
+Smith Machine Hip Raise,Strength,beginner,20,82,machine,abdominals,muscle_gain
+Smith Machine Incline Bench Press,Strength,beginner,20,82,machine,"chest,shoulders,triceps",muscle_gain
+Smith Machine Leg Press,Strength,intermediate,20,82,machine,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Smith Machine One-Arm Upright Row,Strength,beginner,20,82,machine,"shoulders,biceps,traps",muscle_gain
+Smith Machine Overhead Shoulder Press,Strength,beginner,20,82,machine,"shoulders,triceps",muscle_gain
+Smith Machine Pistol Squat,Strength,intermediate,20,82,machine,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Smith Machine Reverse Calf Raises,Strength,beginner,20,82,machine,calves,muscle_gain
+Smith Machine Squat,Strength,beginner,20,82,machine,"quadriceps,calves,glutes,hamstrings,lower back",muscle_gain
+Smith Machine Stiff-Legged Deadlift,Strength,beginner,20,82,machine,"hamstrings,glutes,lower back",muscle_gain
+Smith Machine Upright Row,Strength,beginner,20,82,machine,"traps,biceps,middle back,shoulders",muscle_gain
+Smith Single-Leg Split Squat,Strength,beginner,20,82,machine,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Snatch,Olympic Weightlifting,intermediate,20,140,barbell,"quadriceps,biceps,glutes,hamstrings,lower back,shoulders,traps,triceps","muscle_gain,energy"
+Snatch Balance,Olympic Weightlifting,intermediate,20,140,barbell,"quadriceps,calves,glutes,hamstrings,shoulders,triceps","muscle_gain,energy"
+Snatch Deadlift,Olympic Weightlifting,intermediate,20,140,barbell,"hamstrings,forearms,glutes,lower back,quadriceps,traps","muscle_gain,energy"
+Snatch Pull,Strength,intermediate,20,82,barbell,"hamstrings,calves,glutes,lower back,quadriceps,traps",muscle_gain
+Snatch Shrug,Olympic Weightlifting,intermediate,20,140,barbell,"traps,forearms,shoulders","muscle_gain,energy"
+Snatch from Blocks,Olympic Weightlifting,advanced,20,140,barbell,"quadriceps,calves,forearms,glutes,hamstrings,lower back,shoulders,traps,triceps","muscle_gain,energy"
+Speed Band Overhead Triceps,Strength,beginner,20,82,bands,triceps,muscle_gain
+Speed Box Squat,Powerlifting,intermediate,20,140,barbell,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Speed Squats,Strength,advanced,20,82,barbell,"quadriceps,calves,glutes,hamstrings,lower back",muscle_gain
+Spell Caster,Strength,beginner,20,82,dumbbell,"abdominals,glutes,shoulders",muscle_gain
+Spider Crawl,Strength,beginner,20,82,body only,"abdominals,chest,shoulders,triceps","muscle_gain,endurance"
+Spider Curl,Strength,beginner,20,82,e-z curl bar,biceps,muscle_gain
+Spinal Stretch,Stretching,beginner,10,27,None,"middle back,lats,lower back,neck,traps","flexibility,stress_relief"
+Split Clean,Olympic Weightlifting,intermediate,20,140,barbell,"quadriceps,calves,forearms,glutes,hamstrings,lower back,shoulders,traps","muscle_gain,energy"
+Split Jerk,Olympic Weightlifting,intermediate,20,140,barbell,"quadriceps,glutes,hamstrings,shoulders,triceps","muscle_gain,energy"
+Split Jump,Plyometrics,beginner,15,131,body only,"quadriceps,calves,glutes,hamstrings","weight_loss,energy,endurance"
+Split Snatch,Olympic Weightlifting,advanced,20,140,barbell,"hamstrings,calves,forearms,glutes,lower back,quadriceps,shoulders,traps,triceps","muscle_gain,energy"
+Split Squat with Dumbbells,Strength,beginner,20,82,dumbbell,"quadriceps,glutes,hamstrings",muscle_gain
+Split Squats,Stretching,intermediate,10,27,None,"hamstrings,calves,glutes,quadriceps","flexibility,stress_relief"
+Squat Jerk,Strength,advanced,20,82,barbell,"quadriceps,calves,glutes,hamstrings,shoulders,triceps",muscle_gain
+Squat with Bands,Powerlifting,intermediate,20,140,barbell,"quadriceps,adductors,calves,glutes,hamstrings,lower back",muscle_gain
+Squat with Chains,Powerlifting,intermediate,20,140,barbell,"quadriceps,adductors,calves,glutes,hamstrings,lower back",muscle_gain
+Squat with Plate Movers,Strength,intermediate,20,82,barbell,"quadriceps,abductors,adductors,calves,glutes,hamstrings",muscle_gain
+Squats - With Bands,Strength,beginner,20,82,bands,"quadriceps,calves,glutes,hamstrings,lower back",muscle_gain
+Stairmaster,Cardio,intermediate,30,262,machine,"quadriceps,calves,glutes,hamstrings","weight_loss,endurance"
+Standing Alternating Dumbbell Press,Strength,beginner,20,82,dumbbell,"shoulders,triceps",muscle_gain
+Standing Barbell Calf Raise,Strength,beginner,20,82,barbell,calves,muscle_gain
+Standing Barbell Press Behind Neck,Strength,intermediate,20,82,barbell,"shoulders,triceps",muscle_gain
+Standing Bent-Over One-Arm Dumbbell Triceps Extension,Strength,beginner,20,82,dumbbell,"triceps,shoulders",muscle_gain
+Standing Bent-Over Two-Arm Dumbbell Triceps Extension,Strength,beginner,20,82,dumbbell,triceps,muscle_gain
+Standing Biceps Cable Curl,Strength,beginner,20,82,cable,biceps,muscle_gain
+Standing Biceps Stretch,Stretching,beginner,10,27,other,"biceps,chest,shoulders","flexibility,stress_relief"
+Standing Bradford Press,Strength,beginner,20,82,barbell,"shoulders,triceps",muscle_gain
+Standing Cable Chest Press,Strength,beginner,20,82,cable,"chest,shoulders,triceps",muscle_gain
+Standing Cable Lift,Strength,beginner,20,82,cable,"abdominals,shoulders",muscle_gain
+Standing Cable Wood Chop,Strength,beginner,20,82,cable,"abdominals,shoulders",muscle_gain
+Standing Calf Raises,Strength,beginner,20,82,machine,calves,muscle_gain
+Standing Concentration Curl,Strength,beginner,20,82,dumbbell,"biceps,forearms",muscle_gain
+Standing Dumbbell Calf Raise,Strength,intermediate,20,82,dumbbell,calves,muscle_gain
+Standing Dumbbell Press,Strength,beginner,20,82,dumbbell,"shoulders,triceps",muscle_gain
+Standing Dumbbell Reverse Curl,Strength,intermediate,20,82,dumbbell,"biceps,forearms",muscle_gain
+Standing Dumbbell Straight-Arm Front Delt Raise Above Head,Strength,intermediate,20,82,dumbbell,shoulders,muscle_gain
+Standing Dumbbell Triceps Extension,Strength,beginner,20,82,dumbbell,triceps,muscle_gain
+Standing Dumbbell Upright Row,Strength,beginner,20,82,dumbbell,"traps,biceps,shoulders",muscle_gain
+Standing Elevated Quad Stretch,Stretching,beginner,10,27,other,quadriceps,"flexibility,stress_relief"
+Standing Front Barbell Raise Over Head,Strength,intermediate,20,82,barbell,shoulders,muscle_gain
+Standing Gastrocnemius Calf Stretch,Stretching,beginner,10,27,None,"calves,hamstrings","flexibility,stress_relief"
+Standing Hamstring and Calf Stretch,Stretching,beginner,10,27,other,hamstrings,"flexibility,stress_relief"
+Standing Hip Circles,Stretching,beginner,10,27,body only,"abductors,adductors","flexibility,stress_relief"
+Standing Hip Flexors,Stretching,beginner,10,27,None,quadriceps,"flexibility,stress_relief"
+Standing Inner-Biceps Curl,Strength,intermediate,20,82,dumbbell,biceps,muscle_gain
+Standing Lateral Stretch,Stretching,beginner,10,27,None,abdominals,"flexibility,stress_relief"
+Standing Leg Curl,Strength,beginner,20,82,machine,hamstrings,muscle_gain
+Standing Long Jump,Plyometrics,beginner,15,131,body only,"quadriceps,calves,glutes,hamstrings","weight_loss,energy,endurance"
+Standing Low-Pulley Deltoid Raise,Strength,beginner,20,82,cable,"shoulders,forearms",muscle_gain
+Standing Low-Pulley One-Arm Triceps Extension,Strength,intermediate,20,82,cable,"triceps,chest,shoulders",muscle_gain
+Standing Military Press,Strength,beginner,20,82,barbell,"shoulders,triceps",muscle_gain
+Standing Olympic Plate Hand Squeeze,Strength,beginner,20,82,other,"forearms,biceps",muscle_gain
+Standing One-Arm Cable Curl,Strength,intermediate,20,82,cable,biceps,muscle_gain
+Standing One-Arm Dumbbell Curl Over Incline Bench,Strength,beginner,20,82,dumbbell,biceps,muscle_gain
+Standing One-Arm Dumbbell Triceps Extension,Strength,beginner,20,82,dumbbell,"triceps,chest,shoulders",muscle_gain
+Standing Overhead Barbell Triceps Extension,Strength,beginner,20,82,barbell,"triceps,shoulders",muscle_gain
+Standing Palm-In One-Arm Dumbbell Press,Strength,beginner,20,82,dumbbell,"shoulders,triceps",muscle_gain
+Standing Palms-In Dumbbell Press,Strength,intermediate,20,82,dumbbell,"shoulders,triceps",muscle_gain
+Standing Palms-Up Barbell Behind The Back Wrist Curl,Strength,beginner,20,82,barbell,forearms,muscle_gain
+Standing Pelvic Tilt,Stretching,beginner,10,27,None,"lower back,glutes","flexibility,stress_relief"
+Standing Rope Crunch,Strength,beginner,20,82,cable,abdominals,muscle_gain
+Standing Soleus And Achilles Stretch,Stretching,beginner,10,27,None,calves,"flexibility,stress_relief"
+Standing Toe Touches,Stretching,beginner,10,27,None,"hamstrings,calves","flexibility,stress_relief"
+Standing Towel Triceps Extension,Strength,beginner,20,82,body only,triceps,"muscle_gain,endurance"
+Standing Two-Arm Overhead Throw,Plyometrics,beginner,15,131,medicine ball,"shoulders,chest,lats","weight_loss,energy,endurance"
+Star Jump,Plyometrics,beginner,15,131,body only,"quadriceps,calves,glutes,hamstrings,shoulders","weight_loss,energy,endurance"
+Step-up with Knee Raise,Strength,beginner,20,82,body only,"glutes,hamstrings,quadriceps","muscle_gain,endurance"
+Step Mill,Cardio,intermediate,30,262,machine,"quadriceps,calves,glutes,hamstrings","weight_loss,endurance"
+Stiff-Legged Barbell Deadlift,Strength,intermediate,20,82,barbell,"hamstrings,glutes,lower back",muscle_gain
+Stiff-Legged Dumbbell Deadlift,Strength,beginner,20,82,dumbbell,"hamstrings,glutes,lower back",muscle_gain
+Stiff Leg Barbell Good Morning,Strength,beginner,20,82,barbell,"lower back,glutes,hamstrings",muscle_gain
+Stomach Vacuum,Stretching,beginner,10,27,body only,abdominals,"flexibility,stress_relief"
+Straight-Arm Dumbbell Pullover,Strength,intermediate,20,82,dumbbell,"chest,lats,shoulders,triceps",muscle_gain
+Straight-Arm Pulldown,Strength,beginner,20,82,cable,lats,muscle_gain
+Straight Bar Bench Mid Rows,Strength,beginner,20,82,barbell,"middle back,biceps,lats",muscle_gain
+Straight Raises on Incline Bench,Strength,beginner,20,82,barbell,"shoulders,traps",muscle_gain
+Stride Jump Crossover,Plyometrics,beginner,15,131,other,"quadriceps,abductors,adductors,calves,hamstrings","weight_loss,energy,endurance"
+Sumo Deadlift,Powerlifting,intermediate,20,140,barbell,"hamstrings,adductors,forearms,glutes,lower back,middle back,quadriceps,traps",muscle_gain
+Sumo Deadlift with Bands,Powerlifting,intermediate,20,140,barbell,"hamstrings,adductors,forearms,glutes,lower back,middle back,quadriceps,traps",muscle_gain
+Sumo Deadlift with Chains,Powerlifting,intermediate,20,140,barbell,"hamstrings,abductors,adductors,forearms,glutes,lower back,middle back,quadriceps,traps",muscle_gain
+Superman,Stretching,beginner,10,27,body only,"lower back,glutes,hamstrings","flexibility,stress_relief"
+Supine Chest Throw,Plyometrics,beginner,15,131,medicine ball,"triceps,chest,shoulders","weight_loss,energy,endurance"
+Supine One-Arm Overhead Throw,Plyometrics,beginner,15,131,medicine ball,"abdominals,chest,lats,shoulders","weight_loss,energy,endurance"
+Supine Two-Arm Overhead Throw,Plyometrics,beginner,15,131,medicine ball,"abdominals,chest,lats,shoulders","weight_loss,energy,endurance"
+Suspended Fallout,Strength,intermediate,20,82,other,"abdominals,chest,lower back,shoulders",muscle_gain
+Suspended Push-Up,Strength,beginner,20,82,other,"chest,shoulders,triceps",muscle_gain
+Suspended Reverse Crunch,Strength,beginner,20,82,other,abdominals,muscle_gain
+Suspended Row,Strength,beginner,20,82,other,"middle back,biceps,lats",muscle_gain
+Suspended Split Squat,Strength,intermediate,20,82,other,"quadriceps,abductors,adductors,calves,glutes,hamstrings",muscle_gain
+Svend Press,Strength,beginner,20,82,other,"chest,forearms,shoulders,triceps",muscle_gain
+T-Bar Row with Handle,Strength,beginner,20,82,barbell,"middle back,biceps,lats",muscle_gain
+Tate Press,Strength,intermediate,20,82,dumbbell,"triceps,chest,shoulders",muscle_gain
+The Straddle,Stretching,beginner,10,27,None,"hamstrings,adductors,calves","flexibility,stress_relief"
+Thigh Abductor,Strength,beginner,20,82,machine,"abductors,glutes",muscle_gain
+Thigh Adductor,Strength,beginner,20,82,machine,"adductors,glutes,hamstrings",muscle_gain
+Tire Flip,Strongman,intermediate,20,140,other,"quadriceps,calves,chest,forearms,glutes,hamstrings,lower back,shoulders,traps,triceps","muscle_gain,energy"
+Toe Touchers,Stretching,beginner,10,27,body only,abdominals,"flexibility,stress_relief"
+Torso Rotation,Stretching,beginner,10,27,exercise ball,abdominals,"flexibility,stress_relief"
+Trail Running/Walking,Cardio,beginner,30,262,None,"quadriceps,calves,glutes,hamstrings","weight_loss,endurance"
+Trap Bar Deadlift,Strength,beginner,20,82,other,"quadriceps,glutes,hamstrings",muscle_gain
+Tricep Dumbbell Kickback,Strength,beginner,20,82,dumbbell,triceps,muscle_gain
+Tricep Side Stretch,Stretching,beginner,10,27,None,"triceps,shoulders","flexibility,stress_relief"
+Triceps Overhead Extension with Rope,Strength,beginner,20,82,cable,triceps,muscle_gain
+Triceps Pushdown,Strength,beginner,20,82,cable,triceps,muscle_gain
+Triceps Pushdown - Rope Attachment,Strength,beginner,20,82,cable,triceps,muscle_gain
+Triceps Pushdown - V-Bar Attachment,Strength,beginner,20,82,cable,triceps,muscle_gain
+Triceps Stretch,Stretching,beginner,10,27,None,"triceps,lats","flexibility,stress_relief"
+Tuck Crunch,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Two-Arm Dumbbell Preacher Curl,Strength,beginner,20,82,dumbbell,biceps,muscle_gain
+Two-Arm Kettlebell Clean,Strength,intermediate,20,82,kettlebells,"shoulders,calves,glutes,hamstrings,lower back,traps",muscle_gain
+Two-Arm Kettlebell Jerk,Strength,intermediate,20,82,kettlebells,"shoulders,calves,quadriceps,triceps",muscle_gain
+Two-Arm Kettlebell Military Press,Strength,intermediate,20,82,kettlebells,"shoulders,triceps",muscle_gain
+Two-Arm Kettlebell Row,Strength,intermediate,20,82,kettlebells,"middle back,biceps,lats",muscle_gain
+Underhand Cable Pulldowns,Strength,beginner,20,82,cable,"lats,biceps,middle back,shoulders",muscle_gain
+Upper Back-Leg Grab,Stretching,beginner,10,27,None,"hamstrings,lower back,middle back","flexibility,stress_relief"
+Upper Back Stretch,Stretching,beginner,10,27,None,middle back,"flexibility,stress_relief"
+Upright Barbell Row,Strength,beginner,20,82,barbell,"shoulders,traps",muscle_gain
+Upright Cable Row,Strength,intermediate,20,82,cable,"traps,shoulders",muscle_gain
+Upright Row - With Bands,Strength,beginner,20,82,bands,"traps,shoulders",muscle_gain
+Upward Stretch,Stretching,beginner,10,27,None,"shoulders,chest,lats","flexibility,stress_relief"
+V-Bar Pulldown,Strength,intermediate,20,82,cable,"lats,biceps,middle back,shoulders",muscle_gain
+V-Bar Pullup,Strength,beginner,20,82,body only,"lats,biceps,middle back,shoulders","muscle_gain,endurance"
+Vertical Swing,Plyometrics,beginner,15,131,dumbbell,"hamstrings,glutes,quadriceps,shoulders","weight_loss,energy,endurance"
+"Walking, Treadmill",Cardio,beginner,30,262,machine,"quadriceps,calves,glutes,hamstrings","weight_loss,endurance"
+Weighted Ball Hyperextension,Strength,intermediate,20,82,exercise ball,"lower back,glutes,hamstrings,middle back",muscle_gain
+Weighted Ball Side Bend,Strength,intermediate,20,82,exercise ball,abdominals,muscle_gain
+Weighted Bench Dip,Strength,intermediate,20,82,other,"triceps,chest,shoulders",muscle_gain
+Weighted Crunches,Strength,beginner,20,82,medicine ball,abdominals,muscle_gain
+Weighted Jump Squat,Strength,intermediate,20,82,barbell,"quadriceps,calves,glutes,hamstrings,lower back",muscle_gain
+Weighted Pull Ups,Strength,intermediate,20,82,other,"lats,biceps,middle back",muscle_gain
+Weighted Sissy Squat,Strength,advanced,20,82,barbell,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Weighted Sit-Ups - With Bands,Strength,intermediate,20,82,other,abdominals,muscle_gain
+Weighted Squat,Strength,intermediate,20,82,other,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Wide-Grip Barbell Bench Press,Strength,intermediate,20,82,barbell,"chest,shoulders,triceps",muscle_gain
+Wide-Grip Decline Barbell Bench Press,Strength,intermediate,20,82,barbell,"chest,shoulders,triceps",muscle_gain
+Wide-Grip Decline Barbell Pullover,Strength,intermediate,20,82,barbell,"chest,shoulders,triceps",muscle_gain
+Wide-Grip Lat Pulldown,Strength,beginner,20,82,cable,"lats,biceps,middle back,shoulders",muscle_gain
+Wide-Grip Pulldown Behind The Neck,Strength,intermediate,20,82,cable,"lats,biceps,middle back,shoulders",muscle_gain
+Wide-Grip Rear Pull-Up,Strength,intermediate,20,82,body only,"lats,biceps,middle back,shoulders","muscle_gain,endurance"
+Wide-Grip Standing Barbell Curl,Strength,beginner,20,82,barbell,biceps,muscle_gain
+Wide Stance Barbell Squat,Strength,intermediate,20,82,barbell,"quadriceps,calves,glutes,hamstrings,lower back",muscle_gain
+Wide Stance Stiff Legs,Olympic Weightlifting,intermediate,20,140,barbell,"hamstrings,adductors,glutes,lower back","muscle_gain,energy"
+Wind Sprints,Strength,beginner,20,82,body only,abdominals,"muscle_gain,endurance"
+Windmills,Stretching,intermediate,10,27,None,"abductors,glutes,hamstrings,lower back","flexibility,stress_relief"
+World's Greatest Stretch,Stretching,intermediate,10,27,None,"hamstrings,calves,glutes,quadriceps","flexibility,stress_relief"
+Wrist Circles,Stretching,beginner,10,27,body only,forearms,"flexibility,stress_relief"
+Wrist Roller,Strength,beginner,20,82,other,"forearms,shoulders",muscle_gain
+Wrist Rotations with Straight Bar,Strength,beginner,20,82,barbell,forearms,muscle_gain
+Yoke Walk,Strongman,intermediate,20,140,other,"quadriceps,abdominals,abductors,adductors,calves,glutes,hamstrings,lower back","muscle_gain,energy"
+Zercher Squats,Strength,advanced,20,82,barbell,"quadriceps,calves,glutes,hamstrings",muscle_gain
+Zottman Curl,Strength,intermediate,20,82,dumbbell,"biceps,forearms",muscle_gain
+Zottman Preacher Curl,Strength,intermediate,20,82,dumbbell,"biceps,forearms",muscle_gain

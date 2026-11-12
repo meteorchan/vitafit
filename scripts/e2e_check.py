@@ -15,7 +15,7 @@ import requests
 
 BASE = os.environ.get("BASE_URL", "http://127.0.0.1:8000")
 EMAIL, PASSWORD = os.environ["E2E_EMAIL"], os.environ["E2E_PASSWORD"]
-SLUG = os.environ.get("E2E_FOOD", "chia-pudding")
+SLUG = os.environ.get("E2E_FOOD", "resep-1345-sayur-asem")
 RATING = int(os.environ.get("E2E_RATING", "4"))
 
 sys.path.insert(0, os.getcwd())

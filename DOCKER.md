@@ -11,7 +11,8 @@
 ## 2. Menjalankan aplikasi
     docker compose up -d --build --wait      # build image + nyalakan db, redis, web, celery, celery-beat
     docker compose ps                        # semua layanan harus "running"/"healthy"
-    docker compose exec vitafit python manage.py seed_data
+    docker compose exec vitafit python manage.py import_foods --replace
+    docker compose exec vitafit python manage.py import_exercises --replace
     docker compose exec vitafit python manage.py train_recommender
     docker compose exec vitafit python manage.py seed_demo --password "PasswordDemo#1" --admin-password "PasswordAdmin#1"
 

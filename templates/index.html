@@ -84,7 +84,7 @@
             {% else %}
               <div class="card-image-placeholder food-placeholder">🥗</div>
             {% endif %}
-            <span class="card-badge">{{ food.meal_time|title }}</span>
+            {% if food.meal_time != "any" %}<span class="card-badge">{{ food.meal_time|title }}</span>{% endif %}
           </div>
           <div class="card-body">
             <span class="card-category">{{ food.category.name }}</span>
@@ -156,7 +156,7 @@
             {% else %}
               <div class="card-image-placeholder food-placeholder">🥗</div>
             {% endif %}
-            <span class="card-badge">{{ food.meal_time|title }}</span>
+            {% if food.meal_time != "any" %}<span class="card-badge">{{ food.meal_time|title }}</span>{% endif %}
           </div>
           <div class="card-body">
             <span class="card-category">{{ food.category.name }}</span>

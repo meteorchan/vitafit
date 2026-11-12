@@ -33,17 +33,26 @@ class Command(BaseCommand):
         rina, new = mk("rina@vitafit.id", first_name="Rina", last_name="Putri", goal="weight_loss",
                        dietary_preference="vegetarian", fitness_level="beginner", age=22, weight_kg=55, height_cm=160)
         if new:
+            def pick(model, *names):          # katalog dataset nyata, atau katalog contoh (seed_data) untuk pengujian
+                for n in names:
+                    obj = model.objects.filter(name=n).first()
+                    if obj:
+                        return obj
+                raise model.DoesNotExist(f"tidak ada item: {names}")
             t = datetime(2026, 11, 1, 7, 0, tzinfo=ZoneInfo("Asia/Jakarta"))
-            for name, s in [("Avocado Toast", 1), ("Buddha Bowl", 1), ("Berry Green Smoothie", 1.5), ("Lentil Soup", 1)]:
-                log = FoodLog.objects.create(user=rina, food=Food.objects.get(name=name), servings=s)
+            foods = [(pick(Food, "Tahu tempe balado (masakan sederhana)", "Avocado Toast"), 1),
+                     (pick(Food, "Pepes Tahu Daun Kunyit", "Buddha Bowl"), 1),
+                     (pick(Food, "Sayur Asem", "Berry Green Smoothie"), 1.5),
+                     (pick(Food, "Nasi Kuning (Rice Cooker)", "Lentil Soup"), 1)]
+            for food, s in foods:
+                log = FoodLog.objects.create(user=rina, food=food, servings=s)
                 FoodLog.objects.filter(id=log.id).update(logged_at=t, created_at=t); t += timedelta(hours=5)
-            for name, d in [("Morning Yoga Flow", 30), ("Swimming Laps", 20)]:
-                e = Exercise.objects.get(name=name)
+            for e, d in [(pick(Exercise, "Cat Stretch", "Morning Yoga Flow"), 30),
+                         (pick(Exercise, "Walking, Treadmill", "Swimming Laps"), 20)]:
                 log = ExerciseLog.objects.create(user=rina, exercise=e, duration_minutes=d,
                                                  calories_burned=int(e.calories_burned * d / e.duration_minutes))
                 ExerciseLog.objects.filter(id=log.id).update(logged_at=t, created_at=t); t += timedelta(hours=5)
-            FoodRating.objects.create(user=rina, food=Food.objects.get(name="Avocado Toast"), rating=5,
-                                      review="Sarapan favorit, cepat dibuat.")
+            FoodRating.objects.create(user=rina, food=foods[0][0], rating=5, review="Favorit, cepat dibuat.")
         mk("baru@vitafit.id", first_name="Pengguna", last_name="Baru", goal="muscle_gain", fitness_level="intermediate")
         mk("vegan@vitafit.id", first_name="Vina", last_name="Vegan", goal="muscle_gain",
            dietary_preference="vegan", fitness_level="beginner")

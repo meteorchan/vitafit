@@ -1,0 +1,5 @@
+[1] login -> HTTP 302 Location=/
+[2] SEBELUM: Sayur Asem total_rating=0.0 jumlah_rating=0
+[3] POST rating=4 -> HTTP 302 dalam 100.2 ms (respons tidak menunggu worker)
+[4] SESUDAH: total_rating=4.0 (Avg di DB=4.0) jumlah_rating=1 | diperbarui worker dalam ±1538 ms sejak POST
+HASIL E2E: LULUS

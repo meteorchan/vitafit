@@ -64,7 +64,7 @@ class Food(models.Model):
     protein_g = models.FloatField(default=0, help_text="Protein in grams")
     carbs_g = models.FloatField(default=0, help_text="Carbohydrates in grams")
     fat_g = models.FloatField(default=0, help_text="Fat in grams")
-    fiber_g = models.FloatField(default=0, help_text="Fiber in grams")
+    fiber_g = models.FloatField(default=0, null=True, blank=True, help_text="Fiber in grams (kosong jika tidak tersedia di sumber data)")
     serving_size = models.CharField(max_length=50, default="1 serving")
 
     # Diet compatibility tags (comma-separated)

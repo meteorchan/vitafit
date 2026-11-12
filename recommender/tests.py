@@ -294,7 +294,7 @@ class EndpointCommandTest(BaseRecommenderTest):
         self.client.force_login(self.staf)
         data = self.client.get(reverse("metrics_data") + "?cohort=sim").json()
         self.assertEqual(data["cohort"]["key"], "sim")
-        self.assertEqual(data["ks"], [3, 5])
+        self.assertEqual(data["ks"], [3, 5, 10])
         self.assertIn("random", data["food"]["per_k"]["3"])
         self.assertEqual(self.client.get(reverse("metrics_data") + "?cohort=ngawur").json()["cohort"]["key"], "sim")
 

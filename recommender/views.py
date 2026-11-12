@@ -31,7 +31,7 @@ def get_user_metrics(request, user_id):
         return JsonResponse({"error": "User not found"}, status=404)
     data = {"user_id": user.id, "username": user.username}
     for dom in ("food", "exercise"):
-        r = evaluate(dom, [user], ks=(3, 5))
+        r = evaluate(dom, [user], ks=(3, 5, 10))
         data[dom] = {"per_k": r["per_k"], "detail": r["per_user"][0] if r["per_user"] else None,
                      "evaluated": r["n_scored"] == 1}
     return JsonResponse(data)

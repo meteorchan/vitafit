@@ -46,7 +46,8 @@ cp .env.example .env
 
 ```bash
 docker compose up --build -d
-docker compose exec vitafit python manage.py seed_data
+docker compose exec vitafit python manage.py import_foods --replace
+docker compose exec vitafit python manage.py import_exercises --replace
 docker compose exec vitafit python manage.py train_recommender
 docker compose exec vitafit python manage.py createsuperuser
 ```
@@ -59,7 +60,8 @@ Visit: http://localhost:8000
 # Install uv: https://docs.astral.sh/uv/
 uv sync
 uv run python manage.py migrate
-uv run python manage.py seed_data
+uv run python manage.py import_foods --replace
+uv run python manage.py import_exercises --replace
 uv run python manage.py train_recommender
 uv run python manage.py createsuperuser
 uv run python manage.py runserver
@@ -71,7 +73,9 @@ uv run python manage.py runserver
 
 | Command | Description |
 |---------|-------------|
-| `python manage.py seed_data` | Populate DB with sample foods and exercises (sample data, values not verified by a nutritionist) |
+| `python manage.py import_foods --replace` | Import 314 cleaned Indonesian recipes (Purwanto et al., 2026, Mendeley Data, CC BY 4.0; nutrients from TKPI) |
+| `python manage.py import_exercises --replace` | Import 876 exercises from free-exercise-db (Unlicense) |
+| `python manage.py seed_data` | Small hand-written sample catalog (used only by the automated tests) |
 | `python manage.py train_recommender` | Train/retrain TF-IDF models and save pickles (stale models are also retrained automatically) |
 | `python manage.py seed_demo --password ... --admin-password ...` | Demo accounts (Rina vegetarian, Baru cold-start, Vina vegan, admin) |
 | `python manage.py simulate_users --seed 42 --users 20 --reset` | Simulated users for offline evaluation (deterministic) |

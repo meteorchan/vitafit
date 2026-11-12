@@ -14,6 +14,8 @@ health/admin.py                                              36      0      0   
 health/apps.py                                                4      0      0      0   100%
 health/management/__init__.py                                 0      0      0      0   100%
 health/management/commands/__init__.py                        0      0      0      0   100%
+health/management/commands/import_exercises.py               52      0     12      1    98%
+health/management/commands/import_foods.py                  106      0     22      1    99%
 health/management/commands/seed_data.py                      43      0     20      6    90%
 health/models.py                                            143     10      4      0    93%
 health/tasks.py                                              26     11      0      0    58%
@@ -29,13 +31,14 @@ recommender/evaluation.py                                   101      1     22   
 recommender/management/__init__.py                            0      0      0      0   100%
 recommender/management/commands/__init__.py                   0      0      0      0   100%
 recommender/management/commands/evaluate_recommender.py      63      2     24      2    95%
-recommender/management/commands/evaluate_seeds.py            43      0     14      0   100%
-recommender/management/commands/seed_demo.py                 32      0      8      2    95%
+recommender/management/commands/evaluate_seeds.py            45      0     14      0   100%
+recommender/management/commands/seed_demo.py                 38      1     12      3    92%
 recommender/management/commands/simulate_users.py            68      1     14      2    96%
 recommender/management/commands/train_recommender.py         11      1      2      1    85%
 recommender/metrics.py                                       16      2      4      2    80%
 recommender/models.py                                        22      2      0      0    91%
-recommender/recommendation.py                               132      3     24      3    96%
+recommender/recommendation.py                               135      3     24      3    96%
+recommender/stopwords_id.py                                   1      0      0      0   100%
 recommender/urls.py                                           3      0      0      0   100%
 recommender/utils.py                                         33      0      6      0   100%
 recommender/views.py                                         26      0      2      0   100%
@@ -45,4 +48,4 @@ vitafit/helpers.py                                            4      4      0   
 vitafit/settings.py                                          61      9      6      3    82%
 vitafit/urls.py                                               7      1      2      1    78%
 -------------------------------------------------------------------------------------------
-TOTAL                                                      1395     87    250     40    92%
+TOTAL                                                      1565     88    288     43    93%

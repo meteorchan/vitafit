@@ -21,11 +21,13 @@ class Command(BaseCommand):
         parser.add_argument("--output", default="hasil_seed.json")
         parser.add_argument("--food-weights", default="{}", help='JSON, mis. {"goal_tags": 3}')
         parser.add_argument("--exercise-weights", default="{}")
+        parser.add_argument("--ks", default="3,5,10", help="nilai K dipisah koma")
 
     def handle(self, *args, **o):
         from recommender.metrics import cohort_users
         from recommender.evaluation import evaluate
 
+        ks = tuple(int(k) for k in o["ks"].split(","))
         rows = []
         for seed in range(o["start"], o["end"] + 1):
             with transaction.atomic():
@@ -34,7 +36,7 @@ class Command(BaseCommand):
                 row = {"seed": seed}
                 for dom in ("food", "exercise"):
                     w = json.loads(o["food_weights"] if dom == "food" else o["exercise_weights"])
-                    r = evaluate(dom, users, ks=(3, 5), weights=w)
+                    r = evaluate(dom, users, ks=ks, weights=w)
                     row[dom] = {"n_scored": r["n_scored"], "per_k": r["per_k"]}
                 rows.append(row)
                 transaction.set_rollback(True)
@@ -42,7 +44,7 @@ class Command(BaseCommand):
         summary = {}
         for dom in ("food", "exercise"):
             summary[dom] = {"mean_users_scored": float(np.mean([r[dom]["n_scored"] for r in rows]))}
-            for k in ("3", "5"):
+            for k in (str(k) for k in ks):
                 kk = int(k)
                 for base in ("random", "popular"):
                     diff = [r[dom]["per_k"][kk]["cbf"]["hit"] - r[dom]["per_k"][kk][base]["hit"] for r in rows]

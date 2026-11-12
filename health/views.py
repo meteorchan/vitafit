@@ -93,7 +93,9 @@ def food_catalog(request):
         "search": search,
         "selected_category": category_id,
         "selected_meal_time": meal_time,
-        "meal_times": Food.MEAL_TIME_CHOICES,
+        # hanya tampilkan pilihan waktu makan yang memang ada di katalog (dataset resep tidak memiliki atribut ini)
+        "meal_times": [c for c in Food.MEAL_TIME_CHOICES
+                       if c[0] != "any" and Food.objects.filter(meal_time=c[0]).exists()],
     })
 
 

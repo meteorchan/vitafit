@@ -151,3 +151,59 @@ class TemplateFilterTest(TestCase):
         self.assertEqual(hf.calorie_bar_width(5000), 100)
         self.assertEqual(hf.calorie_bar_width("x"), 0)
         self.assertEqual(hf.humanize_tag("stress_relief"), "Stress Relief")
+
+
+class DatasetImportTest(TestCase):
+    """Impor katalog dari dataset publik (resep Indonesia, free-exercise-db)."""
+
+    @classmethod
+    def setUpTestData(cls):
+        from io import StringIO
+        from django.core.management import call_command
+        call_command("import_foods", replace=True, stdout=StringIO())
+        call_command("import_exercises", replace=True, stdout=StringIO())
+
+    def test_jumlah_dan_pembersihan_resep(self):
+        from health.management.commands.import_foods import clean, load, clean_title
+        from django.conf import settings
+        raw = load(settings.BASE_DIR / "data" / "resep-indonesia" / "data_updated_sampai_1400.json.gz")
+        recs, why = clean(raw)
+        self.assertEqual(len(raw), 1400)
+        self.assertEqual(Food.objects.count(), len(recs))
+        self.assertEqual(sum(why.values()) + len(recs), 1400)
+        self.assertEqual(clean_title("824. Telur Rebus | ala aku ???"), "Telur Rebus")
+        self.assertTrue(all(50 <= f.calories <= 1500 for f in Food.objects.all()))
+        self.assertTrue(all(f.fiber_g is None for f in Food.objects.all()))     # serat tidak ada di dataset
+
+    def test_tag_vegetarian_tidak_mengandung_bahan_hewani(self):
+        from health.management.commands.import_foods import ANIMAL, _has
+        veg = Food.objects.filter(diet_tags__contains="vegetarian")
+        self.assertGreater(veg.count(), 10)
+        for f in veg:
+            self.assertFalse(_has((f.name + " " + f.ingredients).lower(), ANIMAL), f.name)
+        for f in Food.objects.filter(diet_tags__contains="vegan"):
+            self.assertIn("vegetarian", f.diet_tag_list)
+            self.assertNotRegex(f.ingredients, r"(?<![a-z])(telur|telor|susu|keju|madu)(?![a-z])")
+
+    def test_aturan_low_carb_dan_goal(self):
+        for f in Food.objects.all():
+            share = f.carbs_g * 4 / f.calories
+            if "low_carb" in f.diet_tag_list:
+                self.assertLessEqual(share, 0.27)
+            if "muscle_gain" in f.goal_tags:
+                self.assertGreaterEqual(f.protein_g, 19.95)
+
+    def test_pemetaan_olahraga(self):
+        from health.models import Exercise
+        self.assertEqual(Exercise.objects.count(), 876)
+        self.assertEqual(Exercise.objects.filter(level="advanced").count(), 57)   # expert -> advanced
+        e = Exercise.objects.get(name="Cat Stretch")
+        self.assertEqual((e.level, e.duration_minutes, e.calories_burned), ("beginner", 10, 27))  # 2,3 MET x 70 kg x 10/60
+        self.assertIn("flexibility", e.goal_tags)
+        self.assertEqual(Exercise.objects.filter(goal_tags="").count(), 0)
+
+    def test_katalog_menyembunyikan_filter_waktu_makan_kosong(self):
+        resp = self.client.get(reverse("food_catalog"))
+        self.assertEqual(resp.status_code, 200)
+        self.assertEqual(resp.context["meal_times"], [])
+        self.assertNotContains(resp, "<h5>Meal Time</h5>", html=False)

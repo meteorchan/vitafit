@@ -42,6 +42,7 @@
           </ul>
         </div>
 
+        {% if meal_times %}
         <div class="sidebar-widget">
           <h5>Meal Time</h5>
           <ul class="filter-list">
@@ -51,6 +52,7 @@
             {% endfor %}
           </ul>
         </div>
+        {% endif %}
       </aside>
 
       <!-- Main Grid -->
@@ -69,7 +71,7 @@
                   {% else %}
                     <div class="card-image-placeholder food-placeholder">🥗</div>
                   {% endif %}
-                  <span class="card-badge">{{ food.meal_time|title }}</span>
+                  {% if food.meal_time != "any" %}<span class="card-badge">{{ food.meal_time|title }}</span>{% endif %}
                 </div>
                 <div class="card-body">
                   <span class="card-category">{{ food.category.name }}</span>

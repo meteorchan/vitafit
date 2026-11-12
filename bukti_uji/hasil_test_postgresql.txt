@@ -1,4 +1,4 @@
-Found 80 test(s).
+Found 85 test(s).
 Creating test database for alias 'default' ('test_vitafit')...
 Operations to perform:
   Synchronize unmigrated apps: colorfield, django_browser_reload, messages, staticfiles, widget_tweaks
@@ -28,6 +28,11 @@ test_registrasi_konfirmasi_password_tidak_sama (accounts.tests.RegistrasiLoginTe
 test_registrasi_next_ke_domain_lain_diblokir (accounts.tests.RegistrasiLoginTest.test_registrasi_next_ke_domain_lain_diblokir) ... ok
 test_registrasi_password_terlalu_pendek (accounts.tests.RegistrasiLoginTest.test_registrasi_password_terlalu_pendek) ... ok
 test_update_profil_dan_bmi (accounts.tests.RegistrasiLoginTest.test_update_profil_dan_bmi) ... ok
+test_aturan_low_carb_dan_goal (health.tests.DatasetImportTest.test_aturan_low_carb_dan_goal) ... ok
+test_jumlah_dan_pembersihan_resep (health.tests.DatasetImportTest.test_jumlah_dan_pembersihan_resep) ... ok
+test_katalog_menyembunyikan_filter_waktu_makan_kosong (health.tests.DatasetImportTest.test_katalog_menyembunyikan_filter_waktu_makan_kosong) ... ok
+test_pemetaan_olahraga (health.tests.DatasetImportTest.test_pemetaan_olahraga) ... ok
+test_tag_vegetarian_tidak_mengandung_bahan_hewani (health.tests.DatasetImportTest.test_tag_vegetarian_tidak_mengandung_bahan_hewani) ... ok
 Seeding food categories...
   Created food category: Breakfast
   Created food category: Lunch
@@ -93,7 +98,7 @@ test_rating_di_luar_rentang_diabaikan (health.tests.HealthFeatureTest.test_ratin
 test_rating_disimpan_dan_agregasi (health.tests.HealthFeatureTest.test_rating_disimpan_dan_agregasi) ... ok
 test_rating_tetap_tersimpan_saat_broker_mati (health.tests.HealthFeatureTest.test_rating_tetap_tersimpan_saat_broker_mati) ... Gagal mengirim task health.tasks.update_food_rating ke broker, dihitung langsung
 Traceback (most recent call last):
-  File "/home/claude/ta/run/vitafit-fixed/health/views.py", line 19, in _dispatch_rating_update
+  File "/home/claude/ta/git/vitafit/health/views.py", line 19, in _dispatch_rating_update
     task.delay(item_id)
     ~~~~~~~~~~^^^^^^^^^
   File "/usr/lib/python3.13/unittest/mock.py", line 1169, in __call__
@@ -387,7 +392,7 @@ test_ground_truth_hanya_item_baru (recommender.tests.ProtokolEvaluasiTest.test_g
 test_pengguna_kurang_dari_2_log_dilewati (recommender.tests.ProtokolEvaluasiTest.test_pengguna_kurang_dari_2_log_dilewati) ... ok
 
 ----------------------------------------------------------------------
-Ran 80 tests in 43.513s
+Ran 85 tests in 59.330s
 
 OK
 Destroying test database for alias 'default' ('test_vitafit')...

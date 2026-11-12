@@ -23,7 +23,7 @@ def cohort_users(cohort: str):
     return qs
 
 
-def generate_report(cohort: str = "sim", ks=(3, 5)):
+def generate_report(cohort: str = "sim", ks=(3, 5, 10)):
     if cohort not in COHORTS:
         cohort = "sim"
     rep = dashboard_report(cohort_users(cohort), ks=ks)

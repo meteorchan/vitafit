@@ -85,7 +85,10 @@ def get_exercise_combined_feature(exercise, weights: Optional[Dict[str, int]] = 
 # ─── TF-IDF helpers ───────────────────────────────────────────────────────────
 
 def _build_vectorizer():
-    return TfidfVectorizer(stop_words="english", max_features=5000, min_df=1,
+    from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
+    from .stopwords_id import STOPWORDS_ID
+    stop = sorted(set(ENGLISH_STOP_WORDS) | set(STOPWORDS_ID))   # katalog berbahasa Inggris (olahraga) dan Indonesia (resep)
+    return TfidfVectorizer(stop_words=stop, max_features=5000, min_df=1,
                            max_df=0.95, ngram_range=(1, 2), sublinear_tf=True)
 
 

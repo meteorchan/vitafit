@@ -17,7 +17,8 @@ if [ "$MODE" = "docker" ]; then
   run docker compose up -d --build --wait
   run docker compose ps | tee "$LOG_DIR/status_container.txt"
   run docker compose exec -T vitafit python manage.py migrate --noinput | tee "$LOG_DIR/migrasi.txt"
-  run docker compose exec -T vitafit python manage.py seed_data | tee -a "$LOG_DIR/migrasi.txt"
+  run docker compose exec -T vitafit python manage.py import_foods --replace | tee -a "$LOG_DIR/migrasi.txt"
+  run docker compose exec -T vitafit python manage.py import_exercises --replace | tee -a "$LOG_DIR/migrasi.txt"
   run docker compose exec -T vitafit python manage.py train_recommender | tee -a "$LOG_DIR/migrasi.txt"
   run docker compose exec -T vitafit python manage.py seed_demo --password "$E2E_PASSWORD" --admin-password "${ADMIN_PASSWORD:-$E2E_PASSWORD}x"
   run docker compose exec -T celery celery -A vitafit inspect ping | tee "$LOG_DIR/celery_ping.txt"

@@ -1,0 +1,17 @@
+BB-10: search=rendang -> 5 item: ['Rendang Ayam Masakan Padang', 'Ayam masak kuah rendang', 'Spaghetti Rendang Telur', 'Rendang Ayam Telur Tempe', 'Rendang Telur Bumbu Instan']; semua memuat 'rendang': True
+BB-11: category=Olahan Tahu, Tempe & Kacang -> total 41 item, semua kategori sama: True
+BB-12: level=beginner -> total 525 item; halaman 1 semua beginner: True
+BB-13: Tahu tempe balado (masakan sederhana): HTTP 200, 879 kcal/porsi, protein 74.2 g, item serupa 6
+BB-14: Cat Stretch: HTTP 200, level beginner, tag flexibility,stress_relief, instruksi 3 langkah
+BB-15: tanpa login -> 302 /sign-in/?next=/food/resep-159-tahu-tempe-balado-masakan-sederhana/log
+BB-16: servings 1,5 -> log tersimpan, kalori 879 x 1,5 = 1318.5 kcal, total_logged 6 -> 7
+BB-17: Cat Stretch 20 menit -> 54 kcal (2 x 27)
+BB-18: rating 4 lalu 5 -> jumlah rating Rina 1, total_rating 5.0
+BB-20: Rina (vegetarian, beginner, weight_loss): makanan ['Tongseng Tahu Kubis', 'Sayur Asem Sederhana #Masakan Khas Jakarta (Betawi)', 'Besengek Tempe', 'Nasi Liwet Daun Jeruk Rice Cooker Masakan Rumahan', 'Sayur Kotokan 4T(masakan jawa)', 'Sambal tempe'] | goal cocok 1/6 | lolos diet True | sudah dicatat False
+BB-20:    olahraga ['Running, Treadmill (beginner)', 'Jogging, Treadmill (beginner)', 'Recumbent Bike (beginner)', 'Bicycling, Stationary (beginner)', 'Trail Running/Walking (beginner)', 'Upper Back Stretch (beginner)'] | goal cocok 5/6 | lolos level True
+BB-21: Pengguna (none, intermediate, muscle_gain): makanan ['Tempe Masak Semur', 'Sambal Tempe Kukus Mommylicious', 'Tahu tempe balado (masakan sederhana)', 'Sambal tempe', 'Sayur Asem Sederhana #Masakan Khas Jakarta (Betawi)', 'Sayur Kotokan 4T(masakan jawa)'] | goal cocok 6/6 | lolos diet True | sudah dicatat False
+BB-21:    olahraga ['Butt-Ups (beginner)', 'Close-Grip EZ Bar Curl (beginner)', 'Incline Push-Up Reverse Grip (beginner)', 'Snatch Shrug (intermediate)', 'Standing Dumbbell Straight-Arm Front Delt Raise Above Head (intermediate)', 'Thigh Adductor (beginner)'] | goal cocok 6/6 | lolos level True
+BB-28: Vina (vegan, beginner, muscle_gain): makanan ['Tempe Masak Semur', 'Sambal Tempe Kukus Mommylicious', 'Tahu tempe balado (masakan sederhana)', 'Sambal tempe', 'Nasi kuning labu', 'Nasi Kuning Homemade'] | goal cocok 4/6 | lolos diet True | sudah dicatat False
+BB-28:    olahraga ['Butt-Ups (beginner)', 'Close-Grip EZ Bar Curl (beginner)', 'Incline Push-Up Reverse Grip (beginner)', 'Thigh Adductor (beginner)', 'Barbell Incline Shoulder Raise (beginner)', 'Barbell Side Bend (beginner)'] | goal cocok 6/6 | lolos level True
+BB-29: vegetarian mencatat Tahu tempe balado (masakan sederhana) (protein 74.2 g) -> ['Masakan tahu sambal seadanya', 'Sayur Kotokan 4T(masakan jawa)', 'Sambal tempe', 'Tempe Masak Semur', 'Gulai Tempe Tahu Kacang Panjang', 'Sambal Tempe Kukus Mommylicious']; semua vegetarian: True
+BB-30: pelanggaran diet (sebelum + sesudah log): {'vegetarian': 0, 'vegan': 0, 'dairy_free': 0, 'low_carb': 0, 'high_protein': 0}

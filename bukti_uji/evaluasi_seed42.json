@@ -3,799 +3,932 @@
  "n_accounts": 20,
  "environment": {
   "python": "3.13.16",
-  "platform": "Linux-6.18.44-fc-v338-x86_64-with-glibc2.39",
+  "platform": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
   "db": "postgresql 16.15"
  },
  "main": {
   "food": {
    "n_users": 20,
-   "n_scored": 11,
+   "n_scored": 20,
    "n_test_logs": 40,
-   "n_repeat_test_logs": 28,
-   "avg_candidates": 5.35,
-   "avg_ground_truth": 1.0909090909090908,
+   "n_repeat_test_logs": 3,
+   "avg_candidates": 211.9,
+   "avg_ground_truth": 1.8,
    "per_k": {
     "3": {
      "cbf": {
-      "precision": 0.2121,
-      "recall": 0.5909,
-      "hit": 0.6364
+      "precision": 0.05,
+      "recall": 0.1,
+      "hit": 0.15
      },
      "popular": {
-      "precision": 0.2121,
-      "recall": 0.5909,
-      "hit": 0.6364
+      "precision": 0.0167,
+      "recall": 0.05,
+      "hit": 0.05
      },
      "random": {
-      "precision": 0.2131,
-      "recall": 0.5847,
-      "hit": 0.612
+      "precision": 0.017,
+      "recall": 0.0314,
+      "hit": 0.0503
      }
     },
     "5": {
      "cbf": {
-      "precision": 0.1818,
-      "recall": 0.8182,
-      "hit": 0.8182
+      "precision": 0.04,
+      "recall": 0.125,
+      "hit": 0.15
      },
      "popular": {
-      "precision": 0.2,
-      "recall": 0.9091,
-      "hit": 0.9091
+      "precision": 0.01,
+      "recall": 0.05,
+      "hit": 0.05
      },
      "random": {
-      "precision": 0.1889,
-      "recall": 0.8534,
-      "hit": 0.8534
+      "precision": 0.017,
+      "recall": 0.0524,
+      "hit": 0.0825
      }
     },
     "10": {
      "cbf": {
-      "precision": 0.1091,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.02,
+      "recall": 0.125,
+      "hit": 0.15
      },
      "popular": {
-      "precision": 0.1091,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.015,
+      "recall": 0.125,
+      "hit": 0.15
      },
      "random": {
-      "precision": 0.1091,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.017,
+      "recall": 0.1048,
+      "hit": 0.1586
      }
     }
    },
    "per_user": [
     {
      "user": "Sim01",
-     "user_id": 1,
-     "candidates": 7,
+     "user_id": 2429,
+     "candidates": 306,
      "ground_truth": [
-      7
+      387,
+      635
      ],
-     "repeat_test": 1,
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      2,
-      6,
-      8,
-      10,
-      9
+      494,
+      592,
+      377,
+      578,
+      391
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim02",
-     "user_id": 2,
-     "candidates": 6,
+     "user_id": 2430,
+     "candidates": 42,
      "ground_truth": [
-      7
+      354
      ],
-     "repeat_test": 1,
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      7,
-      1,
-      12,
-      9,
-      11
+      505,
+      414,
+      478,
+      439,
+      396
      ],
-     "hits_at_3": 1,
-     "hits_at_5": 1
+     "hits_at_3": 0,
+     "hits_at_5": 0
     },
     {
      "user": "Sim03",
-     "user_id": 3,
-     "candidates": 8,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2431,
+     "candidates": 307,
+     "ground_truth": [
+      479,
+      562
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      12,
-      4,
-      6,
-      1,
-      10
+      344,
+      638,
+      587,
+      528,
+      605
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim04",
-     "user_id": 4,
-     "candidates": 1,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2432,
+     "candidates": 34,
+     "ground_truth": [
+      349,
+      445
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      7
+      441,
+      380,
+      478,
+      484,
+      439
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim05",
-     "user_id": 5,
-     "candidates": 5,
+     "user_id": 2433,
+     "candidates": 306,
      "ground_truth": [
-      5
+      559,
+      612
      ],
-     "repeat_test": 1,
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      7,
-      6,
-      2,
-      10,
-      5
+      464,
+      577,
+      471,
+      563,
+      426
      ],
      "hits_at_3": 0,
-     "hits_at_5": 1
+     "hits_at_5": 0
     },
     {
      "user": "Sim06",
-     "user_id": 6,
-     "candidates": 8,
+     "user_id": 2434,
+     "candidates": 304,
      "ground_truth": [
-      7
+      506,
+      517
      ],
-     "repeat_test": 1,
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      8,
-      3,
-      1,
-      5,
-      10
+      342,
+      636,
+      541,
+      563,
+      591
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim07",
-     "user_id": 7,
-     "candidates": 6,
+     "user_id": 2435,
+     "candidates": 306,
      "ground_truth": [
-      5
+      440,
+      468
      ],
-     "repeat_test": 1,
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      9,
-      12,
-      6,
-      2,
-      5
+      406,
+      492,
+      594,
+      390,
+      595
      ],
      "hits_at_3": 0,
-     "hits_at_5": 1
+     "hits_at_5": 0
     },
     {
      "user": "Sim08",
-     "user_id": 8,
-     "candidates": 0,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2436,
+     "candidates": 170,
+     "ground_truth": [
+      443,
+      493
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
-     "cbf_top5": [],
+     "cbf_top5": [
+      592,
+      524,
+      371,
+      573,
+      531
+     ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim09",
-     "user_id": 9,
-     "candidates": 9,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2437,
+     "candidates": 306,
+     "ground_truth": [
+      426,
+      461
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      12,
-      4,
-      6,
-      11,
-      1
+      426,
+      467,
+      391,
+      587,
+      552
+     ],
+     "hits_at_3": 1,
+     "hits_at_5": 1
+    },
+    {
+     "user": "Sim10",
+     "user_id": 2438,
+     "candidates": 38,
+     "ground_truth": [
+      445,
+      522
+     ],
+     "repeat_test": 0,
+     "test_logs": 2,
+     "cbf_top5": [
+      391,
+      470,
+      467,
+      337,
+      442
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
-     "user": "Sim10",
-     "user_id": 10,
-     "candidates": 5,
+     "user": "Sim11",
+     "user_id": 2439,
+     "candidates": 306,
      "ground_truth": [
-      4,
-      7
+      331,
+      382
      ],
      "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      9,
-      1,
-      7,
-      4,
-      3
+      581,
+      467,
+      471,
+      563,
+      603
+     ],
+     "hits_at_3": 0,
+     "hits_at_5": 0
+    },
+    {
+     "user": "Sim12",
+     "user_id": 2440,
+     "candidates": 37,
+     "ground_truth": [
+      414,
+      585
+     ],
+     "repeat_test": 0,
+     "test_logs": 2,
+     "cbf_top5": [
+      478,
+      585,
+      439,
+      414,
+      505
      ],
      "hits_at_3": 1,
      "hits_at_5": 2
     },
     {
-     "user": "Sim11",
-     "user_id": 11,
-     "candidates": 6,
-     "ground_truth": [],
-     "repeat_test": 2,
-     "test_logs": 2,
-     "cbf_top5": [
-      9,
-      6,
-      8,
-      2,
-      10
-     ],
-     "hits_at_3": 0,
-     "hits_at_5": 0
-    },
-    {
-     "user": "Sim12",
-     "user_id": 12,
-     "candidates": 5,
-     "ground_truth": [],
-     "repeat_test": 2,
-     "test_logs": 2,
-     "cbf_top5": [
-      6,
-      12,
-      7,
-      9,
-      4
-     ],
-     "hits_at_3": 0,
-     "hits_at_5": 0
-    },
-    {
      "user": "Sim13",
-     "user_id": 13,
-     "candidates": 5,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2441,
+     "candidates": 306,
+     "ground_truth": [
+      395,
+      492
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      9,
-      4,
-      3,
-      6,
-      1
+      578,
+      543,
+      592,
+      497,
+      452
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim14",
-     "user_id": 14,
-     "candidates": 2,
+     "user_id": 2442,
+     "candidates": 37,
      "ground_truth": [
-      12
+      470
      ],
      "repeat_test": 1,
      "test_logs": 2,
      "cbf_top5": [
-      7,
-      12
+      380,
+      478,
+      396,
+      414,
+      585
      ],
-     "hits_at_3": 1,
-     "hits_at_5": 1
+     "hits_at_3": 0,
+     "hits_at_5": 0
     },
     {
      "user": "Sim15",
-     "user_id": 15,
-     "candidates": 9,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2443,
+     "candidates": 306,
+     "ground_truth": [
+      483
+     ],
+     "repeat_test": 1,
      "test_logs": 2,
      "cbf_top5": [
-      4,
-      12,
-      6,
-      11,
-      2
+      426,
+      563,
+      467,
+      577,
+      618
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim16",
-     "user_id": 16,
-     "candidates": 6,
+     "user_id": 2444,
+     "candidates": 304,
      "ground_truth": [
-      1
+      340,
+      623
      ],
-     "repeat_test": 1,
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      7,
-      3,
-      1,
-      8,
-      11
+      563,
+      581,
+      597,
+      602,
+      471
      ],
-     "hits_at_3": 1,
-     "hits_at_5": 1
+     "hits_at_3": 0,
+     "hits_at_5": 0
     },
     {
      "user": "Sim17",
-     "user_id": 17,
-     "candidates": 7,
+     "user_id": 2445,
+     "candidates": 307,
      "ground_truth": [
-      12
+      580,
+      639
      ],
-     "repeat_test": 1,
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      12,
-      6,
-      8,
-      3,
-      1
+      426,
+      591,
+      528,
+      370,
+      514
      ],
-     "hits_at_3": 1,
-     "hits_at_5": 1
+     "hits_at_3": 0,
+     "hits_at_5": 0
     },
     {
      "user": "Sim18",
-     "user_id": 18,
-     "candidates": 1,
+     "user_id": 2446,
+     "candidates": 170,
      "ground_truth": [
-      6
+      420,
+      502
      ],
-     "repeat_test": 1,
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      6
+      585,
+      563,
+      504,
+      595,
+      464
      ],
-     "hits_at_3": 1,
-     "hits_at_5": 1
+     "hits_at_3": 0,
+     "hits_at_5": 0
     },
     {
      "user": "Sim19",
-     "user_id": 19,
-     "candidates": 5,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2447,
+     "candidates": 306,
+     "ground_truth": [
+      468,
+      560
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      2,
-      7,
-      9,
-      12,
-      4
+      428,
+      478,
+      585,
+      424,
+      595
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim20",
-     "user_id": 20,
-     "candidates": 6,
+     "user_id": 2448,
+     "candidates": 40,
      "ground_truth": [
-      12
+      505
      ],
      "repeat_test": 1,
      "test_logs": 2,
      "cbf_top5": [
-      9,
-      12,
-      1,
-      11,
-      5
+      505,
+      478,
+      585,
+      396,
+      378
      ],
      "hits_at_3": 1,
      "hits_at_5": 1
     }
    ],
-   "diversity_at_5": 0.7926
+   "diversity_at_5": 0.39
   },
   "exercise": {
    "n_users": 20,
-   "n_scored": 7,
+   "n_scored": 20,
    "n_test_logs": 40,
-   "n_repeat_test_logs": 32,
-   "avg_candidates": 3.45,
-   "avg_ground_truth": 1.0,
+   "n_repeat_test_logs": 1,
+   "avg_candidates": 727.25,
+   "avg_ground_truth": 1.95,
    "per_k": {
     "3": {
      "cbf": {
-      "precision": 0.3333,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.0167,
+      "recall": 0.025,
+      "hit": 0.05
      },
      "popular": {
-      "precision": 0.2381,
-      "recall": 0.7143,
-      "hit": 0.7143
+      "precision": 0.0,
+      "recall": 0.0,
+      "hit": 0.0
      },
      "random": {
-      "precision": 0.2323,
-      "recall": 0.6969,
-      "hit": 0.6969
+      "precision": 0.0028,
+      "recall": 0.0043,
+      "hit": 0.0084
      }
     },
     "5": {
      "cbf": {
-      "precision": 0.2,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.01,
+      "recall": 0.025,
+      "hit": 0.05
      },
      "popular": {
-      "precision": 0.1714,
-      "recall": 0.8571,
-      "hit": 0.8571
+      "precision": 0.0,
+      "recall": 0.0,
+      "hit": 0.0
      },
      "random": {
-      "precision": 0.1871,
-      "recall": 0.9354,
-      "hit": 0.9354
+      "precision": 0.0028,
+      "recall": 0.0072,
+      "hit": 0.014
      }
     },
     "10": {
      "cbf": {
-      "precision": 0.1,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.03,
+      "recall": 0.15,
+      "hit": 0.3
      },
      "popular": {
-      "precision": 0.1,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.0,
+      "recall": 0.0,
+      "hit": 0.0
      },
      "random": {
-      "precision": 0.1,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.0028,
+      "recall": 0.0145,
+      "hit": 0.0278
      }
     }
    },
    "per_user": [
     {
      "user": "Sim01",
-     "user_id": 1,
-     "candidates": 1,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2429,
+     "candidates": 519,
+     "ground_truth": [
+      156
+     ],
+     "repeat_test": 1,
      "test_logs": 2,
      "cbf_top5": [
-      1
+      299,
+      23,
+      227,
+      297,
+      676
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim02",
-     "user_id": 2,
-     "candidates": 3,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2430,
+     "candidates": 813,
+     "ground_truth": [
+      72,
+      198
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      2,
-      6,
-      1
+      152,
+      269,
+      198,
+      661,
+      207
      ],
-     "hits_at_3": 0,
-     "hits_at_5": 0
+     "hits_at_3": 1,
+     "hits_at_5": 1
     },
     {
      "user": "Sim03",
-     "user_id": 3,
-     "candidates": 5,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2431,
+     "candidates": 870,
+     "ground_truth": [
+      556,
+      676
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      2,
-      8,
-      6,
-      7,
-      1
+      299,
+      227,
+      695,
+      23,
+      279
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim04",
-     "user_id": 4,
-     "candidates": 1,
+     "user_id": 2432,
+     "candidates": 519,
      "ground_truth": [
-      6
+      339,
+      583
      ],
      "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      6
+      797,
+      854,
+      673,
+      850,
+      841
      ],
-     "hits_at_3": 1,
-     "hits_at_5": 1
+     "hits_at_3": 0,
+     "hits_at_5": 0
     },
     {
      "user": "Sim05",
-     "user_id": 5,
-     "candidates": 5,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2433,
+     "candidates": 813,
+     "ground_truth": [
+      290,
+      618
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      6,
-      5,
-      9,
-      3,
-      7
+      699,
+      437,
+      811,
+      586,
+      252
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim06",
-     "user_id": 6,
-     "candidates": 6,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2434,
+     "candidates": 870,
+     "ground_truth": [
+      267,
+      638
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      2,
-      9,
-      5,
-      4,
-      10
+      559,
+      662,
+      445,
+      655,
+      630
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim07",
-     "user_id": 7,
-     "candidates": 1,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2435,
+     "candidates": 519,
+     "ground_truth": [
+      217,
+      809
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      1
+      360,
+      431,
+      427,
+      362,
+      358
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim08",
-     "user_id": 8,
-     "candidates": 4,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2436,
+     "candidates": 813,
+     "ground_truth": [
+      409,
+      581
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      1,
-      6,
-      8,
-      2
+      176,
+      599,
+      185,
+      55,
+      263
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim09",
-     "user_id": 9,
-     "candidates": 5,
+     "user_id": 2437,
+     "candidates": 870,
      "ground_truth": [
-      6
+      315,
+      723
      ],
-     "repeat_test": 1,
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      4,
-      6,
-      9,
-      1,
-      7
+      818,
+      581,
+      816,
+      474,
+      475
      ],
-     "hits_at_3": 1,
-     "hits_at_5": 1
+     "hits_at_3": 0,
+     "hits_at_5": 0
     },
     {
      "user": "Sim10",
-     "user_id": 10,
-     "candidates": 0,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2438,
+     "candidates": 519,
+     "ground_truth": [
+      681,
+      831
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
-     "cbf_top5": [],
+     "cbf_top5": [
+      440,
+      495,
+      778,
+      642,
+      796
+     ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim11",
-     "user_id": 11,
-     "candidates": 4,
+     "user_id": 2439,
+     "candidates": 813,
      "ground_truth": [
-      2
+      110,
+      291
      ],
-     "repeat_test": 1,
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      6,
-      2,
-      5,
-      7
+      340,
+      297,
+      227,
+      692,
+      217
      ],
-     "hits_at_3": 1,
-     "hits_at_5": 1
+     "hits_at_3": 0,
+     "hits_at_5": 0
     },
     {
      "user": "Sim12",
-     "user_id": 12,
-     "candidates": 7,
+     "user_id": 2440,
+     "candidates": 870,
      "ground_truth": [
-      4
+      780,
+      880
      ],
-     "repeat_test": 1,
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      6,
-      4,
-      5,
-      1,
-      3
+      548,
+      459,
+      654,
+      797,
+      343
      ],
-     "hits_at_3": 1,
-     "hits_at_5": 1
+     "hits_at_3": 0,
+     "hits_at_5": 0
     },
     {
      "user": "Sim13",
-     "user_id": 13,
-     "candidates": 1,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2441,
+     "candidates": 519,
+     "ground_truth": [
+      166,
+      475
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      1
+      744,
+      86,
+      614,
+      690,
+      800
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim14",
-     "user_id": 14,
-     "candidates": 2,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2442,
+     "candidates": 814,
+     "ground_truth": [
+      77,
+      539
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      6,
-      1
+      55,
+      874,
+      598,
+      600,
+      116
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim15",
-     "user_id": 15,
-     "candidates": 6,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2443,
+     "candidates": 870,
+     "ground_truth": [
+      361,
+      629
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      2,
-      8,
-      9,
-      10,
-      1
+      166,
+      164,
+      165,
+      167,
+      574
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim16",
-     "user_id": 16,
-     "candidates": 0,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2444,
+     "candidates": 519,
+     "ground_truth": [
+      171,
+      775
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
-     "cbf_top5": [],
+     "cbf_top5": [
+      495,
+      777,
+      854,
+      673,
+      630
+     ],
      "hits_at_3": 0,
      "hits_at_5": 0
     },
     {
      "user": "Sim17",
-     "user_id": 17,
-     "candidates": 5,
+     "user_id": 2445,
+     "candidates": 813,
      "ground_truth": [
-      1
+      174,
+      528
      ],
-     "repeat_test": 1,
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      6,
-      1,
-      3,
-      9,
-      7
+      325,
+      176,
+      173,
+      175,
+      179
      ],
-     "hits_at_3": 1,
-     "hits_at_5": 1
+     "hits_at_3": 0,
+     "hits_at_5": 0
     },
     {
      "user": "Sim18",
-     "user_id": 18,
-     "candidates": 6,
+     "user_id": 2446,
+     "candidates": 870,
      "ground_truth": [
-      6
+      841,
+      876
      ],
-     "repeat_test": 1,
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      4,
-      6,
-      3,
-      5,
-      7
+      322,
+      363,
+      321,
+      150,
+      796
      ],
-     "hits_at_3": 1,
-     "hits_at_5": 1
+     "hits_at_3": 0,
+     "hits_at_5": 0
     },
     {
      "user": "Sim19",
-     "user_id": 19,
-     "candidates": 2,
+     "user_id": 2447,
+     "candidates": 519,
      "ground_truth": [
-      7
+      234,
+      476
      ],
-     "repeat_test": 1,
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      1,
-      7
+      86,
+      614,
+      166,
+      164,
+      167
      ],
-     "hits_at_3": 1,
-     "hits_at_5": 1
+     "hits_at_3": 0,
+     "hits_at_5": 0
     },
     {
      "user": "Sim20",
-     "user_id": 20,
-     "candidates": 5,
-     "ground_truth": [],
-     "repeat_test": 2,
+     "user_id": 2448,
+     "candidates": 813,
+     "ground_truth": [
+      129,
+      598
+     ],
+     "repeat_test": 0,
      "test_logs": 2,
      "cbf_top5": [
-      1,
-      6,
-      5,
-      8,
-      2
+      350,
+      875,
+      74,
+      63,
+      644
      ],
      "hits_at_3": 0,
      "hits_at_5": 0
     }
    ],
-   "diversity_at_5": 0.9
+   "diversity_at_5": 0.25
   }
  },
  "ablation": {
@@ -804,22 +937,27 @@
     "weights": {},
     "per_k": {
      "3": {
-      "precision": 0.2121,
-      "recall": 0.5909,
-      "hit": 0.6364
+      "precision": 0.05,
+      "recall": 0.1,
+      "hit": 0.15
      },
      "5": {
-      "precision": 0.1818,
-      "recall": 0.8182,
-      "hit": 0.8182
+      "precision": 0.04,
+      "recall": 0.125,
+      "hit": 0.15
+     },
+     "10": {
+      "precision": 0.02,
+      "recall": 0.125,
+      "hit": 0.15
      }
     },
     "top5_first_user": [
-     2,
-     6,
-     8,
-     10,
-     9
+     494,
+     592,
+     377,
+     578,
+     391
     ]
    },
    "B_goal x2": {
@@ -828,22 +966,27 @@
     },
     "per_k": {
      "3": {
-      "precision": 0.2121,
-      "recall": 0.5909,
-      "hit": 0.6364
+      "precision": 0.05,
+      "recall": 0.1,
+      "hit": 0.15
      },
      "5": {
-      "precision": 0.2,
-      "recall": 0.9091,
-      "hit": 0.9091
+      "precision": 0.04,
+      "recall": 0.125,
+      "hit": 0.15
+     },
+     "10": {
+      "precision": 0.02,
+      "recall": 0.125,
+      "hit": 0.15
      }
     },
     "top5_first_user": [
-     2,
-     6,
-     8,
-     7,
-     10
+     494,
+     592,
+     578,
+     391,
+     377
     ]
    },
    "C_goal x3": {
@@ -852,22 +995,27 @@
     },
     "per_k": {
      "3": {
-      "precision": 0.2424,
-      "recall": 0.6818,
-      "hit": 0.7273
+      "precision": 0.05,
+      "recall": 0.1,
+      "hit": 0.15
      },
      "5": {
-      "precision": 0.2,
-      "recall": 0.9091,
-      "hit": 0.9091
+      "precision": 0.04,
+      "recall": 0.125,
+      "hit": 0.15
+     },
+     "10": {
+      "precision": 0.02,
+      "recall": 0.125,
+      "hit": 0.15
      }
     },
     "top5_first_user": [
-     2,
-     7,
-     6,
-     8,
-     10
+     494,
+     592,
+     578,
+     391,
+     482
     ]
    },
    "D_rata (semua x1)": {
@@ -881,22 +1029,27 @@
     },
     "per_k": {
      "3": {
-      "precision": 0.2424,
-      "recall": 0.6818,
-      "hit": 0.7273
+      "precision": 0.05,
+      "recall": 0.1,
+      "hit": 0.15
      },
      "5": {
-      "precision": 0.2182,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.03,
+      "recall": 0.1,
+      "hit": 0.15
+     },
+     "10": {
+      "precision": 0.02,
+      "recall": 0.125,
+      "hit": 0.15
      }
     },
     "top5_first_user": [
-     7,
-     2,
-     6,
-     8,
-     9
+     494,
+     377,
+     523,
+     391,
+     493
     ]
    }
   },
@@ -905,18 +1058,27 @@
     "weights": {},
     "per_k": {
      "3": {
-      "precision": 0.3333,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.0167,
+      "recall": 0.025,
+      "hit": 0.05
      },
      "5": {
-      "precision": 0.2,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.01,
+      "recall": 0.025,
+      "hit": 0.05
+     },
+     "10": {
+      "precision": 0.03,
+      "recall": 0.15,
+      "hit": 0.3
      }
     },
     "top5_first_user": [
-     1
+     299,
+     23,
+     227,
+     297,
+     676
     ]
    },
    "B_goal x2": {
@@ -925,18 +1087,27 @@
     },
     "per_k": {
      "3": {
-      "precision": 0.3333,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.0,
+      "recall": 0.0,
+      "hit": 0.0
      },
      "5": {
-      "precision": 0.2,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.01,
+      "recall": 0.025,
+      "hit": 0.05
+     },
+     "10": {
+      "precision": 0.025,
+      "recall": 0.125,
+      "hit": 0.25
      }
     },
     "top5_first_user": [
-     1
+     299,
+     23,
+     227,
+     297,
+     676
     ]
    },
    "C_goal x3": {
@@ -945,18 +1116,27 @@
     },
     "per_k": {
      "3": {
-      "precision": 0.3333,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.0,
+      "recall": 0.0,
+      "hit": 0.0
      },
      "5": {
-      "precision": 0.2,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.02,
+      "recall": 0.05,
+      "hit": 0.1
+     },
+     "10": {
+      "precision": 0.025,
+      "recall": 0.125,
+      "hit": 0.25
      }
     },
     "top5_first_user": [
-     1
+     299,
+     23,
+     227,
+     297,
+     676
     ]
    },
    "D_rata (semua x1)": {
@@ -970,18 +1150,27 @@
     },
     "per_k": {
      "3": {
-      "precision": 0.3333,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.0333,
+      "recall": 0.05,
+      "hit": 0.1
      },
      "5": {
-      "precision": 0.2,
-      "recall": 1.0,
-      "hit": 1.0
+      "precision": 0.02,
+      "recall": 0.05,
+      "hit": 0.1
+     },
+     "10": {
+      "precision": 0.025,
+      "recall": 0.125,
+      "hit": 0.25
      }
     },
     "top5_first_user": [
-     1
+     299,
+     297,
+     23,
+     227,
+     676
     ]
    }
   }
@@ -989,44 +1178,44 @@
  "threshold": {
   "food": {
    "0.1": {
-    "items_with_similar": 8,
-    "avg_similar": 1.0,
-    "n_items": 12
+    "items_with_similar": 314,
+    "avg_similar": 49.47,
+    "n_items": 314
    },
    "0.2": {
-    "items_with_similar": 2,
-    "avg_similar": 0.17,
-    "n_items": 12
+    "items_with_similar": 239,
+    "avg_similar": 2.43,
+    "n_items": 314
    },
    "0.3": {
-    "items_with_similar": 0,
-    "avg_similar": 0.0,
-    "n_items": 12
+    "items_with_similar": 42,
+    "avg_similar": 0.17,
+    "n_items": 314
    },
    "aplikasi": {
-    "items_with_similar": 8,
-    "avg_shown": 1.0
+    "items_with_similar": 314,
+    "avg_shown": 5.95
    }
   },
   "exercise": {
    "0.1": {
-    "items_with_similar": 5,
-    "avg_similar": 0.6,
-    "n_items": 10
+    "items_with_similar": 876,
+    "avg_similar": 207.9,
+    "n_items": 876
    },
    "0.2": {
-    "items_with_similar": 0,
-    "avg_similar": 0.0,
-    "n_items": 10
+    "items_with_similar": 876,
+    "avg_similar": 39.83,
+    "n_items": 876
    },
    "0.3": {
-    "items_with_similar": 0,
-    "avg_similar": 0.0,
-    "n_items": 10
+    "items_with_similar": 866,
+    "avg_similar": 11.74,
+    "n_items": 876
    },
    "aplikasi": {
-    "items_with_similar": 5,
-    "avg_shown": 0.6
+    "items_with_similar": 876,
+    "avg_shown": 6.0
    }
   }
  },

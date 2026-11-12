@@ -36,8 +36,8 @@
             <div class="macro-bar"><div class="macro-fill fat-fill" style="width:{% widthratio food.fat_g 60 100 %}%"></div></div>
           </div>
           <div class="macro-item">
-            <div class="macro-label"><span>Fiber</span><strong>{{ food.fiber_g }}g</strong></div>
-            <div class="macro-bar"><div class="macro-fill fiber-fill" style="width:{% widthratio food.fiber_g 30 100 %}%"></div></div>
+            <div class="macro-label"><span>Fiber</span><strong>{% if food.fiber_g is None %}n/a{% else %}{{ food.fiber_g }}g{% endif %}</strong></div>
+            <div class="macro-bar"><div class="macro-fill fiber-fill" style="width:{% if food.fiber_g is None %}0{% else %}{% widthratio food.fiber_g 30 100 %}{% endif %}%"></div></div>
           </div>
         </div>
       </div>

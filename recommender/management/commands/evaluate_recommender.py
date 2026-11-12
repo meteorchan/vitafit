@@ -59,7 +59,7 @@ class Command(BaseCommand):
             out["main"][dom]["diversity_at_5"] = diversity_at_k(dom, users, 5)
             out["ablation"][dom] = {}
             for name, w in ABLATION[dom].items():
-                r = evaluate(dom, users, ks=(3, 5), weights=w)
+                r = evaluate(dom, users, ks=(3, 5, 10), weights=w)
                 out["ablation"][dom][name] = {"weights": w, "per_k": {k: v["cbf"] for k, v in r["per_k"].items()},
                                               "top5_first_user": r["per_user"][0]["cbf_top5"] if r["per_user"] else []}
 
