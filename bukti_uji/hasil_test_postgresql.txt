@@ -1,4 +1,4 @@
-Found 85 test(s).
+Found 86 test(s).
 Creating test database for alias 'default' ('test_vitafit')...
 Operations to perform:
   Synchronize unmigrated apps: colorfield, django_browser_reload, messages, staticfiles, widget_tweaks
@@ -204,6 +204,7 @@ test_command_evaluate_recommender_menulis_json (recommender.tests.EndpointComman
 test_command_seed_demo (recommender.tests.EndpointCommandTest.test_command_seed_demo) ... ok
 test_dashboard_hanya_staf (recommender.tests.EndpointCommandTest.test_dashboard_hanya_staf) ... ok
 test_dashboard_menampilkan_label_kohort (recommender.tests.EndpointCommandTest.test_dashboard_menampilkan_label_kohort) ... ok
+test_data_dashboard_di_cache_dan_berubah_saat_log_baru (recommender.tests.EndpointCommandTest.test_data_dashboard_di_cache_dan_berubah_saat_log_baru) ... ok
 test_endpoint_data_metrik (recommender.tests.EndpointCommandTest.test_endpoint_data_metrik) ... ok
 test_endpoint_metrik_per_pengguna (recommender.tests.EndpointCommandTest.test_endpoint_metrik_per_pengguna) ... ok
 test_simulasi_deterministik_dan_patuh_filter (recommender.tests.EndpointCommandTest.test_simulasi_deterministik_dan_patuh_filter) ... ok
@@ -392,7 +393,7 @@ test_ground_truth_hanya_item_baru (recommender.tests.ProtokolEvaluasiTest.test_g
 test_pengguna_kurang_dari_2_log_dilewati (recommender.tests.ProtokolEvaluasiTest.test_pengguna_kurang_dari_2_log_dilewati) ... ok
 
 ----------------------------------------------------------------------
-Ran 85 tests in 59.330s
+Ran 86 tests in 62.917s
 
 OK
 Destroying test database for alias 'default' ('test_vitafit')...

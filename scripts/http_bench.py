@@ -10,9 +10,9 @@ user=session("rina@vitafit.id","VitaFit#2026"); admin=session("admin@vitafit.id"
 pages=[("Beranda (rekomendasi personal, akun Rina)",user,"/"),
        ("Beranda cold-start (akun Baru)",session("baru@vitafit.id","VitaFit#2026"),"/"),
        ("Katalog makanan",user,"/food/"),
-       ("Detail makanan + item serupa",user,"/food/grilled-salmon-with-broccoli/"),
-       ("Detail olahraga + item serupa",user,"/exercise/morning-yoga-flow/"),
-       ("Data dashboard metrik (JSON, kohort sim)",admin,"/recommender/metrics/data/?cohort=sim")]
+       ("Detail makanan + item serupa",user,"/food/resep-159-tahu-tempe-balado-masakan-sederhana/"),
+       ("Detail olahraga + item serupa",user,"/exercise/cat_stretch/"),
+       ("Data dashboard metrik (JSON, dari cache)",admin,"/recommender/metrics/data/?cohort=sim")]
 N,W=50,5; out=[]
 for name,s,path in pages:
     for _ in range(W): s.get(B+path)

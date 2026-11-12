@@ -1,0 +1,97 @@
+{
+ "env": {
+  "python": "3.13.16",
+  "cpu": "x86_64",
+  "cores": 2
+ },
+ "100": {
+  "train": [
+   19.98,
+   29.95
+  ],
+  "rekomendasi": [
+   1.94,
+   2.55
+  ],
+  "serupa_matriks_penuh": [
+   0.68,
+   0.84
+  ],
+  "serupa_satu_baris": [
+   0.6,
+   0.86
+  ]
+ },
+ "314": {
+  "train": [
+   54.61,
+   56.15
+  ],
+  "rekomendasi": [
+   2.19,
+   2.93
+  ],
+  "serupa_matriks_penuh": [
+   2.54,
+   3.42
+  ],
+  "serupa_satu_baris": [
+   0.84,
+   1.22
+  ]
+ },
+ "876": {
+  "train": [
+   107.8,
+   110.72
+  ],
+  "rekomendasi": [
+   2.2,
+   2.44
+  ],
+  "serupa_matriks_penuh": [
+   9.59,
+   10.46
+  ],
+  "serupa_satu_baris": [
+   1.22,
+   1.39
+  ]
+ },
+ "2000": {
+  "train": [
+   207.07,
+   269.26
+  ],
+  "rekomendasi": [
+   2.92,
+   3.64
+  ],
+  "serupa_matriks_penuh": [
+   42.34,
+   50.28
+  ],
+  "serupa_satu_baris": [
+   2.76,
+   3.48
+  ]
+ },
+ "5000": {
+  "train": [
+   489.5,
+   521.21
+  ],
+  "rekomendasi": [
+   3.89,
+   4.8
+  ],
+  "serupa_matriks_penuh": [
+   294.79,
+   317.32
+  ],
+  "serupa_satu_baris": [
+   4.87,
+   6.35
+  ]
+ }
+}

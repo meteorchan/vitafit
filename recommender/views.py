@@ -1,3 +1,5 @@
+import hashlib
+
 from django.contrib.admin.views.decorators import staff_member_required
 from django.http import JsonResponse
 from django.shortcuts import render
@@ -17,9 +19,27 @@ def metrics_dashboard(request):
                   {"cohort": _cohort(request), "cohorts": COHORTS})
 
 
+def _data_version():
+    """Berubah setiap kali log atau katalog berubah, sehingga cache tidak pernah menyajikan angka usang."""
+    from django.db.models import Count, Max
+    from health.models import FoodLog, ExerciseLog, Food, Exercise
+    parts = []
+    for m in (FoodLog, ExerciseLog, Food, Exercise):
+        agg = m.objects.aggregate(n=Count("id"), mx=Max("id"), up=Max("updated_at"))
+        parts.append(f"{agg['n']}-{agg['mx']}-{agg['up']}")
+    return "|".join(parts)
+
+
 @staff_member_required
 def get_metrics_data(request):
-    return JsonResponse(generate_report(_cohort(request)))
+    from django.core.cache import cache
+    cohort = _cohort(request)
+    key = "metrics:%s:%s" % (cohort, hashlib.md5(_data_version().encode()).hexdigest())
+    data = cache.get(key)
+    if data is None:
+        data = generate_report(cohort)
+        cache.set(key, data, 60 * 60)
+    return JsonResponse(data)
 
 
 @staff_member_required

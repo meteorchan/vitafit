@@ -1,0 +1,57 @@
+[
+ {
+  "halaman": "Beranda (rekomendasi personal, akun Rina)",
+  "path": "/",
+  "n": 50,
+  "median_ms": 45.2,
+  "p95_ms": 53.4,
+  "max_ms": 56.5
+ },
+ {
+  "halaman": "Beranda cold-start (akun Baru)",
+  "path": "/",
+  "n": 50,
+  "median_ms": 36.3,
+  "p95_ms": 41.2,
+  "max_ms": 44.0
+ },
+ {
+  "halaman": "Katalog makanan",
+  "path": "/food/",
+  "n": 50,
+  "median_ms": 23.0,
+  "p95_ms": 27.7,
+  "max_ms": 29.2
+ },
+ {
+  "halaman": "Detail makanan + item serupa",
+  "path": "/food/resep-159-tahu-tempe-balado-masakan-sederhana/",
+  "n": 50,
+  "median_ms": 27.0,
+  "p95_ms": 30.1,
+  "max_ms": 31.6
+ },
+ {
+  "halaman": "Detail olahraga + item serupa",
+  "path": "/exercise/cat_stretch/",
+  "n": 50,
+  "median_ms": 28.4,
+  "p95_ms": 32.8,
+  "max_ms": 39.8
+ },
+ {
+  "halaman": "Data dashboard metrik (JSON, dari cache)",
+  "path": "/recommender/metrics/data/?cohort=sim",
+  "n": 50,
+  "median_ms": 17.0,
+  "p95_ms": 20.2,
+  "max_ms": 24.6
+ },
+ {
+  "halaman": "Data dashboard metrik, tanpa cache (dihitung ulang)",
+  "n": 10,
+  "median_ms": 1067.3,
+  "p95_ms": 1189.1,
+  "max_ms": 1236.1
+ }
+]

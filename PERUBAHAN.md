@@ -83,3 +83,4 @@ Bukti uji ada di folder `bukti_uji/` (lihat `bukti_uji/README.txt`).
 28. `seed_demo` memakai item dataset; `evaluate_seeds --ks` (default 3,5,10); dashboard menampilkan K = 3, 5, 10.
 29. Skenario black box yang bergantung pada katalog dijalankan ulang dengan `scripts/bb_dataset.py`.
 30. 5 test baru untuk impor dataset (total 85 test, coverage 93%). `seed_data` tetap dipakai sebagai fixture test.
+31. Data dashboard metrik di-cache di Redis (kunci berubah saat log/katalog berubah); 1 test baru (total 86).

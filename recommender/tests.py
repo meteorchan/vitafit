@@ -290,6 +290,20 @@ class EndpointCommandTest(BaseRecommenderTest):
         resp = self.client.get(reverse("metrics_dashboard") + "?cohort=all")
         self.assertContains(resp, "Semua akun dengan minimal 2 log")
 
+    def test_data_dashboard_di_cache_dan_berubah_saat_log_baru(self):
+        from unittest import mock
+        from django.core.cache import cache
+        cache.clear()
+        self.client.force_login(self.staf)
+        url = reverse("metrics_data") + "?cohort=all"
+        with mock.patch("recommender.views.generate_report", wraps=__import__("recommender.metrics", fromlist=["x"]).generate_report) as g:
+            self.client.get(url); self.client.get(url)
+            self.assertEqual(g.call_count, 1)                    # permintaan kedua dari cache
+            from health.models import Food as _F, FoodLog as _FL
+            _FL.objects.create(user=User.objects.exclude(is_staff=True).first(), food=_F.objects.first(), servings=1)
+            self.client.get(url)
+            self.assertEqual(g.call_count, 2)                    # data berubah -> dihitung ulang
+
     def test_endpoint_data_metrik(self):
         self.client.force_login(self.staf)
         data = self.client.get(reverse("metrics_data") + "?cohort=sim").json()

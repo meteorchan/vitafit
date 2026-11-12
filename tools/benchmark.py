@@ -9,7 +9,7 @@ base = [get_food_combined_feature(f) for f in Food.objects.select_related("categ
 vocab = " ".join(base).split()
 st = lambda t: (round(float(np.median(t)), 2), round(float(np.percentile(t, 95)), 2))
 res = {"env": {"python": platform.python_version(), "cpu": platform.processor() or platform.machine(), "cores": os.cpu_count()}}
-for n in [12, 100, 500, 1000, 5000]:
+for n in [100, 314, 876, 2000, 5000]:
     docs = base[:n] + [" ".join(random.sample(vocab, 60)) for _ in range(max(0, n - len(base)))]
     tr = []
     for _ in range(5):
