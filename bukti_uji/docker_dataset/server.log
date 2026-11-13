@@ -1,0 +1,91 @@
+vitafit-1  | Operations to perform:
+vitafit-1  |   Apply all migrations: accounts, admin, admin_interface, auth, contenttypes, django_celery_beat, health, recommender, sessions, sites
+vitafit-1  | Running migrations:
+vitafit-1  |   Applying contenttypes.0001_initial... OK
+vitafit-1  |   Applying contenttypes.0002_remove_content_type_name... OK
+vitafit-1  |   Applying auth.0001_initial... OK
+vitafit-1  |   Applying auth.0002_alter_permission_name_max_length... OK
+vitafit-1  |   Applying auth.0003_alter_user_email_max_length... OK
+vitafit-1  |   Applying auth.0004_alter_user_username_opts... OK
+vitafit-1  |   Applying auth.0005_alter_user_last_login_null... OK
+vitafit-1  |   Applying auth.0006_require_contenttypes_0002... OK
+vitafit-1  |   Applying auth.0007_alter_validators_add_error_messages... OK
+vitafit-1  |   Applying auth.0008_alter_user_username_max_length... OK
+vitafit-1  |   Applying auth.0009_alter_user_last_name_max_length... OK
+vitafit-1  |   Applying auth.0010_alter_group_name_max_length... OK
+vitafit-1  |   Applying auth.0011_update_proxy_permissions... OK
+vitafit-1  |   Applying auth.0012_alter_user_first_name_max_length... OK
+vitafit-1  |   Applying accounts.0001_initial... OK
+vitafit-1  |   Applying admin.0001_initial... OK
+vitafit-1  |   Applying admin.0002_logentry_remove_auto_add... OK
+vitafit-1  |   Applying admin.0003_logentry_add_action_flag_choices... OK
+vitafit-1  |   Applying admin_interface.0001_initial... OK
+vitafit-1  |   Applying admin_interface.0002_add_related_modal... OK
+vitafit-1  |   Applying admin_interface.0003_add_logo_color... OK
+vitafit-1  |   Applying admin_interface.0004_rename_title_color... OK
+vitafit-1  |   Applying admin_interface.0005_add_recent_actions_visible... OK
+vitafit-1  |   Applying admin_interface.0006_bytes_to_str... OK
+vitafit-1  |   Applying admin_interface.0007_add_favicon... OK
+vitafit-1  |   Applying admin_interface.0008_change_related_modal_background_opacity_type... OK
+vitafit-1  |   Applying admin_interface.0009_add_enviroment... OK
+vitafit-1  |   Applying admin_interface.0010_add_localization... OK
+vitafit-1  |   Applying admin_interface.0011_add_environment_options... OK
+vitafit-1  |   Applying admin_interface.0012_update_verbose_names... OK
+vitafit-1  |   Applying admin_interface.0013_add_related_modal_close_button... OK
+vitafit-1  |   Applying admin_interface.0014_name_unique... OK
+vitafit-1  |   Applying admin_interface.0015_add_language_chooser_active... OK
+vitafit-1  |   Applying admin_interface.0016_add_language_chooser_display... OK
+vitafit-1  |   Applying admin_interface.0017_change_list_filter_dropdown... OK
+vitafit-1  |   Applying admin_interface.0018_theme_list_filter_sticky... OK
+vitafit-1  |   Applying admin_interface.0019_add_form_sticky... OK
+vitafit-1  |   Applying admin_interface.0020_module_selected_colors... OK
+vitafit-1  |   Applying admin_interface.0021_file_extension_validator... OK
+vitafit-1  |   Applying admin_interface.0022_add_logo_max_width_and_height... OK
+vitafit-1  |   Applying admin_interface.0023_theme_foldable_apps... OK
+vitafit-1  |   Applying admin_interface.0024_remove_theme_css... OK
+vitafit-1  |   Applying admin_interface.0025_theme_language_chooser_control... OK
+vitafit-1  |   Applying admin_interface.0026_theme_list_filter_highlight... OK
+vitafit-1  |   Applying admin_interface.0027_theme_list_filter_removal_links... OK
+vitafit-1  |   Applying admin_interface.0028_theme_show_fieldsets_as_tabs_and_more... OK
+vitafit-1  |   Applying admin_interface.0029_theme_css_generic_link_active_color... OK
+vitafit-1  |   Applying admin_interface.0030_theme_collapsible_stacked_inlines_and_more... OK
+vitafit-1  |   Applying admin_interface.0031_theme_form_actions_sticky... OK
+vitafit-1  |   Applying admin_interface.0032_alter_theme_defaults... OK
+vitafit-1  |   Applying django_celery_beat.0001_initial... OK
+vitafit-1  |   Applying django_celery_beat.0002_auto_20161118_0346... OK
+vitafit-1  |   Applying django_celery_beat.0003_auto_20161209_0049... OK
+vitafit-1  |   Applying django_celery_beat.0004_auto_20170221_0000... OK
+vitafit-1  |   Applying django_celery_beat.0005_add_solarschedule_events_choices... OK
+vitafit-1  |   Applying django_celery_beat.0006_auto_20180322_0932... OK
+vitafit-1  |   Applying django_celery_beat.0007_auto_20180521_0826... OK
+vitafit-1  |   Applying django_celery_beat.0008_auto_20180914_1922... OK
+vitafit-1  |   Applying django_celery_beat.0006_auto_20180210_1226... OK
+vitafit-1  |   Applying django_celery_beat.0006_periodictask_priority... OK
+vitafit-1  |   Applying django_celery_beat.0009_periodictask_headers... OK
+vitafit-1  |   Applying django_celery_beat.0010_auto_20190429_0326... OK
+vitafit-1  |   Applying django_celery_beat.0011_auto_20190508_0153... OK
+vitafit-1  |   Applying django_celery_beat.0012_periodictask_expire_seconds... OK
+vitafit-1  |   Applying django_celery_beat.0013_auto_20200609_0727... OK
+vitafit-1  |   Applying django_celery_beat.0014_remove_clockedschedule_enabled... OK
+vitafit-1  |   Applying django_celery_beat.0015_edit_solarschedule_events_choices... OK
+vitafit-1  |   Applying django_celery_beat.0016_alter_crontabschedule_timezone... OK
+vitafit-1  |   Applying django_celery_beat.0017_alter_crontabschedule_month_of_year... OK
+vitafit-1  |   Applying django_celery_beat.0018_improve_crontab_helptext... OK
+vitafit-1  |   Applying django_celery_beat.0019_alter_periodictasks_options... OK
+vitafit-1  |   Applying health.0001_initial... OK
+vitafit-1  |   Applying health.0002_fiber_opsional... OK
+vitafit-1  |   Applying recommender.0001_initial... OK
+vitafit-1  |   Applying sessions.0001_initial... OK
+vitafit-1  |   Applying sites.0001_initial... OK
+vitafit-1  |   Applying sites.0002_alter_domain_unique... OK
+vitafit-1  | Found another file with the destination path 'admin/js/popup_response.js'. It will be ignored since only the first encountered file is collected. If this is not what you want, make sure every static file has a unique path.
+vitafit-1  | Found another file with the destination path 'admin/js/cancel.js'. It will be ignored since only the first encountered file is collected. If this is not what you want, make sure every static file has a unique path.
+vitafit-1  | 
+vitafit-1  | 205 static files copied to '/app/staticfiles'.
+vitafit-1  | [INFO] Websockets are not supported on WSGI, ignoring
+vitafit-1  | [INFO] Starting granian (main PID: 1)
+vitafit-1  | [INFO] Listening at: http://0.0.0.0:8000
+vitafit-1  | [INFO] Spawning worker-1 with PID: 63
+vitafit-1  | [INFO] Spawning worker-2 with PID: 65
+vitafit-1  | [INFO] Started worker-2
+vitafit-1  | [INFO] Started worker-1

@@ -1,0 +1,27 @@
+celery-1  |  
+celery-1  |  -------------- celery@58c9e7bb4c57 v5.6.3 (recovery)
+celery-1  | --- ***** ----- 
+celery-1  | -- ******* ---- Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41 2026-11-13 21:44:52
+celery-1  | - *** --- * --- 
+celery-1  | - ** ---------- [config]
+celery-1  | - ** ---------- .> app:         vitafit:0x768d36899010
+celery-1  | - ** ---------- .> transport:   redis://:**@redis:6379/1
+celery-1  | - ** ---------- .> results:     disabled://
+celery-1  | - *** --- * --- .> concurrency: 8 (prefork)
+celery-1  | -- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+celery-1  | --- ***** ----- 
+celery-1  |  -------------- [queues]
+celery-1  |                 .> celery           exchange=celery(direct) key=celery
+celery-1  |                 
+celery-1  | 
+celery-1  | [tasks]
+celery-1  |   . health.tasks.update_exercise_rating
+celery-1  |   . health.tasks.update_food_rating
+celery-1  | 
+celery-1  | [2026-11-13 21:44:56,867: INFO/MainProcess] Connected to redis://:**@redis:6379/1
+celery-1  | [2026-11-13 21:44:56,888: INFO/MainProcess] mingle: searching for neighbors
+celery-1  | [2026-11-13 21:44:57,922: INFO/MainProcess] mingle: all alone
+celery-1  | [2026-11-13 21:44:57,976: INFO/MainProcess] celery@58c9e7bb4c57 ready.
+celery-1  | [2026-11-13 21:45:57,231: INFO/MainProcess] Task health.tasks.update_food_rating[d64c9c58-9cd0-4ea8-9e8a-ae7cda557d3f] received
+celery-1  | [2026-11-13 21:45:57,542: INFO/ForkPoolWorker-7] Updated food rating for Sayur Asem: 5.0
+celery-1  | [2026-11-13 21:45:57,571: INFO/ForkPoolWorker-7] Task health.tasks.update_food_rating[d64c9c58-9cd0-4ea8-9e8a-ae7cda557d3f] succeeded in 0.3221202600000197s: None

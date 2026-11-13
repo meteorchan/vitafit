@@ -20,3 +20,6 @@ Pembaruan 12 November 2026 (katalog dataset nyata, tag v1.3.1-dataset):
 - e2e_dataset.txt               : uji end-to-end native pada katalog dataset (LULUS)
 - hasil_test_postgresql.txt, coverage_report.txt : 86 test lulus, coverage 93%
 - katalog_contoh_v1.2/          : hasil lama pada katalog contoh 12 makanan/10 olahraga (arsip)
+- docker_dataset/               : uji Docker Compose ulang pada katalog dataset (13 November 2026, laptop peneliti,
+                                  Docker Desktop 4.99.0, kode tag v1.3.2-skrip-docker): 5 kontainer berjalan, import 314
+                                  resep + 876 latihan, celery ping OK, e2e Sayur Asem 0,0 -> 5,0, HASIL E2E: LULUS.
