@@ -1,5 +1,10 @@
 # Menjalankan VitaFit dengan Docker Compose
 
+> Cara tercepat di Windows: klik dua kali `scripts\jalankan_docker.bat`. Skrip mencari folder aplikasi sendiri
+> (nama folder boleh diganti, mis. `vitafit-app-revisi2`), memakai proyek Docker `vitafit-revisi2` sehingga basis data
+> versi lama tidak ikut terpakai, mematikan (tanpa menghapus) kontainer versi lama, lalu menyimpan bukti di
+> `bukti_uji_docker\`. Matikan dengan `scripts\matikan_docker.bat`.
+
 ## 1. Persiapan (sekali saja)
 1. Install **Docker Desktop** (Windows/macOS) atau Docker Engine + plugin compose (Linux), lalu buka Docker Desktop
    sampai statusnya *Engine running*. Cek: `docker --version` dan `docker compose version`.

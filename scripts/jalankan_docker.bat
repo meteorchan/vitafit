@@ -9,11 +9,26 @@ echo ============================================================
 where docker >nul 2>&1 || (echo [GAGAL] Docker belum terpasang. Install Docker Desktop dulu. & pause & exit /b 1)
 docker info >nul 2>&1 || (echo [GAGAL] Docker Desktop belum berjalan. Buka Docker Desktop, tunggu "Engine running", lalu klik dua kali file ini lagi. & pause & exit /b 1)
 
-if not exist "vitafit-app-revisi\vitafit\compose.yaml" (
-  echo [1/8] Mengekstrak vitafit-app-revisi.zip ...
-  powershell -NoProfile -Command "Expand-Archive -Force -Path 'vitafit-app-revisi.zip' -DestinationPath 'vitafit-app-revisi'"
+rem ---- cari folder aplikasi (berisi compose.yaml); nama folder/zip boleh diganti, mis. vitafit-app-revisi2 ----
+set "APP="
+for %%D in ("%~dp0." "%~dp0.." "%~dp0vitafit" "%~dp0vitafit-app-revisi2\vitafit" "%~dp0vitafit-app-revisi2" "%~dp0vitafit-app-revisi\vitafit") do (
+  if not defined APP if exist "%%~D\compose.yaml" set "APP=%%~fD"
 )
-cd /d "%~dp0vitafit-app-revisi\vitafit" || (echo [GAGAL] folder aplikasi tidak ditemukan & pause & exit /b 1)
+if not defined APP if exist "%~dp0vitafit-app-revisi2.zip" (
+  echo [1/8] Mengekstrak vitafit-app-revisi2.zip ...
+  powershell -NoProfile -Command "Expand-Archive -Force -Path 'vitafit-app-revisi2.zip' -DestinationPath 'vitafit-app-revisi2'"
+  if exist "%~dp0vitafit-app-revisi2\vitafit\compose.yaml" set "APP=%~dp0vitafit-app-revisi2\vitafit"
+)
+if not defined APP (echo [GAGAL] Folder aplikasi ^(berisi compose.yaml^) tidak ditemukan. Taruh file ini di dalam folder vitafit-app-revisi2. & pause & exit /b 1)
+cd /d "%APP%"
+echo Folder aplikasi: %CD%
+
+rem ---- proyek Docker terpisah agar basis data versi lama (katalog contoh) tidak terpakai ----
+set COMPOSE_PROJECT_NAME=vitafit-revisi2
+docker compose -p vitafit ps -q 2>nul | findstr . >nul && (
+  echo Mematikan kontainer VitaFit versi lama agar port tidak bentrok ^(datanya tidak dihapus^) ...
+  docker compose -p vitafit stop >nul 2>&1
+)
 
 if not exist ".env" (
   echo [2/8] Membuat file .env ...
@@ -66,6 +81,6 @@ echo  SELESAI. Bukti tersimpan di:
 echo  %CD%\%B%
 echo  Aplikasi bisa dibuka di http://localhost:8000
 echo  (login rina@vitafit.id / PasswordDemo#1)
-echo  Untuk mematikan: klik dua kali matikan_docker.bat
+echo  Untuk mematikan: klik dua kali scripts\matikan_docker.bat
 echo ============================================================
 pause
